@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T06:15:00+07:00",
+ "cap_nhat": "2026-11-29T07:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6338,49 +6338,54 @@
    "tu": "2026-11-29T00:15:00+07:00",
    "het_han": "2026-12-02T00:15:00+07:00",
    "ghi_chu_0115": "Đỉnh 2 59.711 (00:12) râu qua trần 3 USD rồi đóng dưới"
+  },
+  {
+   "cach": "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) lời theo lệnh thật",
+   "so_lan_dung": 1,
+   "tu": "2026-11-29T07:15:00+07:00",
+   "het_han": "2026-12-02T07:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-28T18:15:00+07:00",
-  "den": "2026-11-29T06:15:00+07:00",
+  "tu": "2026-11-28T19:15:00+07:00",
+  "den": "2026-11-29T07:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 3,
+   "so_lenh": 2,
    "thang": 2,
-   "thua": 1,
-   "tong_pct": -0.36,
+   "thua": 0,
+   "tong_pct": 0.24,
    "loi_theo_nhom": {
     "cuoi_nhip_dung_nen": 2,
     "mua_hoi_du": 0,
     "day_nho_giua_nhip_lon": 0,
     "cuoi_hoi": 0,
     "dau_nhip_xuong": 0,
-    "LOI_MOI": 1
+    "LOI_MOI": 0
    },
-   "ghi_chu": "#153 ETH −0,60% force_exit 18:33 (giữa nén, LOI_MOI) · #155 DOGE +0,17% d7kh_hoi_san · #154 ETH +0,07% d7kh_mocb_ban_het · ket_qua_lenh cập nhật 05:05, không lệnh mới; 05:15–06:01 không chạm vùng mua → chấm bằng giá"
+   "ghi_chu": "#154 ETH +0,07% d7kh_mocb_ban_het (A1, Đáy 3 dừng 58.935) · #155 DOGE +0,17% d7kh_hoi_san · ket_qua_lenh cập nhật 05:05, không lệnh mới; 06:01–07:01 không chạm vùng mua → chấm bằng giá"
   },
-  "tong": 34,
-  "dung": 33,
-  "sai": 1,
+  "tong": 33,
+  "dung": 32,
+  "sai": 0,
   "bo_lo": 0,
   "cho": 1,
-  "ty_le_dung_pct": 66.7,
+  "ty_le_dung_pct": 100.0,
   "theo_loai": {
-   "mo_vung_mua": "2/3 (#155, #154 lời; #153 thua)",
-   "khong_mo": "19/19 (không mua giữa nén / cuối hồi)",
+   "mo_vung_mua": "2/2 (#154, #155 lời)",
+   "khong_mo": "19/19 (không mua giữa nén / cuối hồi; rũ 59.163 hồi 0,50% < 0,6% → không mở là ĐÚNG)",
    "vung_ban": "4/4 (Đỉnh 2 59.711 trong vùng)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "37/38 mốc (06:15: 0215 +4h, 2215 +8h, 1815 +12h DUNG)",
+   "huong_nen": "37/37 mốc (07:15: 0315 +4h, 2315 +8h, 1915 +12h DUNG)",
    "huong_dau_ngay": "1/1"
   },
   "phat_huy": [
-   "Vùng bán hồi cỡ 2h cắt theo trần M99 15m chứa đỉnh (59.688, Đỉnh 2 59.711) — dùng lại: vùng bán hồi 59.545–59.583",
-   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% (19 lần) — kỳ này giữ (còn 0,26%)",
-   "Nhịp ngược sau hồi cỡ 1h = Bộ 5 15m về cụm M99 5m ≈ M7 1h — 2 lần"
+   "Vùng bán hồi cỡ 2h cắt theo trần M99 15m — dùng lại: 59.535–59.570",
+   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% (20 lần) — kỳ này giữ (còn 0,42%)",
+   "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) lời 1/1 — giữ A1"
   ],
   "tu_sua": [],
   "de_xuat_ba": [
-   "Lệnh hồi lời nhỏ (#154 +0,07%, #155 +0,17%) vì bán Đỉnh 1 cỡ 2h trong khi mua theo cỡ 8h — Ba xem lệnh cỡ 8h có giữ tới vùng bán cỡ 8h (M7 8h ~60k) không",
-   "Rũ 59.163 (04:31) trên vùng mua 59.100: hồi tới 59.450 = 0,49% (chờ chấm, ≥ 59.520 là bỏ lỡ) — Ba xem có cho vùng mua rũ nén bám biên dưới mới (luật nới, chưa áp)"
+   "Lệnh hồi lời nhỏ (#154 +0,07%, #155 +0,17%) vì bán Đỉnh 1 cỡ 2h trong khi mua theo cỡ 8h — Ba xem lệnh cỡ 8h có giữ tới vùng bán cỡ 8h (M7 8h ~60k) không"
   ]
  },
  "tu_sua": [
