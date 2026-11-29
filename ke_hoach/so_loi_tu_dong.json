@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T11:15:00+07:00",
+ "cap_nhat": "2026-11-29T12:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5097,6 +5097,42 @@
    "ket_qua": "SAI",
    "ma_loi": "B7",
    "luc": "2026-11-29T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0815",
+   "moc": "+4h 12:15",
+   "du": "NGANG 59.100–59.550",
+   "that": "1h 11:00 đóng 59.332",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T12:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0415",
+   "moc": "+8h 12:15",
+   "du": "XUONG 58.850–59.450",
+   "that": "1h 11:00 đóng 59.332",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T12:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0015",
+   "moc": "+12h 12:15",
+   "du": "XUONG 58.750–59.700",
+   "that": "1h 11:00 đóng 59.332 (không chạm 58.350/60.210)",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T12:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1115",
+   "moc": "vùng bán 59.380–59.420",
+   "du": "đỉnh hồi trong vùng",
+   "that": "đỉnh 59.361 lúc 11:50 — chưa tới, còn hiệu lực",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "",
+   "luc": "2026-11-29T12:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6465,8 +6501,8 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-28T23:15:00+07:00",
-  "den": "2026-11-29T11:15:00+07:00",
+  "tu": "2026-11-29T00:15:00+07:00",
+  "den": "2026-11-29T12:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
@@ -6480,20 +6516,20 @@
     "dau_nhip_xuong": 0,
     "LOI_MOI": 0
    },
-   "ghi_chu": "không lệnh mở/đóng trong 23:15 28/11 → 11:15 29/11 (#154 đóng 22:26, ngoài cửa sổ) · ket_qua_lenh cập nhật 08:57 · không lệnh bị chặn"
+   "ghi_chu": "không lệnh mở/đóng trong 00:15 → 12:15 29/11 (lệnh cuối #154/#155 đóng tối 28/11) · ket_qua_lenh cập nhật 11:52 · không lệnh bị chặn"
   },
-  "tong": 40,
-  "dung": 16,
+  "tong": 39,
+  "dung": 15,
   "sai": 11,
   "bo_lo": 0,
   "cho": 13,
-  "ty_le_dung_pct": 59.3,
+  "ty_le_dung_pct": 57.7,
   "theo_loai": {
-   "mo_vung_mua": "0/1 · vùng Day2 8h/12h + A1/A2 12 kỳ chưa chạm (thấp nhất 59.127) → chờ 12 · Hoi 59.150–59.380 kỳ 0015 chạm (59.318) mà hồi chỉ 0,32% → SAI (không thành lệnh)",
-   "khong_mo": "11/11 (không Hoi khi hồi < 0,6%; hồi lớn nhất trong các kỳ 0,54%)",
-   "vung_ban": "2/12 · 2315 (59.711) và 0015 (59.660) chứa đỉnh · 0115→1015 đỉnh thật thấp hơn đầu dưới vùng 6–200 USD → SAI 10",
+   "mo_vung_mua": "0/1 · Hoi 59.150–59.380 kỳ 0015 chạm mà hồi 0,32% → SAI · vùng Day2 8h/12h + A1/A2 12 kỳ chưa chạm (thấp nhất 59.127) → chờ 12",
+   "khong_mo": "11/11 (không Hoi khi hồi < 0,6%; hồi lớn nhất 0,52%)",
+   "vung_ban": "1/11 · 0015 chứa đỉnh 59.711 · 0115→1015 đỉnh thật thấp hơn đầu dưới vùng → SAI 10 · 1115 chờ (đỉnh 59.361 < 59.380)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "3/3 mốc lộ trình tới hạn 11:15 DUNG (45/45 mốc chấm trong 12 kỳ)",
+   "huong_nen": "3/3 mốc 12:15 DUNG",
    "huong_dau_ngay": "0/0 · Ngày 29/11 thử đáy cuối nến 12h #4 → chờ"
   },
   "phat_huy": [
@@ -6502,7 +6538,7 @@
    "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) — giữ A1"
   ],
   "tu_sua": [
-   "Vùng bán hồi cỡ 2h SAI 10/12 kỳ (đỉnh thật 59.407/59.434/59.458 thấp hơn đầu dưới vùng) · vì cộng trung vị +0,31% trên giá cực trị khi Bộ 5 2h NGANG trong nén < 1% (đỉnh thật chỉ +0,09%) · kỳ này SIẾT: Bộ 5 2h NGANG / nén < 1% → vùng bán = giá lúc cực trị → dưới trần M99 15m − 0,05% (59.380–59.420), hạn 12 giờ"
+   "Vùng bán hồi cỡ 2h SAI 10/11 kỳ · vì cộng trung vị trên giá cực trị khi Bộ 5 2h NGANG trong nén < 1% · tiếp tục SIẾT (hạn tới 23:15 29/11): vùng bán = giá lúc RSI 5m cực trị quãng mới → dưới trần M99 15m chiếu − 0,05% (59.350–59.390)"
   ],
   "de_xuat_ba": [
    "Ba xem: trong nén 15m < 1% (Bộ 5 2h ngang) vùng bán hồi có nên đặt từ giá lúc RSI 5m cực trị (không cộng trung vị) — con đang siết tạm 12 giờ"
