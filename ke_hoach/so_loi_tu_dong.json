@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T10:15:00+07:00",
+ "cap_nhat": "2026-11-29T11:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5061,6 +5061,42 @@
    "ket_qua": "DUNG",
    "ma_loi": "",
    "luc": "2026-11-29T10:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0715",
+   "moc": "+4h 11:15",
+   "du": "NGANG 59.150–59.550",
+   "that": "1h 10:00 đóng 59.293 (giá 11:01 59.263)",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0315",
+   "moc": "+8h 11:15",
+   "du": "XUONG 58.900–59.500",
+   "that": "1h 10:00 đóng 59.293",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-28-2315",
+   "moc": "+12h 11:15",
+   "du": "XUONG 58.750–59.750",
+   "that": "1h 10:00 đóng 59.293 (không chạm 58.350/60.200)",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1015",
+   "moc": "vùng bán 59.440–59.477",
+   "du": "Đỉnh hồi Bo5_2h trong vùng",
+   "that": "Đỉnh 2 59.434 lúc 10:10 (hụt 6 USD)",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-29T11:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -5833,7 +5869,8 @@
     "00:15 28/11: đáy 58.792 đúng tầng 8h, mức đổi lộ trình theo Ngày/8h (58.400) áp kỳ này",
     "02:15 28/11: 2215 +4h đáy theo Ngày 58,0–59,2k không tới (SAI) → khong_giup +1; vẫn áp cho đáy +12h Bộ 5 8h",
     "07:15 28/11: 1915 +12h SAI (lập trước luật) — luật giữ, lộ trình kỳ này theo Ngày/8h",
-    "09:15 28/11: 2115 +12h MỘT PHẦN (lập trước luật); kỳ này lộ trình theo Ngày/8h"
+    "09:15 28/11: 2115 +12h MỘT PHẦN (lập trước luật); kỳ này lộ trình theo Ngày/8h",
+    "11:15 29/11: áp cho KH-1115"
    ]
   }
  ],
@@ -6428,45 +6465,47 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-28T22:15:00+07:00",
-  "den": "2026-11-29T10:15:00+07:00",
+  "tu": "2026-11-28T23:15:00+07:00",
+  "den": "2026-11-29T11:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 1,
-   "thang": 1,
+   "so_lenh": 0,
+   "thang": 0,
    "thua": 0,
-   "tong_pct": 0.07,
+   "tong_pct": 0.0,
    "loi_theo_nhom": {
-    "cuoi_nhip_dung_nen": 1,
+    "cuoi_nhip_dung_nen": 0,
     "mua_hoi_du": 0,
     "day_nho_giua_nhip_lon": 0,
     "cuoi_hoi": 0,
     "dau_nhip_xuong": 0,
     "LOI_MOI": 0
    },
-   "ghi_chu": "#154 ETH +0,07% d7kh_mocb_ban_het (đóng 22:26, lệnh chờ A1 Đáy 3 dừng Bộ 5 8h) · ket_qua_lenh cập nhật 08:57, không lệnh mới · không lệnh bị chặn"
+   "ghi_chu": "không lệnh mở/đóng trong 23:15 28/11 → 11:15 29/11 (#154 đóng 22:26, ngoài cửa sổ) · ket_qua_lenh cập nhật 08:57 · không lệnh bị chặn"
   },
-  "tong": 36,
-  "dung": 35,
-  "sai": 0,
+  "tong": 40,
+  "dung": 16,
+  "sai": 11,
   "bo_lo": 0,
-  "cho": 1,
-  "ty_le_dung_pct": 100.0,
+  "cho": 13,
+  "ty_le_dung_pct": 59.3,
   "theo_loai": {
-   "mo_vung_mua": "1/1 lệnh thật (#154 lời) · các vùng 8h/12h + A1/A2 chưa chạm (rũ 59.127 sát mép 59.130) → chờ",
-   "khong_mo": "21/21 (không mua giữa nén / không Hoi khi hồi < 0,6%; hồi 59.127→59.407 = 0,47%)",
-   "vung_ban": "4/4 (Đỉnh 2 59.711 trong vùng; 59.407 dưới vùng — chờ)",
+   "mo_vung_mua": "0/1 · vùng Day2 8h/12h + A1/A2 12 kỳ chưa chạm (thấp nhất 59.127) → chờ 12 · Hoi 59.150–59.380 kỳ 0015 chạm (59.318) mà hồi chỉ 0,32% → SAI (không thành lệnh)",
+   "khong_mo": "11/11 (không Hoi khi hồi < 0,6%; hồi lớn nhất trong các kỳ 0,54%)",
+   "vung_ban": "2/12 · 2315 (59.711) và 0015 (59.660) chứa đỉnh · 0115→1015 đỉnh thật thấp hơn đầu dưới vùng 6–200 USD → SAI 10",
    "ban_khan_cap": "0/0",
-   "huong_nen": "mốc lộ trình tới hạn 10:15 (0615 +4h, 0215 +8h, 2215 +12h) DUNG",
-   "huong_dau_ngay": "1/1"
+   "huong_nen": "3/3 mốc lộ trình tới hạn 11:15 DUNG (45/45 mốc chấm trong 12 kỳ)",
+   "huong_dau_ngay": "0/0 · Ngày 29/11 thử đáy cuối nến 12h #4 → chờ"
   },
   "phat_huy": [
-   "Vùng bán hồi cỡ 2h cắt theo trần M99 15m — dùng lại: 59.440–59.477",
-   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% — kỳ này giữ (còn 0,21%)",
-   "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) lời 1/1 — giữ A1"
+   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% — 11/11 đúng, kỳ này giữ",
+   "Vùng Bộ 5 12h theo P0 30m (59.217–58.447) — giữ vùng 12h + A2",
+   "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) — giữ A1"
   ],
-  "tu_sua": [],
+  "tu_sua": [
+   "Vùng bán hồi cỡ 2h SAI 10/12 kỳ (đỉnh thật 59.407/59.434/59.458 thấp hơn đầu dưới vùng) · vì cộng trung vị +0,31% trên giá cực trị khi Bộ 5 2h NGANG trong nén < 1% (đỉnh thật chỉ +0,09%) · kỳ này SIẾT: Bộ 5 2h NGANG / nén < 1% → vùng bán = giá lúc cực trị → dưới trần M99 15m − 0,05% (59.380–59.420), hạn 12 giờ"
+  ],
   "de_xuat_ba": [
-   "Lệnh hồi lời nhỏ (#154 +0,07%) vì bán Đỉnh 1 cỡ 2h trong khi mua theo cỡ 8h — Ba xem lệnh cỡ 8h có giữ tới vùng bán cỡ 8h (M7 8h ~60k) không"
+   "Ba xem: trong nén 15m < 1% (Bộ 5 2h ngang) vùng bán hồi có nên đặt từ giá lúc RSI 5m cực trị (không cộng trung vị) — con đang siết tạm 12 giờ"
   ]
  },
  "tu_sua": [
@@ -6544,6 +6583,11 @@
    "tu": "2026-11-28T19:15:00+07:00",
    "het_han": "2026-11-29T07:15:00+07:00",
    "sua": "#153 mua 59.355 giữa nén 15m / đầu trên vùng · vì vùng Day2 mép trên đặt trên biên dưới nén · kỳ này SIẾT: có nén 15m < 1% sát đáy thì mép trên vùng Day2 = biên dưới nén + ~0,1% (59.100), hạn 12 giờ"
+  },
+  {
+   "tu": "2026-11-29T11:15:00+07:00",
+   "het_han": "2026-11-29T23:15:00+07:00",
+   "sua": "Vùng bán hồi cỡ 2h SAI 10/12 kỳ (đỉnh thật 59.407/59.434/59.458 thấp hơn đầu dưới vùng) · vì cộng trung vị +0,31% trên giá cực trị khi Bộ 5 2h NGANG trong nén < 1% (đỉnh thật chỉ +0,09%) · kỳ này SIẾT: Bộ 5 2h NGANG / nén < 1% → vùng bán = giá lúc cực trị → dưới trần M99 15m − 0,05% (59.380–59.420), hạn 12 giờ"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -6608,6 +6652,10 @@
   {
    "luc": "2026-11-28T22:15:00+07:00",
    "de_xuat": "#154 ETH: BTC đã chạm M99 5m (59.450, RSI 1m 74,4) mà bot chưa bán vì lệnh chờ A1 ghi ban_theo_nen 8h — đúng ý 'bán theo cỡ'; nếu Ba muốn chốt hồi cỡ 2h thì đổi ban_theo_nen A1 về 2h"
+  },
+  {
+   "luc": "2026-11-29T11:15:00+07:00",
+   "de_xuat": "Ba xem: trong nén 15m < 1% (Bộ 5 2h ngang) vùng bán hồi có nên đặt từ giá lúc RSI 5m cực trị (không cộng trung vị) — con đang siết tạm 12 giờ"
   }
  ]
 }
