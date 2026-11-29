@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T16:15:00+07:00",
+ "cap_nhat": "2026-11-29T17:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5251,6 +5251,42 @@
    "ket_qua": "chờ",
    "ma_loi": "",
    "luc": "2026-11-29T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1615",
+   "moc": "lệnh chờ A1 58.480–58.680",
+   "du": "khớp ½ vốn, hồi tới 59.190",
+   "that": "khớp 16:33 BTC 58.692 (#156 ETH), đang −0,23%, chưa hồi",
+   "ket_qua": "chờ",
+   "ma_loi": "",
+   "luc": "2026-11-29T17:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1615",
+   "moc": "vùng Day2 58.460–58.760",
+   "du": "lần chạm sau trong vùng",
+   "that": "58.456 lúc 16:45 (−4 USD mép dưới), không thủng 57.910",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T17:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1615",
+   "moc": "bo5_chuan Đáy 2 dừng 12h",
+   "du": "12h đã dừng",
+   "that": "nến 2h 15:00 đóng RSI 2h 33,0 < 33,9 → 2h chưa dừng, thang 12h chưa nhận → Đáy 1 Ngày",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B8",
+   "luc": "2026-11-29T17:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1615",
+   "moc": "bien_nen_lon (1)",
+   "du": "12h #4 tới 19:00 thử lại 58,45–58,75k",
+   "that": "58.456 lúc 16:45",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T17:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6038,11 +6074,12 @@
    "trang_thai": "ba_chot",
    "khong_duoc_bo": true,
    "ket_qua": {
-    "giup": 1,
+    "giup": 2,
     "khong_giup": 0
    },
    "ghi_nhan": [
-    "16:15 29/11: chấm 🔚 kỳ 1515 — đáy phụ cuối Tuần 58.440 trúng mức rũ sâu KHD 58,46k (MỘT PHẦN so vùng 58,8–59,05k) → giup +1; kỳ 1615 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11"
+    "16:15 29/11: chấm 🔚 kỳ 1515 — đáy phụ cuối Tuần 58.440 trúng mức rũ sâu KHD 58,46k (MỘT PHẦN so vùng 58,8–59,05k) → giup +1; kỳ 1615 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11",
+    "17:15 29/11: chấm 🔚 kỳ 1615 mục (1) — 12h #4 thử lại 58,45–58,75k → 58.456 lúc 16:45 DUNG → giup +1; kỳ 1715 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11"
    ]
   }
  ],
@@ -6640,16 +6677,23 @@
    "so_lan_dung": 1,
    "tu": "2026-11-29T16:15:00+07:00",
    "het_han": "2026-12-02T16:15:00+07:00"
+  },
+  {
+   "cach": "Lệnh chờ đặt quanh đáy dừng thật sau râu, ½ vốn, giữ ½ cho đáy sâu hơn (A1 1615 khớp 58.692, lần chạm sau 58.456 không thủng)",
+   "so_lan_dung": 1,
+   "tu": "2026-11-29T17:15:00+07:00",
+   "het_han": "2026-12-02T17:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-29T04:15:00+07:00",
-  "den": "2026-11-29T16:15:00+07:00",
+  "tu": "2026-11-29T05:15:00+07:00",
+  "den": "2026-11-29T17:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 0,
+   "so_lenh": 1,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0,
+   "dang_giu": "#156 ETH (A1 1615) mua BTC 58.692 lúc 16:33, đang −0,23%",
    "loi_theo_nhom": {
     "cuoi_nhip_dung_nen": 0,
     "mua_hoi_du": 0,
@@ -6659,31 +6703,30 @@
     "LOI_MOI": 0
    }
   },
-  "tong": 42,
-  "dung": 18,
-  "sai": 14,
+  "tong": 27,
+  "dung": 19,
+  "sai": 4,
   "bo_lo": 1,
-  "cho": 9,
-  "ty_le_dung_pct": 54.5,
+  "cho": 3,
+  "ty_le_dung_pct": 79.2,
   "theo_loai": {
-   "mo_vung_mua": "0/1 chấm được (0815 bỏ lỡ 27 USD) · 1515 A2/Day2 58.460–58.760: đáy 58.440 dưới 20 USD rồi giá về trong vùng, hồi tới 58.944 — chờ",
-   "khong_mo": "12/12",
+   "mo_vung_mua": "2/3 (Day2 58,93–59,13k chạm 59.127 08:25 → hồi 59.647 ✓; Day2 58,49–59,05k chạm → hồi ✓; A2 bị chặn xuyen_vung ✗) · A1 1615 khớp, chờ",
+   "khong_mo": "11/11 (không Hoi/mua ngay khi hồi chưa đủ ngoài vùng)",
    "vung_ban": "1/3",
    "ban_khan_cap": "0/0",
-   "huong_nen": "4/4 (1515 thử biên dưới ✓)",
+   "huong_nen": "4/4",
    "huong_dau_ngay": "1/1",
-   "bien_nen_lon": "0/1 · 1515 (1) đáy phụ 58,8–59,05k → thật 58.440 sâu hơn 0,6% (MỘT PHẦN, đúng mức rũ sâu KHD 58,46k)"
+   "bien_nen_lon": "0/1 (1515 một phần) · 1615 (1) chạm 58.456 ✓ sớm, còn chờ (2)(3)"
   },
   "phat_huy": [
-   "Không mua giữa nén < 1%, chờ rũ thủng biên dưới — đúng: rũ 58.440, không lệnh nào mua giữa nén",
-   "Mức rũ sâu lấy từ KHD (58,46k = mức 75% Đáy + bo5-lon Ngày mức thấp) trúng đáy 58.440 — kỳ này đặt vùng theo P0 30m −1,0→−1,3%"
+   "Lệnh chờ đặt quanh đáy dừng thật sau râu (A1 58.480–58.680) khớp ½ vốn ở 58.692, lần chạm sau 58.456 không thủng — giữ ½ vốn cho đáy sâu hơn",
+   "Không mua giữa nén < 1%, chờ rũ thủng biên dưới — đúng"
   ],
   "tu_sua": [
-   "Vùng A2 hẹp 0,5% bị râu 1 phút xuyên cả vùng → bot chặn xuyen_vung · vì vùng đặt đúng mép đáy dự kiến, không bao mức 75% có thể bị râu · SIẾT: không nới vùng; sau khi đáy dừng đã có, lệnh chờ mới id mới đặt quanh vùng đáy dừng thật sau râu (58.480–58.680)",
-   "LT-BA-29-1540: cuối/đầu 3D-Tuần ghi đủ 4 ý ở bien_nen_lon, lộ trình +12h nối qua 07:00 30/11"
+   "Gọi 'Đáy 2 dừng 12h' khi RSI 2h còn sát cực trị (34,0 vs 33,9) → nến 2h đóng ra 33,0 thấp hơn · vì thang 12h chỉ nhận khi 2h đã dừng · SIẾT (12h): chỉ gọi đáy dừng 12h khi nến 2h đã ĐÓNG có RSI 2h > cực trị quãng; kỳ này gọi Đáy 1 Ngày, không mở vùng mới"
   ],
   "de_xuat_ba": [
-   "Bot chặn lệnh chờ A2 vì 1 nến 1m xuyên cả vùng (15:22) rồi giá quay lại trong vùng 58.545–58.760 suốt 30 phút mà không khớp — Ba xem có cho lệnh chờ bị xuyên vùng được khớp lại khi giá quay về trong vùng trong 30 phút không (con không tự sửa)"
+   "Bot chặn A2 vì 1 nến 1m xuyên cả vùng (15:22) — Ba xem có cho lệnh chờ bị xuyên vùng khớp lại khi giá quay về trong vùng trong 30 phút không (đề xuất kỳ trước, chưa chốt)"
   ]
  },
  "tu_sua": [
@@ -6791,6 +6834,12 @@
    "sai": "A2 hẹp 0,5% bị râu 1 phút 15:22 xuyên cả vùng → bot chặn xuyen_vung",
    "sua": "không nới; sau đáy dừng B3 đặt lệnh chờ id mới quanh vùng đáy dừng thật sau râu (58.480–58.680)",
    "het_han": "2026-11-30T04:15:00+07:00"
+  },
+  {
+   "luc": "2026-11-29T17:15:00+07:00",
+   "sai": "KH-1615 gọi 'Đáy 2 dừng 12h' khi RSI 2h còn sát cực trị; nến 2h 15:00 đóng 33,0 < 33,9",
+   "sua": "chỉ gọi đáy dừng 12h khi nến 2h đã đóng có RSI 2h > cực trị quãng dưới M99 2h; đáy hiện tại = Đáy 1 Ngày, ½ vốn còn lại chờ Đáy 2 Ngày",
+   "het_han": "2026-11-30T05:15:00+07:00"
   }
  ],
  "thong_ke_ghi_chu": [
