@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T08:15:00+07:00",
+ "cap_nhat": "2026-11-29T09:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5007,6 +5007,33 @@
    "ket_qua": "DUNG",
    "ma_loi": "",
    "luc": "2026-11-29T08:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0515",
+   "moc": "+4h 09:15",
+   "du": "NGANG 59.100–59.650",
+   "that": "1h 08:00 đóng 59.248",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T09:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-0115",
+   "moc": "+8h 09:15",
+   "du": "NGANG 59.050–59.650",
+   "that": "1h 08:00 đóng 59.248",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T09:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-28-2115",
+   "moc": "+12h 09:15",
+   "du": "NGANG 59.100–60.000",
+   "that": "1h 08:00 đóng 59.248",
+   "ket_qua": "DUNG",
+   "ma_loi": "",
+   "luc": "2026-11-29T09:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6374,8 +6401,8 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-28T20:15:00+07:00",
-  "den": "2026-11-29T08:15:00+07:00",
+  "tu": "2026-11-28T21:15:00+07:00",
+  "den": "2026-11-29T09:15:00+07:00",
   "lenh_that": {
    "so_lenh": 2,
    "thang": 2,
@@ -6389,25 +6416,25 @@
     "dau_nhip_xuong": 0,
     "LOI_MOI": 0
    },
-   "ghi_chu": "#154 ETH +0,07% d7kh_mocb_ban_het (A1, Đáy 3 dừng 58.935) · #155 DOGE +0,17% d7kh_hoi_san · ket_qua_lenh cập nhật 05:05, không lệnh mới; 07:01–08:01 không chạm vùng mua → chấm bằng giá"
+   "ghi_chu": "#155 DOGE +0,17% d7kh_hoi_san (đóng 21:43) · #154 ETH +0,07% d7kh_mocb_ban_het (đóng 22:26) · ket_qua_lenh cập nhật 08:57, không lệnh mới; 08:25 rũ 59.127 hụt vùng mua 27 USD → chấm bằng giá"
   },
-  "tong": 33,
-  "dung": 32,
+  "tong": 36,
+  "dung": 35,
   "sai": 0,
   "bo_lo": 0,
   "cho": 1,
   "ty_le_dung_pct": 100.0,
   "theo_loai": {
    "mo_vung_mua": "2/2 (#154, #155 lời)",
-   "khong_mo": "19/19 (không mua giữa nén / cuối hồi; lần chạm 59.176 hồi tới trần 0,50% < 0,6% → không mở là ĐÚNG tới giờ)",
+   "khong_mo": "20/20 (không mua giữa nén / cuối hồi; rũ 59.127 hồi 0,24% < 0,6% → không mở là ĐÚNG tới giờ)",
    "vung_ban": "4/4 (Đỉnh 2 59.711 trong vùng)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "mốc lộ trình tới hạn 08:15 (0415 +4h, 0015 +8h, 2015 +12h) DUNG",
+   "huong_nen": "mốc lộ trình tới hạn 09:15 (0515 +4h, 0115 +8h, 2115 +12h) DUNG",
    "huong_dau_ngay": "1/1"
   },
   "phat_huy": [
-   "Vùng bán hồi cỡ 2h cắt theo trần M99 15m — dùng lại: 59.500–59.543",
-   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% — kỳ này giữ (còn 0,50%)",
+   "Vùng bán hồi cỡ 2h cắt theo trần M99 15m — dùng lại: 59.470–59.512",
+   "Không mở Hoi khi hồi tới trần M99 gần nhất < 0,6% — kỳ này giữ (còn 0,41%)",
    "Lệnh chờ Day2 ở Đáy 3 dừng B3 dưới biên dưới nén (A1) lời 1/1 — giữ A1"
   ],
   "tu_sua": [],
