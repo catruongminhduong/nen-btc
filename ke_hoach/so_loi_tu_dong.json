@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-30T01:15:00+07:00",
+ "cap_nhat": "2026-11-30T02:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5638,6 +5638,69 @@
    "ket_qua": "MOT_PHAN",
    "ma_loi": "B7",
    "luc": "2026-11-30T01:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0115",
+   "moc": "vùng bán 60.200–60.290 / đỉnh chính 60.241",
+   "du": "đỉnh chính dưới trần M99 2h, rút về",
+   "that": "vượt trần lên 61.000 lúc 01:28 (râu qua M25 12h), 2h đang 60,62k trên M99 2h",
+   "ket_qua": "SAI",
+   "ma_loi": "B1",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0115",
+   "moc": "không mở Hoi ở 60,07k",
+   "du": "cuối hồi, còn 0,2%",
+   "that": "lên 61.000 (+1,55%)",
+   "ket_qua": "SAI",
+   "ma_loi": "BO_LO",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0115",
+   "moc": "🔚 (1) 01:00–05:00 rút về 59,50–59,70k, 2h không đóng trên 60,29k",
+   "du": "rút về cụm M",
+   "that": "thấp nhất 60.002 (01:00), lên 61.000; 2h đang trên 60.291",
+   "ket_qua": "SAI",
+   "ma_loi": "LT-BA-29-1540",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-2315",
+   "moc": "🔚 (1) rút về 59,45–59,70k tới 03:00",
+   "du": "rút về cụm M",
+   "that": "không tới (thấp nhất 59.827 lúc 00:27), lên 61.000",
+   "ket_qua": "SAI",
+   "ma_loi": "LT-BA-29-1540",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-2215",
+   "moc": "+4h 02:15",
+   "du": "LEN 59.550–60.150",
+   "that": "1h 01:00 đóng 60.635, vượt mức đổi 60.450 không quay lại",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1815",
+   "moc": "+8h 02:15",
+   "du": "NGANG 58.750–59.200",
+   "that": "60.635, vượt mức đổi 59.800",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T02:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1415",
+   "moc": "+12h 02:15",
+   "du": "NGANG 59.300–59.900",
+   "that": "60.635, vượt mức đổi 60.300",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T02:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6353,7 +6416,7 @@
    "trang_thai": "de_xuat_ba_duyet",
    "ket_qua": {
     "giup": 6,
-    "khong_giup": 7
+    "khong_giup": 8
    },
    "ghi_nhan": [
     "16:15 27/11: 1215 +4h DUNG, mức đổi 62.670 không chạm dù râu 62.249 → giup +1",
@@ -6366,7 +6429,8 @@
     "21:15 29/11: 1715 +4h mức vượt 59.800 bị chạm (60.102) rồi quay lại → khong_giup +1",
     "22:15 29/11: 1815 +4h vượt mức đổi 59.800 không quay lại → khong_giup +1; 1415 +8h, 1015 +12h mức đổi chạm rồi quay lại (MỘT PHẦN)",
     "00:15 30/11: KH-2015 +4h (áp luật) vượt mức đổi 59.700 khi nến 5 Bộ 5 12h hồi → khong_giup +1; kỳ 0015 mức đổi trên = muc_75 2h 60.433/60.450",
-    "01:15 30/11: KH-2115 +4h mức đổi trên 60.450 không chạm (đỉnh 60.241) → giup +1; KH-1715 +8h mức đổi 59.800 bị vượt → khong_giup +1; áp KH-0115: mức đổi trên 60.450 (muc_75 2h/trên trần M99 2h)"
+    "01:15 30/11: KH-2115 +4h mức đổi trên 60.450 không chạm (đỉnh 60.241) → giup +1; KH-1715 +8h mức đổi 59.800 bị vượt → khong_giup +1; áp KH-0115: mức đổi trên 60.450 (muc_75 2h/trên trần M99 2h)",
+    "02:15 30/11: KH-2215 +4h mức đổi trên 60.450 bị vượt (61.000) không quay lại → khong_giup +1"
    ]
   },
   {
@@ -6397,7 +6461,8 @@
     "18:15 29/11: áp KH-1815 — Bộ 5 12h có đáy chính phân kỳ ở nến #4 → +4h ghi LÊN",
     "22:15 29/11: 1815 +4h ghi LÊN theo Bộ 5 đang chạy → đúng chiều → giup +1; kỳ 2215 +4h ghi LÊN vì đỉnh 60.190 còn ở nến #2 Bộ 5 2h",
     "00:15 30/11: áp cho KH-0015 — Bộ 5 2h chưa có đỉnh chính phân kỳ chốt ở #3–5 → +4h ghi LEN",
-    "01:15 30/11: KH-2115 +4h ghi LEN theo luật (Bộ 5 2h chưa có đỉnh chính) — DUNG → giup +1; áp KH-0115: đỉnh chính phân kỳ 60.241 ở #3 → +4h ghi XUỐNG"
+    "01:15 30/11: KH-2115 +4h ghi LEN theo luật (Bộ 5 2h chưa có đỉnh chính) — DUNG → giup +1; áp KH-0115: đỉnh chính phân kỳ 60.241 ở #3 → +4h ghi XUỐNG",
+    "02:15 30/11: áp cho KH-0215 — đỉnh 61.000 #4 chưa phân kỳ → +4h ghi LÊN"
    ]
   },
   {
@@ -6423,7 +6488,8 @@
     "16:15 29/11: áp — đáy 58.440 = 6,12% từ 62.249 ≈ mức thấp Ngày 6,1% (58.452) → giup +1",
     "18:15 29/11: áp KH-1815 — đáy/dừng/mức đổi theo Ngày (56.950/57.850), vùng Hoi chỉ tầng 2h",
     "00:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3)",
-    "01:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3), điểm dừng 57.850"
+    "01:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3), điểm dừng 57.850",
+    "02:15 30/11: áp — đích lên theo Ngày/8h (8h thẳng tv 61,6k) cho mức đổi lộ trình"
    ]
   },
   {
@@ -6437,7 +6503,7 @@
    "khong_duoc_bo": true,
    "ket_qua": {
     "giup": 3,
-    "khong_giup": 1
+    "khong_giup": 2
    },
    "ghi_nhan": [
     "16:15 29/11: chấm 🔚 kỳ 1515 — đáy phụ cuối Tuần 58.440 trúng mức rũ sâu KHD 58,46k (MỘT PHẦN so vùng 58,8–59,05k) → giup +1; kỳ 1615 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11",
@@ -6447,7 +6513,8 @@
     "21:15 29/11: chấm 🔚 kỳ 2015 — ý (1) đi ngang 58,70–59,10k tới 23:00, thật lên 60.102 (20:30) → SAI, khong_giup +1; luật Ba chốt giữ nguyên; kỳ 2115 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11",
     "22:15 29/11: chấm 🔚 kỳ 2115 — ý (1) MỘT PHẦN (chạm 59.561 đúng vùng rút, Đỉnh 2 60.190 tới sớm 21:42 thay 01:00–05:00); không cộng/trừ; kỳ 2215 ghi đủ 4 ý, nối qua biên 07:00 30/11",
     "00:15 30/11: chấm 🔚 kỳ 2315 mục (1) rút về 59,45–59,70k — chưa tới hạn 03:00, giá lên 60.167 trước (chờ); kỳ 0015 ghi đủ 4 ý, lộ trình nối qua 07:00",
-    "01:15 30/11: chấm 🔚 kỳ 0015 mục (1) thử đỉnh 60,19–60,29k tới 03:00 — DUNG (60.241 lúc 00:12, 2h đóng dưới trần) → giup +1; kỳ 0115 ghi đủ 4 ý, lộ trình nối qua 07:00"
+    "01:15 30/11: chấm 🔚 kỳ 0015 mục (1) thử đỉnh 60,19–60,29k tới 03:00 — DUNG (60.241 lúc 00:12, 2h đóng dưới trần) → giup +1; kỳ 0115 ghi đủ 4 ý, lộ trình nối qua 07:00",
+    "02:15 30/11: chấm 🔚 kỳ 0115 + 2315 mục (1) 'rút về 59,5k trước 07:00' — SAI (giá vượt trần M99 2h lên 61.000 lúc 01:28) → khong_giup +1; luật Ba chốt giữ nguyên; kỳ 0215 ghi đủ 4 ý, lộ trình nối qua 07:00"
    ]
   }
  ],
@@ -7066,11 +7133,17 @@
    "so_lan_dung": 1,
    "tu": "2026-11-30T01:15:00+07:00",
    "het_han": "2026-12-03T01:15:00+07:00"
+  },
+  {
+   "cach": "Không mua ngay khi hồi còn < 0,6% tới mục tiêu HOI[K_len] sau khi bỏ lỡ (0215: 60,62k → 60,92k còn 0,5%)",
+   "so_lan_dung": 0,
+   "tu": "2026-11-30T02:15:00+07:00",
+   "het_han": "2026-12-03T02:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-29T13:15:00+07:00",
-  "den": "2026-11-30T01:15:00+07:00",
+  "tu": "2026-11-29T14:15:00+07:00",
+  "den": "2026-11-30T02:15:00+07:00",
   "lenh_that": {
    "so_lenh": 1,
    "thang": 1,
@@ -7085,31 +7158,30 @@
     "LOI_MOI": 0
    }
   },
-  "tong": 42,
+  "tong": 50,
   "dung": 29,
-  "sai": 9,
-  "bo_lo": 4,
-  "cho": 3,
-  "ty_le_dung_pct": 69.0,
+  "sai": 14,
+  "bo_lo": 5,
+  "cho": 2,
+  "ty_le_dung_pct": 60.4,
   "theo_loai": {
-   "mo_vung_mua": "3/4 (A1 1615 +0,48% lệnh thật; A3/A2/A1 2015–0015 chờ)",
-   "khong_mo": "12/16 (0015 không mở Hoi ở 60,14k — đúng, giá chỉ +0,17%)",
-   "vung_ban": "6/9 (0015 vùng 60.200–60.290 chứa đỉnh 60.241)",
+   "mo_vung_mua": "3/4 (A1 1615 +0,48% lệnh thật; A3/A2/A1 chờ)",
+   "khong_mo": "12/17 (0115 không mở ở 60,07k → giá lên 61.000 = bỏ lỡ)",
+   "vung_ban": "6/10 (0115 vùng 60.200–60.290 trượt đỉnh 61.000)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "8/16 (mốc 01:15: 2115 +4h DUNG · 1715 +8h SAI B7 · 1315 +12h MOT_PHAN)",
+   "huong_nen": "8/19 (mốc 02:15: 2215 +4h SAI · 1815 +8h SAI · 1415 +12h SAI, đều B7 vượt mức đổi trên)",
    "huong_dau_ngay": "1/1",
-   "bien_nen_lon": "5/9 (0015 (1) thử đỉnh 60,19–60,29k ✓; rút về cụm M chờ 03:00)"
+   "bien_nen_lon": "5/11 (0115 và 2315 (1) 'rút về 59,5k trước 07:00' SAI — giá lên 61.000)"
   },
   "phat_huy": [
-   "Vùng bán sát trần M99 khung DH kế tiếp (0015: 60.200–60.290 chứa đỉnh 60.241) → kỳ này giữ, trần M99 2h",
-   "Không mở vùng Hoi khi hồi còn < 0,6% tới trần M99 (2215, 2315, 0015 đúng) → kỳ này giữ",
-   "Lệnh chờ Day2 ở đáy dừng thật (A1 1615, #156 +0,48%) → giữ A1"
+   "Lệnh chờ Day2 ở đáy dừng thật (A1 1615, #156 +0,48%) → giữ A1",
+   "Không mua ngay khi hồi còn < 0,6% tới mục tiêu HOI[K_len] (60,62k → 60,92k còn 0,5%) → kỳ này giữ"
   ],
   "tu_sua": [
-   "huong_nen mốc 1715 +8h SAI (NGANG 58,65–59,25k, mức đổi 59.800 sát) · đã siết từ 2115 (LT-B7-27-1215, LT-B2-27-1515) · kỳ này: +4h ghi XUỐNG chỉ vì Bộ 5 2h đã có đỉnh chính phân kỳ ở #3; mức đổi trên 60.450 (trên trần M99 2h + muc_75 2h)"
+   "vùng bán + 🔚 (1) sai 2 lần: gọi đỉnh chính khi Bộ 5 2h còn DƯỚI trần M99 2h mà chưa có râu đâm qua trần rồi đóng lại dưới · kỳ này SIẾT: đỉnh sát dưới trần chỉ là Đỉnh 1; đỉnh chính phải có râu qua trần (M99 2h → M25 12h) rồi rút — 61.000 có râu qua M25 12h; mức đổi trên lộ trình đặt ở 8h thẳng tv 61,6k"
   ],
   "de_xuat_ba": [
-   "Không có luật mới cần chốt kỳ này"
+   "Bỏ lỡ 0115 (60,07k → 61.000, +1,6%): khi Bộ 5 8h LÊN mới ở nến #2 (Đỉnh 1 RSI 30m), vùng bán/đích nên tính theo tầng 8h (tv 5,77%) thay vì trần M99 2h — chỉ đề xuất, chờ Ba chốt"
   ]
  },
  "tu_sua": [
@@ -7263,6 +7335,12 @@
    "tu": "2026-11-30T01:15:00+07:00",
    "het_han": "2026-11-30T13:15:00+07:00",
    "sua": "(siết) mốc lộ trình +4h chỉ ghi XUỐNG khi Bộ 5 2h đã có đỉnh chính phân kỳ ở #3–5 (60.241); mức đổi trên 60.450 trên trần M99 2h"
+  },
+  {
+   "tu": "2026-11-30T02:15:00+07:00",
+   "het_han": "2026-11-30T14:15:00+07:00",
+   "sai": "vùng bán 0115 + 🔚 (1) 0115/2315: gọi đỉnh chính khi Bộ 5 2h còn dưới trần M99 2h, chưa có râu qua trần",
+   "sua": "(siết) đỉnh sát dưới trần chỉ là Đỉnh 1; đỉnh chính phải có râu qua trần (M99 2h → M25 12h) rồi rút; mức đổi trên lộ trình ở 8h thẳng tv 61,6k"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -7357,6 +7435,10 @@
   {
    "luc": "2026-11-29T22:15:00+07:00",
    "de_xuat": "Bỏ lỡ 4 kỳ liền 18:15–21:15 sau Đáy 2 dừng B3 của Ngày (hồi 58.237 → 60.190 +3,35%): đề xuất mục tiêu hồi = râu hồi nến 5 Bộ 5 12h (3,0%, M7 12h/M7 Ngày) — luật nới, chờ Ba chốt"
+  },
+  {
+   "luc": "2026-11-30T02:15:00+07:00",
+   "de_xuat": "Bỏ lỡ 0115 (60,07k → 61.000, +1,6%): khi Bộ 5 8h LÊN mới ở nến #2 (Đỉnh 1 RSI 30m), vùng bán/đích nên tính theo tầng 8h (tv 5,77%) thay vì trần M99 2h — chỉ đề xuất, chờ Ba chốt"
   }
  ]
 }
