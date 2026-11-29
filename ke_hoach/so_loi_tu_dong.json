@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-29T15:15:00+07:00",
+ "cap_nhat": "2026-11-29T15:40:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5990,6 +5990,20 @@
     "09:15 28/11: 2115 +12h MỘT PHẦN (lập trước luật); kỳ này lộ trình theo Ngày/8h",
     "11:15 29/11: áp cho KH-1115"
    ]
+  },
+  {
+   "id": "LT-BA-29-1540",
+   "tu": "2026-11-29T15:40:00+07:00",
+   "ma_loi": "B6",
+   "luat": "Kế hoạch ngắn bám kế hoạch dài nhất là CUỐI → ĐẦU nến 3D và Tuần: khi còn ≤ 2 nến 12h tới biên 3D/Tuần hoặc trong 2 nến 12h đầu nến mới, phải ghi truc_dai.cuoi_dau_3d_tuan (nến nhỏ cuối nến lớn làm gì, đóng ở đâu, đáy/đỉnh đầu nến mới theo KHD) + hướng SAU NÉN theo nến lớn kế; ghi vào tu_sua/rút kinh nghiệm mỗi kỳ chấm phần này đúng/sai",
+   "can_cu": "Ba chỉ ra 29/11 sau KH-1515",
+   "het_han": "khong_het_han",
+   "trang_thai": "ba_chot",
+   "khong_duoc_bo": true,
+   "ket_qua": {
+    "giup": 0,
+    "khong_giup": 0
+   }
   }
  ],
  "phat_huy": [
@@ -6715,6 +6729,14 @@
    "sai": "vùng bán trong nén trượt đỉnh 2 kỳ (1315, 1415)",
    "sua": "đầu dưới vùng bán = cụm M gần nhất (M7 8h chiếu 59.520), không dùng biên trên nén",
    "het_han": "2026-11-30T03:15:00+07:00"
+  },
+  {
+   "luc": "2026-11-29T15:40:00+07:00",
+   "nguon": "Ba chỉ ra (chat 29/11)",
+   "sai": "KH-1515 không dựa kế hoạch dài ở cuối 3D/Tuần → đầu 3D/Tuần mới; không nói hướng sau nén theo nến lớn",
+   "sua": "Khi còn ≤ 2 nến 12h tới biên 3D/Tuần (và 2 nến 12h đầu nến mới): đọc KHD (truc_3d, day_dinh_tuan_du_kien, bo5_12h.bo5_ke) TRƯỚC, ghi truc_dai.cuoi_dau_3d_tuan; các nến nhỏ cuối nến lớn (12h/8h/4h/2h) và nén cuối nến lớn phải nói của nến lớn nào + hướng thoát = hướng nến lớn kế; lộ trình nối qua biên",
+   "ba_chot": true,
+   "het_han": "khong_het_han"
   }
  ],
  "thong_ke_ghi_chu": [
