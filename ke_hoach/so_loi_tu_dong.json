@@ -7093,6 +7093,21 @@
     "06:15 30/11: A2 theo luật khớp 05:31 BTC 59.300 (#159 −0,59%, #157 mua thêm), đáy 59.200 chưa thủng dừng 58.650 → chờ; kỳ này vùng rũ 58.960–59.200 dưới mức tv 59.390",
     "07:15 30/11: A2 (theo luật, Đáy 2) → #159 DOGE +0,85% → giup +1; kỳ này không áp (RSI 15m 54,6)"
    ]
+  },
+  {
+   "id": "LT-BA-30-1445",
+   "tu": "2026-11-30T14:45:00+07:00",
+   "ma_loi": "B3",
+   "luat": "BẢNG GIỜ NẾN — áp cho cả kế hoạch NGẮN và DÀI, mỗi kỳ. Chỉ THÊM thông tin giờ; KHÔNG đổi cách mua, bán, vốn, KHÔNG chặn vùng mua hay lệnh chờ (phần 'chưa tới mốc thì chưa mua' chờ Ba chốt riêng). (1) Khung: 15m · 30m · 1h · 2h · 4h · 6h · 8h · 12h · Ngày (KHÔNG được bỏ khung 6h). (2) Mỗi khung tính bằng code từ kho: T1 = giờ mở nến ĐÃ ĐÓNG cắt M7 (hoặc M25) DỨT KHOÁT; nến chỉ chọc qua M một chút (đóng sát M) không tính (Ba chốt 28/11); nến đang chạy chưa đóng KHÔNG được làm T1. n = floor((giờ hiện tại − T1) ÷ độ dài nến) + 1; cuối nến 4 = T1 + 4 × độ dài; hết Bộ 5 = T1 + 5 × độ dài. (3) Biên nến 24 giờ tới (giờ VN): 6h mở 01:00 · 07:00 · 13:00 · 19:00; 8h 07:00 · 15:00 · 23:00; 12h 07:00 · 19:00; 4h 03:00 · 07:00 · 11:00 · 15:00 · 19:00 · 23:00; 2h giờ lẻ. (4) Xếp theo giờ thành một bảng: mỗi mốc ghi các khung có cuối nến 4 / hết Bộ 5 và các biên nến lớn (6h trở lên) rơi đúng lúc đó; mốc có từ 2 khung trở lên = MỐC TRÙNG; ghi bảng vào chi_tiet (ô ④ của phiếu), nêu các MỐC TRÙNG trong bien_nen_lon và lộ trình. (5) Cùng một khung thì so_huong, phieu_nen_lon.T1 và các trường bo5_2h / bo5_8h / bo5_12h phải dùng CÙNG một T1 — đổi T1 ở chỗ này thì sửa luôn chỗ kia. (6) Kế hoạch DÀI cũng không lấy nến chưa đóng làm T1; nến đó đóng xong mà ngược chiều thì kỳ NGẮN kế tiếp ghi mốc đúng và nói rõ mốc của kế hoạch dài đã sai. Ví dụ kiểm (số kho 30/11): 6h 13:00 29/11 đóng 59.092 dưới M7 6h 59.478; 6h 19:00 29/11 đóng 60.067 trên M7 6h 59.499 (+0,95%) → T1 Bộ 5 6h = 19:00 ngày 29/11, nến 4 mở 13:00 ngày 30/11, cuối nến 4 19:00 ngày 30/11, hết Bộ 5 01:00 ngày 01/12. 12h 19:00 29/11 đóng 60.013, chỉ trên M7 12h 59.983 có 0,05% → chưa đủ dứt khoát. 13:00 ngày 30/11 = cuối nến 4 Bộ 5 2h (T1 05:00) + biên 6h → MỐC TRÙNG; đáy rũ 59.947 lúc 13:15.",
+   "can_cu": "Ba chỉ ra 30/11: lệnh #162/#163 mua 11:27 (BTC 60.257) sớm vì kế hoạch 11:15 không tính mốc nối 2 nến 6h lúc 13:00 (đáy rũ 59.947 lúc 13:15). Kiểm 14:45: các kế hoạch 10:15–13:15 và kế hoạch dài 06:12 không có khung 6h, không có bảng gộp giờ; khung 1h/30m/15m chỉ có số thứ tự nến; T1 12h/4h/2h lệch giữa các kế hoạch.",
+   "het_han": "khong_het_han",
+   "trang_thai": "ba_chot",
+   "khong_duoc_bo": true,
+   "ket_qua": {
+    "giup": 0,
+    "khong_giup": 0
+   },
+   "ghi_nhan": []
   }
  ],
  "phat_huy": [
