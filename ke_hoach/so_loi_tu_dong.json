@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T04:15:00+07:00",
+ "cap_nhat": "2026-12-01T05:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6553,6 +6553,24 @@
    "ke_hoach": "KH-2026-12-01-0015",
    "ma_loi": "B2",
    "mo_ta": "lộ trình +4h 04:15 LEN 58.900–59.450 → 58.316 (cùng gốc)"
+  },
+  {
+   "luc": "2026-12-01T05:15:00+07:00",
+   "ke_hoach": "KH-2026-11-30-2115",
+   "ma_loi": "B7",
+   "mo_ta": "lộ trình +8h 05:15 NGANG 59.200–59.800 → 59.012, chạm mức đổi 58.640 rồi quay lại (MỘT PHẦN)"
+  },
+  {
+   "luc": "2026-12-01T05:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0115",
+   "ma_loi": "B7",
+   "mo_ta": "lộ trình +4h 05:15 LEN 58.950–59.450 → 59.012 trong vùng, chạm mức đổi 58.540 rồi quay lại (MỘT PHẦN)"
+  },
+  {
+   "luc": "2026-12-01T05:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0415",
+   "ma_loi": "LT-BA-29-1540",
+   "mo_ta": "ghi 'ngoài cửa sổ biên 3D/Tuần' khi đang ở 12h #2 của 3D/Tuần 30/11 (nội dung số đúng — MỘT PHẦN)"
   }
  ],
  "luat_tam": [
@@ -7366,7 +7384,7 @@
    "trang_thai": "ba_chot",
    "khong_duoc_bo": true,
    "ket_qua": {
-    "giup": 8,
+    "giup": 9,
     "khong_giup": 8
    },
    "ghi_nhan": [
@@ -7400,7 +7418,8 @@
     "00:15 01/12: chấm 🔚 kỳ 2315 ý (1) hồi 59,0–59,45k tới 01:00–03:00 — tới 59.256 lúc 23:18 (sớm) rồi rũ 58.723: MỘT PHẦN, chưa cộng; kỳ 0015 ghi đủ 4 ý, lộ trình nối qua 07:00 01/12",
     "01:15 01/12: 0015 ý (1) MỘT PHẦN (hồi tới sớm); kỳ này ghi lại 4 ý biên 07:00 + MỐC TRÙNG 03:00/07:00/13:00",
     "02:15 01/12: kỳ 0115 ý (1) SAI (dự không dưới 58.463, thật 58.285 lúc 01:59) → khong_giup +1; kỳ này ghi lại 4 ý biên 07:00 theo đáy Ngày",
-    "03:15 01/12: chấm 🔚 kỳ 0215 mục (1) rũ 57,95–58,30k không dưới 57.850 → thật 58.050 lúc 02:41 DUNG → giup +1; kỳ 0315 ghi đủ 4 ý, lộ trình nối qua 07:00"
+    "03:15 01/12: chấm 🔚 kỳ 0215 mục (1) rũ 57,95–58,30k không dưới 57.850 → thật 58.050 lúc 02:41 DUNG → giup +1; kỳ 0315 ghi đủ 4 ý, lộ trình nối qua 07:00",
+    "05:15 01/12: 0415 ý (1) cuối nến 58,6–58,9k DUNG (đóng 59.012) nhưng gọi 'ngoài cửa sổ' dù ở 12h #2 → giup +1; kỳ 0515 ghi TRONG cửa sổ đủ 4 ý"
    ]
   },
   {
@@ -8252,24 +8271,30 @@
    "tu": "2026-12-01T03:15:00+07:00",
    "het_han": "2026-12-04T03:15:00+07:00",
    "ghi_chu": "0215/0315 vùng chứa đáy 58.050 rồi 57.873; #168 khớp 57.984 (+0,33% lúc 04:00) — chờ đóng"
+  },
+  {
+   "cach": "Giữ lệnh mua ở đáy dừng B3 nến đã đóng, bán theo cỡ Ngày (cụm M 59,43k → M7 Ngày 59,88k), không bán ở Đỉnh 1 5m",
+   "so_lan_dung": 1,
+   "tu": "2026-12-01T05:15:00+07:00",
+   "het_han": "2026-12-04T05:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-30T16:15:00+07:00",
-  "den": "2026-12-01T04:15:00+07:00",
+  "tu": "2026-11-30T17:15:00+07:00",
+  "den": "2026-12-01T05:15:00+07:00",
   "lenh_that": {
    "so_lenh": 3,
    "thang": 1,
    "thua": 2,
    "tong_pct": -3.01,
-   "dang_mo": "#168 +0,33%"
+   "dang_mo": "#168 +1,21%"
   },
   "tong": 52,
-  "dung": 20,
-  "sai": 27,
+  "dung": 22,
+  "sai": 25,
   "bo_lo": 3,
   "cho": 2,
-  "ty_le_dung_pct": 40.0
+  "ty_le_dung_pct": 44.0
  },
  "tu_sua": [
   {
