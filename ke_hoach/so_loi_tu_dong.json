@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-30T17:15:00+07:00",
+ "cap_nhat": "2026-11-30T18:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6340,6 +6340,13 @@
    "ket_qua": "SAI",
    "ma_loi": "B2",
    "luc": "2026-11-30T17:15:00+07:00"
+  },
+  {
+   "luc": "2026-11-30T18:15:00+07:00",
+   "ke_hoach": "KH-2026-11-30-1715",
+   "ma_loi": "LT-BA-29-1540",
+   "noi_dung": "🔚 ý (1) đoán râu hồi chỉ tới M99 30m 59,57k; thật 59.739 (30m đóng trên M99 30m) — MOT_PHAN",
+   "ket_qua": "MOT_PHAN"
   }
  ],
  "luat_tam": [
@@ -7177,7 +7184,8 @@
     "14:15 30/11: chấm bien_nen_lon kỳ 1315 — rũ chiều 30/11 đúng chiều (59.948), chưa đủ giờ → chờ",
     "15:15 30/11: chấm 🔚 kỳ 1415 mục (1) — rũ chiều 30/11 về 59.504 (14:36) trong vùng, không dưới 59.196 → DUNG, giup +1; kỳ 1515 ghi đủ 4 ý, lộ trình nối qua 07:00 01/12",
     "16:15 30/11: chấm 🔚 kỳ 1515 ý (1) — hồi 59.858 (thiếu 59,90k), rũ sớm 59.391 lúc 15:25 trước cửa sổ → MỘT PHẦN, không cộng/trừ; kỳ 1615 ghi đủ 4 ý, nối qua biên Tháng 07:00 01/12",
-    "17:15 30/11: chấm 🔚 kỳ 1615 ý (1) hồi 59,58–59,89k → thật rũ 59.247 (chưa hết hạn 19:00) MỘT PHẦN, không cộng/trừ; kỳ 1715 ghi đủ 4 ý, nối qua biên Tháng 07:00 01/12"
+    "17:15 30/11: chấm 🔚 kỳ 1615 ý (1) hồi 59,58–59,89k → thật rũ 59.247 (chưa hết hạn 19:00) MỘT PHẦN, không cộng/trừ; kỳ 1715 ghi đủ 4 ý, nối qua biên Tháng 07:00 01/12",
+    "18:15 30/11: chấm 1715 ý (1) MOT_PHAN — râu hồi vượt M99 30m tới 59.739; kỳ này ghi đủ 4 ý nối qua biên Tháng 07:00 01/12"
    ]
   },
   {
@@ -7215,7 +7223,8 @@
    "ghi_nhan": [
     "15:15 30/11: áp lần đầu — bảng giờ 9 khung (có 6h): T1 15m 12:15 · 30m 12:00 · 1h 12:00 · 2h 13:00 · 4h 11:00 (XUỐNG) · 6h 19:00 29/11 · 8h 15:00 29/11 (LÊN) · 12h 19:00 27/11 (19:00 29/11 không dứt khoát) · Ngày 27/11; MỐC TRÙNG 16:00, 17:00, 19:00, 23:00, 03:00, 07:00 01/12; cửa sổ đáy chính 19:00–23:00 → A4",
     "16:15 30/11: áp — T1 giữ nguyên (15m 12:15 #17 · 30m 12:00 #9 · 1h 12:00 #5 · 2h 13:00 #2 · 4h 11:00 #2 · 6h 19:00 29/11 #4 · 8h 15:00 29/11 #4 · 12h 19:00 27/11 #6 · Ngày 27/11 #4); MỐC TRÙNG 17:00, 19:00, 21:00, 23:00, 01:00, 03:00, 07:00 01/12",
-    "17:15 30/11: áp — T1 giữ (15m 12:15 #21 · 1h 12:00 #6 · 2h 13:00 #3 · 4h 11:00 #2 · 6h 19:00 29/11 #4 · 8h 15:00 29/11 #4 · 12h 19:00 27/11 #6 · Ngày 27/11 #4); MỐC TRÙNG 19:00, 21:00, 23:00, 01:00, 03:00, 07:00 01/12"
+    "17:15 30/11: áp — T1 giữ (15m 12:15 #21 · 1h 12:00 #6 · 2h 13:00 #3 · 4h 11:00 #2 · 6h 19:00 29/11 #4 · 8h 15:00 29/11 #4 · 12h 19:00 27/11 #6 · Ngày 27/11 #4); MỐC TRÙNG 19:00, 21:00, 23:00, 01:00, 03:00, 07:00 01/12",
+    "18:15 30/11: áp — T1: 15m LÊN 17:00 #6 · 30m LÊN 17:00 #3 · 1h 12:00 #7 · 2h 13:00 #3 · 4h 11:00 #2 · 6h 19:00 29/11 #4 · 8h 15:00 29/11 #4 · 12h 19:00 27/11 #6 · Ngày 27/11 #4; MỐC TRÙNG 19:00, 21:00, 23:00, 01:00, 03:00, 07:00 01/12"
    ]
   },
   {
@@ -7233,7 +7242,8 @@
    },
    "ghi_nhan": [
     "16:15 30/11: áp lần đầu — xuất phát 60.652 10:45 · K 15m (RSI 31,1 lúc 15:15) → Bo5_4h · D ~22–28 giờ → 08:45–14:45 01/12 vượt biên Ngày/Tháng 07:00 01/12 → nối qua biên; nến 6h 13:00 chứa phần rũ nhanh (59.391 lúc 15:25 ≈ sau D/3 đã đi ~2,1%) · lệnh mua chính A4 cửa sổ 19:00–23:00 + 03:00–07:00; Đáy 1 trước cửa sổ chỉ NUA ăn hồi (A5)",
-    "17:15 30/11: xuất phát 60.652 10:45 · K 30m (RSI 34,8 thấp mới) → Bo5_8h · D ~22–28 giờ → nối qua biên Tháng 07:00 01/12; K 1h → Bo5_12h ~22:30 01/12"
+    "17:15 30/11: xuất phát 60.652 10:45 · K 30m (RSI 34,8 thấp mới) → Bo5_8h · D ~22–28 giờ → nối qua biên Tháng 07:00 01/12; K 1h → Bo5_12h ~22:30 01/12",
+    "18:15 30/11: xuất phát 60.652 10:45 · K 30m → Bo5_8h · D ~22–28 giờ → nối qua biên Tháng 07:00 01/12; hồi 59,74k = râu Bo5_1h (RSI 3m)"
    ]
   },
   {
@@ -7249,7 +7259,8 @@
     "khong_giup": 0
    },
    "ghi_nhan": [
-    "16:15 30/11: áp cho KH-1615 — +4h XUỐNG, +8h NGANG (cửa sổ đáy chính), +12h LÊN (sau cửa sổ đáy, nối biên Tháng)"
+    "16:15 30/11: áp cho KH-1615 — +4h XUỐNG, +8h NGANG (cửa sổ đáy chính), +12h LÊN (sau cửa sổ đáy, nối biên Tháng)",
+    "18:15 30/11: +4h NGANG, +8h/+12h XUỐNG (Bộ 5 2h/4h XUỐNG chưa có đáy chính trong cửa sổ)"
    ]
   },
   {
@@ -7267,7 +7278,8 @@
     "khong_giup": 0
    },
    "ghi_nhan": [
-    "17:15 30/11: áp lần đầu — bỏ A4, A5, vùng Day1; không vùng/lệnh 58,4–59,6k; vùng chính nhánh sâu 57.330–57.650 (dừng 56.950) ngoài hiệu lực kỳ này; nhánh sâu chưa bị loại (RSI 30m/1h còn thấp mới)"
+    "17:15 30/11: áp lần đầu — bỏ A4, A5, vùng Day1; không vùng/lệnh 58,4–59,6k; vùng chính nhánh sâu 57.330–57.650 (dừng 56.950) ngoài hiệu lực kỳ này; nhánh sâu chưa bị loại (RSI 30m/1h còn thấp mới)",
+    "18:15 30/11: áp — không vùng/lệnh 58,4–59,9k; phân kỳ 30m nhỏ 17:00 (cùng ô, ngoài cửa sổ) chưa đủ loại nhánh sâu; giúp: 17:15 không mua, giá chưa có nhịp ≥ 0,6%"
    ]
   }
  ],
