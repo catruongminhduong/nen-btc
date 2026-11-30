@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-30T10:15:00+07:00",
+ "cap_nhat": "2026-11-30T11:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6070,6 +6070,33 @@
    "ket_qua": "SAI",
    "ma_loi": "force_exit (không phải lỗi cách tính)",
    "luc": "2026-11-30T10:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-1015",
+   "moc": "rũ 59.480–59.660 (A3) 11:00–17:00",
+   "du": "rũ râu 50–60%",
+   "that": "tới 11:00 thấp nhất 60.290; chưa tới hạn",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "chờ (nhánh B mở: 2h đóng 60.437 > M99 2h)",
+   "luc": "2026-11-30T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0715",
+   "moc": "+4h 11:15",
+   "du": "LEN 59.700–60.200",
+   "that": "60.437 (đúng chiều, trên vùng 0,39%)",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T11:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-2315",
+   "moc": "+12h 11:15",
+   "du": "LEN 59.500–60.200",
+   "that": "60.437, chạm mức vượt 60.650 (60.652) rồi quay lại",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T11:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6866,7 +6893,8 @@
     "18:15 29/11: áp KH-1815 — đáy/dừng/mức đổi theo Ngày (56.950/57.850), vùng Hoi chỉ tầng 2h",
     "00:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3)",
     "01:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3), điểm dừng 57.850",
-    "02:15 30/11: áp — đích lên theo Ngày/8h (8h thẳng tv 61,6k) cho mức đổi lộ trình"
+    "02:15 30/11: áp — đích lên theo Ngày/8h (8h thẳng tv 61,6k) cho mức đổi lộ trình",
+    "11:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237), dừng cỡ Ngày 56.950"
    ]
   },
   {
@@ -6898,7 +6926,8 @@
     "06:15 30/11: chấm 🔚 kỳ 0515 — (1) cuối nến đoán hồi 59,8–60,08k, thật nén 59,20–59,58k → SAI; kỳ này ghi lại 4 ý theo KHD 0612",
     "07:15 30/11: chấm 🔚 kỳ 0615 (1)(2) SAI — quét 58.764 rồi đóng 60.013 (dự nén 59,2–59,58k, đóng 59,3–59,5k) → khong_giup +1; kỳ 0715 ghi đủ 4 ý, biên dưới theo mức 75% Bộ 5 4h, lộ trình nối qua đầu nến mới",
     "08:15 30/11: chấm 🔚 kỳ 0715 — đầu nến mới rũ nông 59.849 (dự 59,52–59,75k) rồi lên 60.240 sớm 3 giờ → MỘT PHẦN, không cộng/trừ; kỳ này ghi đủ 4 ý",
-    "10:15 30/11: 0915 🔚(1) MỘT PHẦN (hồi vượt 60.456 lên 60.613) → khong_giup +1"
+    "10:15 30/11: 0915 🔚(1) MỘT PHẦN (hồi vượt 60.456 lên 60.613) → khong_giup +1",
+    "11:15 30/11: chấm 🔚 kỳ 1015 — (1)(3) chưa tới hạn (chờ); kỳ 1115 ghi đủ 4 ý, lộ trình nối 19:00/07:00"
    ]
   },
   {
@@ -7563,14 +7592,14 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-29T22:15:00+07:00",
-  "den": "2026-11-30T10:15:00+07:00",
+  "tu": "2026-11-29T23:15:00+07:00",
+  "den": "2026-11-30T11:15:00+07:00",
   "lenh_that": {
    "so_lenh": 5,
    "thang": 1,
    "thua": 4,
    "tong_pct": -2.81,
-   "chi_tiet": "#157 ETH −1,63% · #158 DOGE −1,68% (A3 kỳ 2215, mua đầu nhịp rũ sau Đỉnh 1) · #159 DOGE +0,85% (bán hồi M99 5m) · #160 ETH −0,10% · #161 DOGE −0,25% (A2 kỳ 0815 khớp đúng đáy 59.644; force_exit 09:11 trước khi giá lên 60.613)",
+   "chi_tiet": "#157 ETH −1,63% · #158 DOGE −1,68% (A3 kỳ 2215, mua đầu nhịp rũ sau Đỉnh 1) · #159 DOGE +0,85% (bán hồi M99 5m) · #160 ETH −0,10% · #161 DOGE −0,25% (A2 kỳ 0815 khớp đúng đáy 59.644, force_exit 09:11) · không lệnh mới từ 09:29",
    "loi_theo_nhom": {
     "cuoi_nhip_dung_nen": 1,
     "mua_hoi_du": 2,
@@ -7580,31 +7609,32 @@
     "LOI_MOI": 0
    }
   },
-  "tong": 25,
-  "dung": 6,
+  "tong": 28,
+  "dung": 8,
   "sai": 16,
   "bo_lo": 1,
-  "cho": 2,
-  "ty_le_dung_pct": 26.1,
+  "cho": 3,
+  "ty_le_dung_pct": 32.0,
   "theo_loai": {
-   "mo_vung_mua": "3/6 (#159 · vùng 0615 · A2 0815 đúng đáy nhưng lệnh thật force_exit −0,1/−0,25 · #157/#158 thua · 0915 không chạm = bỏ lỡ)",
+   "mo_vung_mua": "3/6 (A3 1015 chờ)",
    "khong_mo": "1/1",
-   "vung_ban": "1/4 (0915: Đỉnh 2 đúng kiểu, vượt trần 0,55%)",
+   "vung_ban": "2/5 (1015 vùng 60.568–60.786 chứa 60.652)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "1/24 DUNG · 10 MOT_PHAN · 13 SAI",
+   "huong_nen": "2/26 DUNG · 12 MOT_PHAN · 12 SAI",
    "huong_dau_ngay": "1/1 (LÊN đúng)",
-   "bien_nen_lon": "0/5 · 0915 MỘT PHẦN (đúng hướng hồi, vượt 60.456)"
+   "bien_nen_lon": "0/5 · 1015 chờ"
   },
   "phat_huy": [
-   "Lệnh chờ chạm lại cụm M (M7 4h/8h, M99 30m/M25 2h) sau đỉnh Bộ 5 2h — giữ A3 ở cụm M99 30m/M25 2h",
-   "Không mua đuổi khi cuối hồi đúng nến (+1,62% ≈ HOI 2h 1,6%) và có Đỉnh 2 phân kỳ"
+   "Lệnh chờ chạm lại cụm M (M7 4h/8h, M99 30m/M25 2h, nay M7 2h/M99 1h-2h) sau đỉnh Bộ 5 2h — A1 kỳ này",
+   "Không mua đuổi khi Bộ 5 2h đã có đỉnh phân kỳ RSI 5m (3 đỉnh 69,9 → 66,8 → 59,8)"
   ],
   "tu_sua": [
-   "Vùng bán Đỉnh 2 Bộ 5 2h bị vượt 2 kỳ liền (0815 +0,29%, 0915 +0,55%) vì kẹp trần M99 2h khi 2h đang chạy trên · SIẾT: vùng bán = giá lúc RSI 5m cực trị + 0,31% → +0,67% (bảng Đỉnh A14 2h), chỉ cắt theo M99 2h khi nến 2h đã ĐÓNG dưới; hạn 22:15 30/11"
+   "Vùng bán Bộ 5 2h theo bảng Đỉnh A14 (siết 10:15) chứa Đỉnh 3 60.652 → giữ tới 22:15",
+   "Rũ sau đỉnh khi 2h đã đóng trên M99 2h: SIẾT vùng mua chạm lại về cụm M7 2h ≈ M99 1h ≈ M99 2h (nông), cụm M99 30m chỉ khi 2h đóng lại dưới M99 2h; hạn 23:15 30/11"
   ],
   "de_xuat_ba": [
-   "Bỏ lỡ kỳ 0915: vùng Hoi 59,46–59,80k đặt ở cụm M sâu, giá chỉ rũ 59.886 (M7 2h) rồi lên 60.613 — Ba xem có muốn thêm mức chạm M7 2h (luật nới, con không tự thêm)",
-   "#160/#161 force_exit 09:11 (−0,10/−0,25%) khi lệnh đang đúng hướng — Ba xem do bấm tay hay bot"
+   "#160/#161 force_exit 09:11 (−0,10/−0,25%) khi lệnh đang đúng hướng — Ba xem bấm tay hay bot",
+   "Bỏ lỡ kỳ 0915 (rũ chỉ tới M7 2h) — chỉ ghi lại, con không tự thêm vùng"
   ]
  },
  "tu_sua": [
@@ -7830,6 +7860,12 @@
    "het_han": "2026-11-30T22:15:00+07:00",
    "sai": "Vùng bán Đỉnh 2 Bộ 5 2h vượt 2 kỳ liền (0815 +0,29%, 0915 +0,55%) do kẹp trần M99 2h khi 2h đang chạy trên",
    "sua": "vùng bán = giá lúc RSI 5m cực trị + 0,31% → +0,67% (A14), chỉ cắt theo M99 2h khi nến 2h đã ĐÓNG dưới"
+  },
+  {
+   "tu": "2026-11-30T11:15:00+07:00",
+   "het_han": "2026-11-30T23:15:00+07:00",
+   "sai": "Kỳ 0915/1015 đặt vùng rũ ở cụm M99 30m sâu trong khi 2h đã/đang đóng trên M99 2h → giá chỉ rũ nông",
+   "sua": "khi nến 2h đã ĐÓNG trên M99 2h: vùng mua chạm lại = cụm M7 2h ≈ M99 1h ≈ M99 2h; cụm M99 30m chỉ dùng khi 2h đóng lại dưới M99 2h (chỉ SIẾT vị trí vùng)"
   }
  ],
  "thong_ke_ghi_chu": [
