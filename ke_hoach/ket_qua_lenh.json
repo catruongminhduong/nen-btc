@@ -1,65 +1,9 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-11-30T19:25:46+07:00",
+ "cap_nhat_luc": "2026-11-30T20:56:51+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
-  {
-   "trade_id": 154,
-   "cap": "ETH/USDT",
-   "enter_tag": "D7KH_CHO:KH-2026-11-28-0015-A1",
-   "lenh_cho_id": "KH-2026-11-28-0015-A1",
-   "ma_ke_hoach": "KH-2026-11-28-0015",
-   "mo_luc": "2026-11-28T20:41:02+07:00",
-   "gia_mo": 1642.21,
-   "btc_luc_mo": 59119.56,
-   "dong_luc": "2026-11-28T22:26:07+07:00",
-   "gia_dong": 1646.67,
-   "loi_pct_sau_phi": 0.07,
-   "ly_do_dong": "d7kh_mocb_ban_het",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-11-28T20:41:07+07:00",
-     "gia": 1641.98,
-     "gia_btc": 59104.24,
-     "stake": 369.12,
-     "von": null
-    },
-    {
-     "luc": "2026-11-28T20:42:02+07:00",
-     "gia": 1642.68,
-     "gia_btc": 59150.2,
-     "stake": 184.47,
-     "von": null
-    }
-   ],
-   "gia_btc_tb": 59119.56
-  },
-  {
-   "trade_id": 155,
-   "cap": "DOGE/USDT",
-   "enter_tag": "D7KH_T2_12h",
-   "lenh_cho_id": "2026-11-28T13:40:00+00:00",
-   "ma_ke_hoach": "KH-2026-11-28-2015",
-   "mo_luc": "2026-11-28T20:42:02+07:00",
-   "gia_mo": 0.05641,
-   "btc_luc_mo": 59150.2,
-   "dong_luc": "2026-11-28T21:43:07+07:00",
-   "gia_dong": 0.05662,
-   "loi_pct_sau_phi": 0.17,
-   "ly_do_dong": "d7kh_hoi_san",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-11-28T20:42:02+07:00",
-     "gia": 0.05641,
-     "gia_btc": 59150.2,
-     "stake": 184.57,
-     "von": null
-    }
-   ]
-  },
   {
    "trade_id": 156,
    "cap": "ETH/USDT",
@@ -259,6 +203,31 @@
      "von": "NUA"
     }
    ]
+  },
+  {
+   "trade_id": 165,
+   "cap": "ETH/USDT",
+   "enter_tag": "D7KH_CHO:KH-2026-11-30-2015-A1",
+   "lenh_cho_id": "KH-2026-11-30-2015-A1",
+   "ma_ke_hoach": "KH-2026-11-30-2015",
+   "mo_luc": "2026-11-30T20:33:02+07:00",
+   "gia_mo": 1656.92,
+   "btc_luc_mo": 59449.07,
+   "dong_luc": null,
+   "gia_dong": null,
+   "loi_pct_sau_phi": null,
+   "ly_do_dong": null,
+   "trang_thai": "dang_mo",
+   "lan_mua": [
+    {
+     "luc": "2026-11-30T20:33:07+07:00",
+     "gia": 1656.92,
+     "gia_btc": 59529.61,
+     "stake": 363.2,
+     "von": "NUA"
+    }
+   ],
+   "loi_pct_hien_tai": -0.87
   }
  ],
  "lenh_cho_bi_chan": [
