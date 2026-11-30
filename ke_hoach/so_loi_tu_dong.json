@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-30T06:15:00+07:00",
+ "cap_nhat": "2026-11-30T07:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -5872,6 +5872,42 @@
    "ket_qua": "MOT_PHAN",
    "ma_loi": "B7",
    "luc": "2026-11-30T06:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0615",
+   "moc": "🔚 (1)(2) cuối nến/đóng",
+   "du": "đi ngang trong nén 59.200–59.577, không thủng 59.200 trước 07:00; 3D/Tuần đóng 59,3–59,5k",
+   "that": "quét 58.764 lúc 06:07 rồi lên thẳng, đóng 60.013",
+   "ket_qua": "SAI",
+   "ma_loi": "LT-BA-29-1540",
+   "luc": "2026-11-30T07:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-2215",
+   "moc": "lệnh chờ A3 (#157)",
+   "du": "59.480–59.900 hồi còn 1,9%",
+   "that": "#157 ETH −1,63% trailing 06:07",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T07:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0315",
+   "moc": "+4h 07:15",
+   "du": "LEN 59.850–60.650",
+   "that": "60.013 trong vùng; râu 58.764 chạm mức đổi 59.440 rồi quay lại",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T07:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-29-1915",
+   "moc": "+12h 07:15",
+   "du": "XUONG 58.300–58.800",
+   "that": "60.013, vượt mức đổi 59.800",
+   "ket_qua": "SAI",
+   "ma_loi": "B2",
+   "luc": "2026-11-30T07:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -6296,7 +6332,7 @@
    "trang_thai": "de_xuat_ba_duyet",
    "ket_qua": {
     "giup": 39,
-    "khong_giup": 16
+    "khong_giup": 17
    },
    "ghi_nhan": [
     "09:25 20/11: áp lần đầu cho KH-0925 — Bộ 5 1h 1,70%, 2h 1,79% → +4h thủng 60.540/vượt 63.070; +8h 60.570/63.240; +12h 60.180/62.840",
@@ -6330,7 +6366,8 @@
     "04:15 23/11: tâm lộ trình theo giá, KH-0015 +4h / KH-2015 +8h / KH-1615 +12h đều DUNG → giup",
     "05:15 23/11: KH-0115 +4h, KH-2115 +8h, KH-1715 +12h DUNG (đóng 60.954 trong biên, không chạm mức đổi) → giup +3; áp cho KH-0515 (thung 59.650/59.700/59.800, vuot 62.350/62.700/62.900)",
     "09:15 23/11: KH-0515 +4h DUNG (đóng 60.873 trong biên, không chạm mức đổi) → giup +1; hết hạn 09:25, áp lần cuối cho KH-0915 (thung 59.800/59.700/59.800, vuot 62.000/62.320/62.420)",
-    "06:15 26/11: áp cho KH-0615 — mức đổi trên +4h 60.650 (≥ Đỉnh 3 × 1,002)"
+    "06:15 26/11: áp cho KH-0615 — mức đổi trên +4h 60.650 (≥ Đỉnh 3 × 1,002)",
+    "07:15 30/11: KH-0315 +4h MOT_PHAN (râu 58.764 chạm mức đổi 59.440 rồi quay lại) → khong_giup +1; áp KH-0715 thủng 58.580"
    ],
    "de_xuat_ba_duyet": true
   },
@@ -6368,7 +6405,8 @@
     "03:15 23/11: áp cho KH-0315 — Thu lúa 1h 60.880 = min(đỉnh xả, max(M7 1h 60.879, M7 2h 60.650)); mép trên vùng 60.515 ≤ 60.880/1,006; chưa chấm",
     "05:15 23/11: áp cho KH-0515 — 1h 61.120 (trên giá lúc lập, đỉnh nến 1h 04:00), 2h 61.647; mép trên vùng rũ 60.520 ≤ 61.120/1,006",
     "09:15 23/11: KH-0515 Thu lúa 1h 61.120 và KH-0615 Thu lúa 1h 61.250 đều chạm (đỉnh 61.464 lúc 07:30) → giup +2; áp cho KH-0915 — 1h 61.030 = max(M7 1h 61.031, M7 2h 60.900), mép trên vùng 60.620 ≤ 61.030/1,006",
-    "12:15 23/11: KH-1015 thu_lua 1h 61.010/2h 61.250 chạm (đỉnh 61.960) → giup +1; áp KH-1215: 1h 61.490 (đỉnh nến 11:15)"
+    "12:15 23/11: KH-1015 thu_lua 1h 61.010/2h 61.250 chạm (đỉnh 61.960) → giup +1; áp KH-1215: 1h 61.490 (đỉnh nến 11:15)",
+    "07:15 30/11: áp cho KH-0715 — đáy 58.764; 1h = min(61.000, max(M7 1h 60.046, M7 2h 59.829)) = 60.046; mép trên A1 59.690 (≤ 59.688 làm tròn)"
    ],
    "de_xuat_ba_duyet": true
   },
@@ -6678,7 +6716,7 @@
    "khong_duoc_bo": true,
    "ket_qua": {
     "giup": 5,
-    "khong_giup": 3
+    "khong_giup": 4
    },
    "ghi_nhan": [
     "16:15 29/11: chấm 🔚 kỳ 1515 — đáy phụ cuối Tuần 58.440 trúng mức rũ sâu KHD 58,46k (MỘT PHẦN so vùng 58,8–59,05k) → giup +1; kỳ 1615 ghi đủ 4 ý, lộ trình nối qua 07:00 30/11",
@@ -6693,7 +6731,8 @@
     "03:15 30/11: KH-0215 🔚(1) nhánh đi ngang 60,35–60,9k DUNG → giup +1",
     "04:15 30/11: chấm 🔚 kỳ 0315 mục (1) — nén cuối nến thủng xuống, về 59.972 (đúng chiều rút về M7 2h, sớm ~1h) → DUNG, giup +1; kỳ 0415 ghi đủ 4 ý, lộ trình nối qua 07:00",
     "05:15 30/11: chấm 🔚 kỳ 0415 mục (1) — rũ đúng chiều nhưng sâu 59.233 < mức 59.390 → MỘT PHẦN (không cộng/trừ); luật Ba chốt giữ nguyên; kỳ 0515 ghi đủ 4 ý, lộ trình nối qua 07:00",
-    "06:15 30/11: chấm 🔚 kỳ 0515 — (1) cuối nến đoán hồi 59,8–60,08k, thật nén 59,20–59,58k → SAI; kỳ này ghi lại 4 ý theo KHD 0612"
+    "06:15 30/11: chấm 🔚 kỳ 0515 — (1) cuối nến đoán hồi 59,8–60,08k, thật nén 59,20–59,58k → SAI; kỳ này ghi lại 4 ý theo KHD 0612",
+    "07:15 30/11: chấm 🔚 kỳ 0615 (1)(2) SAI — quét 58.764 rồi đóng 60.013 (dự nén 59,2–59,58k, đóng 59,3–59,5k) → khong_giup +1; kỳ 0715 ghi đủ 4 ý, biên dưới theo mức 75% Bộ 5 4h, lộ trình nối qua đầu nến mới"
    ]
   },
   {
@@ -6705,12 +6744,13 @@
    "het_han": "2026-12-03T05:15:00+07:00",
    "trang_thai": "dang_ap",
    "ket_qua": {
-    "giup": 0,
+    "giup": 1,
     "khong_giup": 0
    },
    "ghi_nhan": [
     "05:15 30/11: tạo; Đáy 1 đã qua mức tv nên kỳ này áp cho A2 = Đáy 2 (59.350 → 58.950)",
-    "06:15 30/11: A2 theo luật khớp 05:31 BTC 59.300 (#159 −0,59%, #157 mua thêm), đáy 59.200 chưa thủng dừng 58.650 → chờ; kỳ này vùng rũ 58.960–59.200 dưới mức tv 59.390"
+    "06:15 30/11: A2 theo luật khớp 05:31 BTC 59.300 (#159 −0,59%, #157 mua thêm), đáy 59.200 chưa thủng dừng 58.650 → chờ; kỳ này vùng rũ 58.960–59.200 dưới mức tv 59.390",
+    "07:15 30/11: A2 (theo luật, Đáy 2) → #159 DOGE +0,85% → giup +1; kỳ này không áp (RSI 15m 54,6)"
    ]
   }
  ],
@@ -7341,54 +7381,57 @@
    "so_lan_dung": 1,
    "tu": "2026-11-30T05:15:00+07:00",
    "het_han": "2026-12-03T05:15:00+07:00"
+  },
+  {
+   "cach": "Lệnh chờ Đáy 2 B3 5m + bán hồi chạm M99 5m (#159 +0,85%)",
+   "so_lan_dung": 1,
+   "tu": "2026-11-30T07:15:00+07:00",
+   "het_han": "2026-12-03T07:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-29T18:15:00+07:00",
-  "den": "2026-11-30T06:15:00+07:00",
+  "tu": "2026-11-29T19:15:00+07:00",
+  "den": "2026-11-30T07:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 2,
+   "so_lenh": 3,
    "thang": 1,
-   "thua": 1,
-   "tong_pct": -1.2,
-   "dang_giu": "#157 ETH −0,83% (A3 04:02 BTC 59.913 + A2 05:31 BTC 59.300, TB 59.710) · #159 DOGE −0,59% (A2 05:31 BTC 59.300)",
+   "thua": 2,
+   "tong_pct": -2.46,
+   "chi_tiet": "#157 ETH −1,63% (A3 04:02 BTC 59.913 + A2 05:31, trailing 06:07 đáy 58.764) · #158 DOGE −1,68% (A3, stop 05:10) · #159 DOGE +0,85% (A2 05:31 BTC 59.300, bán hồi M99 5m 06:52)",
    "loi_theo_nhom": {
     "cuoi_nhip_dung_nen": 1,
     "mua_hoi_du": 0,
     "day_nho_giua_nhip_lon": 0,
     "cuoi_hoi": 0,
-    "dau_nhip_xuong": 1,
+    "dau_nhip_xuong": 2,
     "LOI_MOI": 0
    }
   },
-  "tong": 64,
-  "dung": 14,
-  "sai": 28,
-  "mot_phan": 19,
+  "tong": 66,
+  "dung": 16,
+  "sai": 29,
   "bo_lo": 1,
-  "cho": 2,
-  "ty_le_dung_pct": 50.0,
+  "cho": 1,
+  "ty_le_dung_pct": 33.3,
   "theo_loai": {
-   "mo_vung_mua": "1/2 lệnh thật đóng (#156 +0,48% · #158 −1,68%) · A2 khớp đang −0,6% (chờ)",
-   "khong_mo": "2/2 (0215, 0315 không mua giữa nén/cuối hồi)",
-   "vung_ban": "1/1 (Đỉnh 1 61.000 trong 60.865–61.460)",
+   "mo_vung_mua": "1/3 lệnh thật (#159 +0,85% · #157/#158 A3 thua) · vùng 0615 58.960–59.200 chạm rồi hồi +1,4% (không khớp)",
+   "khong_mo": "2/2",
+   "vung_ban": "1/1 (#159 bán M99 5m +0,85%)",
    "ban_khan_cap": "0/0",
-   "huong_nen": "2/21 mốc DUNG · 9 MOT_PHAN · 10 SAI",
+   "huong_nen": "3/24 mốc DUNG",
    "huong_dau_ngay": "chờ",
-   "bien_nen_lon": "0/3 (0415 MỘT PHẦN · 0515 (1) SAI)"
+   "bien_nen_lon": "0/4 (0415 · 0515 · 0615 SAI cuối nến)"
   },
   "phat_huy": [
-   "Không mua giữa nén 15m < 1%, chỉ mua rũ có phân kỳ (đúng 12 lần) → kỳ này áp: không mở Hồi 59,38–59,56k, vùng mua dưới biên dưới 59.200",
-   "Lệnh chờ Day2 ở đáy dừng thật, ½ vốn (#156 +0,48%) → giữ A2/A1"
+   "Lệnh chờ Đáy 2 B3 5m + bán hồi chạm M99 5m (#159 +0,85%) → kỳ này lệnh chờ ở chạm lại cụm M dưới đỉnh, bán theo M99"
   ],
   "tu_sua": [
-   "🔚 (1) kỳ 0515 đoán hồi lên 59,8–60,08k trước 07:00 nhưng giá nén 59,20–59,58k · vì sau rũ thẳng nến 2h #2 thường đi ngang (quãng nghỉ ~4 nến về M7), không hồi ngay · kỳ này SIẾT: cuối nến chỉ ghi đi ngang trong biên nén, đích hồi tính sau Đáy 2 trong cửa sổ cuối nến 4",
-   "Vùng Hồi 0515 59.380–59.560 nằm giữa nén 15m < 1% · kỳ này SIẾT: bỏ vùng Hồi, chỉ vùng rũ dưới biên dưới 58.960–59.200"
+   "🔚 sai 3 kỳ liền (0415/0515/0615): cuối nến 3D/Tuần ghi 'đi ngang trong nén' nhưng giá quét râu 58.764 rồi lên thẳng · vì cuối nến lớn hay có râu quét thanh khoản tới mức 75% vượt thêm của Bộ 5 4h · kỳ này SIẾT: biên dưới cuối/đầu nến = mức 75% Bộ 5 4h, không lấy biên nén 15m",
+   "Vùng chạm lại: mép trên ≤ Thu lúa 1h ÷ 1,006 (LT-B10-3) → 59.690"
   ],
   "de_xuat_ba": [
-   "#158 DOGE cắt lỗ −1,68% (vượt trần −1,5% gồm phí, trượt giá nến 05:10) — Ba xem lại cắt lỗ DOGE",
-   "Câu hỏi kỳ trước (lệnh chờ khác id mua thêm cùng cặp): thực tế A2 đã mua thêm ETH (#157 lần 2) lúc 05:31 — bot đang cho mua thêm, Ba xác nhận có giữ vậy không",
-   "Bỏ lỡ 0115 (60,07k → 61.000) — chờ Ba chốt (luật nới)"
+   "#157 ETH −1,63% (trailing) và #158 DOGE −1,68% vượt trần −1,5% gồm phí — Ba xem lại trượt giá cắt lỗ",
+   "Vùng 0615 chạm 06:15 rồi hồi +1,4% mà bot không khớp (vùng thường chờ cò RSI) — Ba xem có muốn vùng Day2 đã có B3 khớp thẳng như lệnh chờ không (luật nới, chờ Ba chốt)"
   ]
  },
  "tu_sua": [
@@ -7578,6 +7621,18 @@
    "het_han": "2026-11-30T18:15:00+07:00",
    "sai": "Vùng Hồi 0515 59.380–59.560 nằm giữa nén 15m < 1%",
    "sua": "Vùng Hồi 0515 59.380–59.560 nằm giữa nén 15m < 1% · kỳ này SIẾT: bỏ vùng Hồi, chỉ vùng rũ dưới biên dưới 58.960–59.200"
+  },
+  {
+   "tu": "2026-11-30T07:15:00+07:00",
+   "het_han": "2026-11-30T19:15:00+07:00",
+   "sai": "🔚 sai 3 kỳ liền (0415/0515/0615): cuối nến 3D/Tuần ghi 'đi ngang trong nén' nhưng giá quét râu 58.764 rồi lên thẳng",
+   "sua": "🔚 sai 3 kỳ liền (0415/0515/0615): cuối nến 3D/Tuần ghi 'đi ngang trong nén' nhưng giá quét râu 58.764 rồi lên thẳng · vì cuối nến lớn hay có râu quét thanh khoản tới mức 75% vượt thêm của Bộ 5 4h · kỳ này SIẾT: biên dưới cuối/đầu nến = mức 75% Bộ 5 4h, không lấy biên nén 15m"
+  },
+  {
+   "tu": "2026-11-30T07:15:00+07:00",
+   "het_han": "2026-11-30T19:15:00+07:00",
+   "sai": "Vùng chạm lại: mép trên ≤ Thu lúa 1h ÷ 1,006 (LT-B10-3) → 59.690",
+   "sua": "Vùng chạm lại: mép trên ≤ Thu lúa 1h ÷ 1,006 (LT-B10-3) → 59.690"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -7684,6 +7739,14 @@
   {
    "luc": "2026-11-30T06:15:00+07:00",
    "de_xuat": "#158 DOGE cắt lỗ −1,68% vượt trần −1,5% gồm phí (trượt giá 05:10) — Ba xem lại cắt lỗ DOGE; A2 đã mua thêm ETH cùng cặp (#157 lần 2 lúc 05:31) — Ba xác nhận giữ cách này"
+  },
+  {
+   "luc": "2026-11-30T07:15:00+07:00",
+   "de_xuat": "#157 ETH −1,63% (trailing) và #158 DOGE −1,68% vượt trần −1,5% gồm phí — Ba xem lại trượt giá cắt lỗ"
+  },
+  {
+   "luc": "2026-11-30T07:15:00+07:00",
+   "de_xuat": "Vùng 0615 chạm 06:15 rồi hồi +1,4% mà bot không khớp (vùng thường chờ cò RSI) — Ba xem có muốn vùng Day2 đã có B3 khớp thẳng như lệnh chờ không (luật nới, chờ Ba chốt)"
   }
  ]
 }
