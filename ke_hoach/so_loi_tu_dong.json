@@ -7230,6 +7230,22 @@
    "ghi_nhan": [
     "16:15 30/11: áp cho KH-1615 — +4h XUỐNG, +8h NGANG (cửa sổ đáy chính), +12h LÊN (sau cửa sổ đáy, nối biên Tháng)"
    ]
+  },
+  {
+   "id": "LT-BA-30-1701",
+   "tu": "2026-11-30T17:01:00+07:00",
+   "ma_loi": "B10",
+   "luat": "KHÔNG MUA Ở NHÁNH NÔNG KHI CÒN NHÁNH SÂU HƠN — áp cả kế hoạch NGẮN và DÀI. Khi kế hoạch đã tính ra một nhánh xuống sâu hơn (dạng dốc thay vì đi ngang, hoặc RSI cực trị có thể dịch lên khung lớn hơn theo LT-BA-30-1524: Bộ 5 4h → 8h → 12h → nến 3D) mà đích của nhánh sâu nằm DƯỚI điểm dừng của vùng nông, hoặc dưới mức cắt lỗ của bot (giá BTC khoảng −1,3% từ giá mua), thì KHÔNG đặt lệnh chờ, vùng mua hay mua ngay ở vùng nông — kể cả nửa vốn, kể cả loại hồi — vì mua ở đó chắc bị cắt lỗ nếu nhánh sâu xảy ra. Vùng mua chính đặt ở đích nhánh sâu nhất đã tính mà chưa bị loại (giá theo % đúng cỡ + cụm M; giờ theo luật nằm gọn LT-BA-30-1524 và cửa sổ mục I), điểm dừng dưới mức 90% của đúng nến đó. Kế hoạch ghi trong chi_tiet: nhánh nông, nhánh sâu, vì sao nhánh sâu còn hay đã bị loại. Mẫu 30/11 17:01: vùng nông 59.000–59.220 (Bộ 5 4h đi ngang, dừng 58.600) trong khi nhánh sâu Bộ 5 12h ~57.559 (RSI 1h) và nến 3D ~57.328 (RSI 4h, chạm lại đáy 57.300) chưa bị loại → bỏ lệnh chờ A4 và các vùng/lệnh hồi quanh 59,0–59,6k.",
+   "can_cu": "Ba chốt 30/11 17:01: không đồng ý mua ở 59,0–59,22k dù nửa vốn khi biết còn có thể xuống 57k — 57 và 59 khác nhau, mua 59 sẽ bị cắt lỗ.",
+   "chua_chot": "Điều kiện coi nhánh sâu đã bị loại: Ba chưa chốt — kế hoạch nếu cho là đã loại thì phải ghi rõ lý do để kỳ sau chấm.",
+   "het_han": "khong_het_han",
+   "trang_thai": "ba_chot",
+   "khong_duoc_bo": true,
+   "ket_qua": {
+    "giup": 0,
+    "khong_giup": 0
+   },
+   "ghi_nhan": []
   }
  ],
  "phat_huy": [
