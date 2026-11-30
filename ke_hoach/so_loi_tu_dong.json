@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-11-30T15:15:00+07:00",
+ "cap_nhat": "2026-11-30T16:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6268,6 +6268,60 @@
    "ket_qua": "SAI",
    "ma_loi": "B2",
    "luc": "2026-11-30T15:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-1515",
+   "moc": "hồi nhỏ 15:00–17:00",
+   "du": "59,90–60,08k",
+   "that": "59.858 lúc 15:05 rồi rũ",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-1515",
+   "moc": "đáy chính 19:00–23:00 59.080–59.280",
+   "du": "rũ vào cửa sổ",
+   "that": "rũ SỚM 59.391 lúc 15:25 (nến 2h #2), trên vùng 0,19%",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "B6",
+   "luc": "2026-11-30T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-1515",
+   "moc": "bien_nen_lon (1)",
+   "du": "hồi 59,90–60,08 → đáy chính 19:00–23:00",
+   "that": "hồi 59.858, rũ sớm 59.391",
+   "ket_qua": "MOT_PHAN",
+   "ma_loi": "LT-BA-29-1540",
+   "luc": "2026-11-30T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-1215",
+   "moc": "+4h 16:15",
+   "du": "NGANG 60.150–60.600",
+   "that": "59.558 (1h 15:00), thủng mức đổi 59.840 không quay lại",
+   "ket_qua": "SAI",
+   "ma_loi": "B7",
+   "luc": "2026-11-30T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0815",
+   "moc": "+8h 16:15",
+   "du": "LEN 59.900–60.600",
+   "that": "59.558, ngược chiều",
+   "ket_qua": "SAI",
+   "ma_loi": "B2",
+   "luc": "2026-11-30T16:15:00+07:00"
+  },
+  {
+   "ke_hoach": "KH-2026-11-30-0415",
+   "moc": "+12h 16:15",
+   "du": "LEN 60.300–61.100",
+   "that": "59.558, ngược chiều (đã lên 60.652 rồi trả)",
+   "ket_qua": "SAI",
+   "ma_loi": "B2",
+   "luc": "2026-11-30T16:15:00+07:00"
   }
  ],
  "luat_tam": [
@@ -7012,7 +7066,7 @@
    "luat": "Mốc lo_trinh: chiều theo Bộ 5 2h/8h đang chạy; chỉ ghi NGANG/XUỐNG (hoặc NGANG/LÊN khi đang xuống) khi Bộ 5 đó đã có đỉnh/đáy chính phân kỳ ở nến #3–5 — chỉ áp lộ trình, không đụng vùng mua",
    "can_cu": "B2 lặp 2 lần trong 48h: KH-1015 +4h XUỐNG, KH-0715 +8h NGANG — cả hai gọi đổi chiều khi Bộ 5 2h thẳng lên chưa có đỉnh chính",
    "het_han": "2026-11-30T15:15:00+07:00",
-   "trang_thai": "de_xuat_ba_duyet",
+   "trang_thai": "het_han",
    "ket_qua": {
     "giup": 10,
     "khong_giup": 1
@@ -7037,7 +7091,8 @@
     "02:15 30/11: áp cho KH-0215 — đỉnh 61.000 #4 chưa phân kỳ → +4h ghi LÊN",
     "05:15 30/11: áp cho KH-0515 — Bộ 5 2h xuống chưa có đáy chính phân kỳ → +4h/+8h XUỐNG",
     "08:15 30/11: kỳ 0715 giữ LEN theo luật, giá 60.189 lên → chờ chấm 11:15; mốc XUONG kỳ 2015/0015 (không áp luật) SAI",
-    "10:15 30/11: mốc 0615/2215 XUỐNG ghi khi Bộ 5 2h chưa có Đỉnh 2 → SAI, đúng điều luật chặn; kỳ này chỉ ghi NGANG sau Đỉnh 2 phân kỳ → giup +1"
+    "10:15 30/11: mốc 0615/2215 XUỐNG ghi khi Bộ 5 2h chưa có Đỉnh 2 → SAI, đúng điều luật chặn; kỳ này chỉ ghi NGANG sau Đỉnh 2 phân kỳ → giup +1",
+    "16:15 30/11: hết hạn 15:15; đặt lại LT-B2-30-1615 vì B2 lặp 2 lần (0815 +8h, 0415 +12h)"
    ]
   },
   {
@@ -7065,7 +7120,8 @@
     "00:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3)",
     "01:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3), điểm dừng 57.850",
     "02:15 30/11: áp — đích lên theo Ngày/8h (8h thẳng tv 61,6k) cho mức đổi lộ trình",
-    "11:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237), dừng cỡ Ngày 56.950"
+    "11:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237), dừng cỡ Ngày 56.950",
+    "16:15 30/11: áp tiếp — nhịp lớn theo Ngày (đáy 58.237 B3), điểm dừng 58.600 trên đáy Ngày"
    ]
   },
   {
@@ -7101,7 +7157,8 @@
     "11:15 30/11: chấm 🔚 kỳ 1015 — (1)(3) chưa tới hạn (chờ); kỳ 1115 ghi đủ 4 ý, lộ trình nối 19:00/07:00",
     "12:15 30/11: kỳ 1115 bien_nen_lon (1) rũ 60,08–60,30k đúng (60.215) → giup +1",
     "14:15 30/11: chấm bien_nen_lon kỳ 1315 — rũ chiều 30/11 đúng chiều (59.948), chưa đủ giờ → chờ",
-    "15:15 30/11: chấm 🔚 kỳ 1415 mục (1) — rũ chiều 30/11 về 59.504 (14:36) trong vùng, không dưới 59.196 → DUNG, giup +1; kỳ 1515 ghi đủ 4 ý, lộ trình nối qua 07:00 01/12"
+    "15:15 30/11: chấm 🔚 kỳ 1415 mục (1) — rũ chiều 30/11 về 59.504 (14:36) trong vùng, không dưới 59.196 → DUNG, giup +1; kỳ 1515 ghi đủ 4 ý, lộ trình nối qua 07:00 01/12",
+    "16:15 30/11: chấm 🔚 kỳ 1515 ý (1) — hồi 59.858 (thiếu 59,90k), rũ sớm 59.391 lúc 15:25 trước cửa sổ → MỘT PHẦN, không cộng/trừ; kỳ 1615 ghi đủ 4 ý, nối qua biên Tháng 07:00 01/12"
    ]
   },
   {
@@ -7137,7 +7194,8 @@
     "khong_giup": 0
    },
    "ghi_nhan": [
-    "15:15 30/11: áp lần đầu — bảng giờ 9 khung (có 6h): T1 15m 12:15 · 30m 12:00 · 1h 12:00 · 2h 13:00 · 4h 11:00 (XUỐNG) · 6h 19:00 29/11 · 8h 15:00 29/11 (LÊN) · 12h 19:00 27/11 (19:00 29/11 không dứt khoát) · Ngày 27/11; MỐC TRÙNG 16:00, 17:00, 19:00, 23:00, 03:00, 07:00 01/12; cửa sổ đáy chính 19:00–23:00 → A4"
+    "15:15 30/11: áp lần đầu — bảng giờ 9 khung (có 6h): T1 15m 12:15 · 30m 12:00 · 1h 12:00 · 2h 13:00 · 4h 11:00 (XUỐNG) · 6h 19:00 29/11 · 8h 15:00 29/11 (LÊN) · 12h 19:00 27/11 (19:00 29/11 không dứt khoát) · Ngày 27/11; MỐC TRÙNG 16:00, 17:00, 19:00, 23:00, 03:00, 07:00 01/12; cửa sổ đáy chính 19:00–23:00 → A4",
+    "16:15 30/11: áp — T1 giữ nguyên (15m 12:15 #17 · 30m 12:00 #9 · 1h 12:00 #5 · 2h 13:00 #2 · 4h 11:00 #2 · 6h 19:00 29/11 #4 · 8h 15:00 29/11 #4 · 12h 19:00 27/11 #6 · Ngày 27/11 #4); MỐC TRÙNG 17:00, 19:00, 21:00, 23:00, 01:00, 03:00, 07:00 01/12"
    ]
   },
   {
@@ -7153,7 +7211,25 @@
     "giup": 0,
     "khong_giup": 0
    },
-   "ghi_nhan": []
+   "ghi_nhan": [
+    "16:15 30/11: áp lần đầu — xuất phát 60.652 10:45 · K 15m (RSI 31,1 lúc 15:15) → Bo5_4h · D ~22–28 giờ → 08:45–14:45 01/12 vượt biên Ngày/Tháng 07:00 01/12 → nối qua biên; nến 6h 13:00 chứa phần rũ nhanh (59.391 lúc 15:25 ≈ sau D/3 đã đi ~2,1%) · lệnh mua chính A4 cửa sổ 19:00–23:00 + 03:00–07:00; Đáy 1 trước cửa sổ chỉ NUA ăn hồi (A5)"
+   ]
+  },
+  {
+   "id": "LT-B2-30-1615",
+   "tu": "2026-11-30T16:15:00+07:00",
+   "ma_loi": "B2",
+   "luat": "Mốc lo_trinh: chiều theo Bộ 5 2h/4h đang chạy (T1 theo bảng giờ LT-BA-30-1445); khi 4h/2h đã đóng cắt xuống M7/M25 thì mốc trong Bộ 5 đó không ghi LÊN cho tới khi có đáy chính phân kỳ ở nến #3–5 hoặc cửa sổ đáy đã qua — chỉ áp lộ trình, không đụng vùng mua",
+   "can_cu": "B2 lặp 2 lần trong 48h: KH-0815 +8h LEN, KH-0415 +12h LEN (thật 59.558 ngược chiều) — lập trước/không theo Bộ 5 4h XUỐNG T1 11:00; nối tiếp LT-B2-27-1515 (giup 10, khong_giup 1)",
+   "het_han": "2026-12-03T16:15:00+07:00",
+   "trang_thai": "dang_ap",
+   "ket_qua": {
+    "giup": 0,
+    "khong_giup": 0
+   },
+   "ghi_nhan": [
+    "16:15 30/11: áp cho KH-1615 — +4h XUỐNG, +8h NGANG (cửa sổ đáy chính), +12h LÊN (sau cửa sổ đáy, nối biên Tháng)"
+   ]
   }
  ],
  "phat_huy": [
@@ -7808,17 +7884,24 @@
    "so_lan_dung": 1,
    "tu": "2026-11-30T15:15:00+07:00",
    "het_han": "2026-12-03T15:15:00+07:00"
+  },
+  {
+   "cach": "Đáy chính đặt trong cửa sổ trùng giờ / biên nối (LT-BA-30-1524), Đáy 1 trước cửa sổ chỉ NUA ăn hồi",
+   "so_lan_dung": 0,
+   "tu": "2026-11-30T16:15:00+07:00",
+   "het_han": "2026-12-03T16:15:00+07:00",
+   "ghi_chu": "mới áp, chờ chấm bằng lệnh thật"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-30T03:15:00+07:00",
-  "den": "2026-11-30T15:15:00+07:00",
+  "tu": "2026-11-30T04:15:00+07:00",
+  "den": "2026-11-30T16:15:00+07:00",
   "lenh_that": {
    "so_lenh": 7,
    "thang": 2,
    "thua": 5,
    "tong_pct": -3.5,
-   "dang_giu": "không (ket_qua_lenh 14:43: #162/#163 force_exit 14:42 −0,72/+0,03%; A3 chạm 14:35 chưa thấy lệnh)",
+   "dang_giu": "không (ket_qua_lenh 15:28: không lệnh mới; A3 bị chặn xuyen_vung 15:21)",
    "loi_theo_nhom": {
     "cuoi_nhip_dung_nen": 1,
     "mua_hoi_du": 4,
@@ -7829,32 +7912,31 @@
    }
   },
   "tong": 31,
-  "dung": 12,
-  "sai": 13,
+  "dung": 11,
+  "sai": 14,
   "bo_lo": 1,
-  "cho": 3,
-  "ty_le_dung_pct": 46.2,
+  "cho": 5,
+  "ty_le_dung_pct": 42.3,
   "theo_loai": {
-   "mo_vung_mua": "5/10 (đúng 0315/0415/0515/0615-A2, 0715-A1 · sai 0315/0415-A3, 0815-A2, 1115/1215-A1 · bỏ lỡ 0915 · chờ 1015, 1315, 1415)",
+   "mo_vung_mua": "5/11 (đúng 0415/0515/0615-A2, 0715-A1, 1415-A3 chạm đúng · sai 0415-A3, 0815-A2, 1115/1215-A1, 1515-A3 bị chặn khi rũ xuyên · bỏ lỡ 0915 · chờ 1515-A4)",
    "khong_mo": "1/1",
-   "vung_ban": "2/6 (vùng bán 60.741–61.031 trượt đỉnh 60.652)",
+   "vung_ban": "2/6",
    "ban_khan_cap": "0/0",
-   "huong_nen": "mốc tới hạn 15:15: 0 đúng · 1 một phần · 2 sai",
+   "huong_nen": "mốc tới hạn 16:15: 0 đúng · 0 một phần · 3 sai",
    "huong_dau_ngay": "1/1 (LÊN, Ngày dừng giữ)",
-   "bien_nen_lon": "3/9"
+   "bien_nen_lon": "3/10 (1515 ý (1) MỘT PHẦN)"
   },
   "phat_huy": [
-   "Lệnh chờ ở mức tv NGANG Bộ 5 2h xuống trùng cụm M99 30m/M25 2h (A3 59,48–59,66k) → giá chạm 59.504 đúng vùng 14:35 — dùng lại cho đáy chính đêm (A4)",
-   "Bỏ vùng chạm lại nông khi Đỉnh sau thấp hơn + 2h đóng dưới M99 2h (kỳ 1315) — đúng thêm 1 lần"
+   "Vùng đáy ở mức tv NGANG Bộ 5 2h trùng cụm M99 30m/M25 2h chạm đúng (59.504, 59.391) — dùng lại cho Đáy 1 ăn hồi 59,40–59,58k",
+   "Đáy chính đặt trong cửa sổ trùng giờ (LT-BA-30-1524) thay vì mua giữa nhịp — giữ A4"
   ],
   "tu_sua": [
-   "Vùng Hồi ở cụm M7 1h/2h trên Đáy 1 (1115/1215-A1 60,08–60,30k) thủng → khi 4h đã đóng dưới M25 4h chỉ đặt vùng ở Đáy 1/cụm M99 30m và đáy chính cửa sổ trùng giờ (hạn 03:15 01/12)",
-   "Giữ tự sửa 1315 (hạn 01:15 01/12)"
+   "Mốc lộ trình 0815/0415 ghi LÊN khi Bộ 5 4h/2h đã cắt xuống → SAI 2 lần (B2): đặt lại luật tạm LT-B2-30-1615 (chiều mốc theo Bộ 5 2h/4h đang chạy, chỉ đổi chiều khi đã có đáy/đỉnh chính ở nến #3–5)",
+   "Lệnh chờ Đáy 1 sát mép (A3 59.480) bị rũ xuyên 0,02% → bot chặn: vùng Đáy 1 kéo mép dưới tới đáy vừa tạo −0,02% (59.380) — chỉ SIẾT vị trí vùng"
   ],
   "de_xuat_ba": [
-   "#162/#163 force_exit 14:42 (−0,72/+0,03%) ngay sau đáy rũ 59.504 — Ba xem bấm tay hay bot",
-   "A3 chạm 14:35 (59.504 trong 59.480–59.660) nhưng ket_qua_lenh 14:43 chưa có lệnh A3 — Ba xem bot có khớp không",
-   "Ba đã chọn A (14:41) 'chưa tới cửa sổ trùng giờ thì chưa mua' — kỳ này chỉ ghi von NUA cho A3 (ngoài cửa sổ) và HET cho A4 (trong cửa sổ), chờ Ba chốt nạp vào lời dặn"
+   "A3 bị chặn 'xuyen_vung' (low 59.470 < 59.480) rồi giá rũ tiếp 59.391 và về 59.52k — Ba xem luật xuyên vùng có muốn giữ (đã tránh mua dao rơi 0,15%)",
+   "Luật 'chưa tới cửa sổ trùng giờ thì chưa mua' (Ba chọn A 14:41) chưa nạp — kỳ này vẫn chia NUA (Đáy 1 ngoài cửa sổ) / HET (đáy chính trong cửa sổ)"
   ]
  },
  "tu_sua": [
@@ -8098,6 +8180,12 @@
    "het_han": "2026-12-01T03:15:00+07:00",
    "sai": "Vùng Hồi/lệnh chờ ở cụm M7 1h/2h trên Đáy 1 (1115/1215-A1 60,08–60,30k) thủng dừng 59.600 (#162 −0,72%)",
    "sua": "khi nến 4h đã đóng dưới M25 4h: chỉ đặt vùng ở Đáy 1/cụm M99 30m–M25 2h và đáy chính trong cửa sổ trùng giờ; không đặt ở cụm M7 1h/2h (chỉ SIẾT vị trí vùng)"
+  },
+  {
+   "tu": "2026-11-30T16:15:00+07:00",
+   "het_han": "2026-12-01T04:15:00+07:00",
+   "sai": "Lệnh chờ Đáy 1 A3 mép dưới 59.480 sát đáy 59.504 → rũ xuyên 0,02% bị bot chặn xuyen_vung, giá rũ tiếp 59.391",
+   "sua": "vùng/lệnh chờ ăn hồi Đáy 1 đặt mép dưới ≤ đáy vừa tạo − 0,02% và mép trên dưới cụm M99 30m (chỉ SIẾT vị trí vùng)"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -8228,6 +8316,10 @@
   {
    "luc": "2026-11-30T15:15:00+07:00",
    "de_xuat": "A3 chạm 14:35 (59.504 trong 59.480–59.660) nhưng ket_qua_lenh 14:43 chưa có lệnh A3 — Ba xem bot có khớp không"
+  },
+  {
+   "luc": "2026-11-30T16:15:00+07:00",
+   "de_xuat": "A3 (59.480–59.620) bị bot chặn xuyen_vung 15:21 (low 59.470), giá rũ tiếp 59.391 rồi về 59,52k — Ba xem có giữ luật chặn xuyên vùng cho lệnh chờ ăn hồi"
   }
  ]
 }
