@@ -42,7 +42,7 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
 
 ### Bước 2 — Dốc nào đang chạy → `truc_dai.bo5_2h`, `bo5_8h`, `bo5_12h_30m`, `nhip_lon`
 
-1. Quét RSI các khung DH. Khung LỚN NHẤT có cực trị đúng phía M99 = K → đỉnh/đáy của Bộ 5 nến NH(K). Khung kế trên còn ở bên kia M99 = trần/sàn: nến lớn hơn chưa đổi hướng.
+1. Quét RSI các khung DH. Cực trị chỉ tính khi RSI TRÊN 60 (đỉnh) / DƯỚI 40 (đáy); 40–60 là bậc nghỉ [Ba chốt ngày 01/12]. Nhiều khung cùng có cực trị đúng phía M99 → K = khung LỚN NHẤT mà % đi từ điểm xuất phát đã tới tv của dạng (BANG_SO mục 1); giờ là thước thứ 3, chỉ xác nhận thêm (không dùng giờ để chọn khung) → đỉnh/đáy của Bộ 5 nến NH(K). Khung kế trên còn ở bên kia M99 = trần/sàn: nến lớn hơn chưa đổi hướng.
 2. Mỗi Bộ 5 ghi: T1 · nến #mấy · cuối nến 4 · hết Bộ 5 · DẠNG · XÂY NẾN NÀO. Ghi ĐỦ các khung 15m → Ngày. DH 1h – TRH 4h – nến 3D là một bộ.
    - THẲNG (lên/xuống) = % cao, đang xây nến lớn nào.
    - NGANG = % ít, quãng nối 2 nến hoặc nến Đj.
