@@ -1,33 +1,9 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-02T04:57:11+07:00",
+ "cap_nhat_luc": "2026-12-02T05:42:31+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
-  {
-   "trade_id": 159,
-   "cap": "DOGE/USDT",
-   "enter_tag": "D7KH_DUOI:KH-2026-11-29-2115-A2",
-   "lenh_cho_id": "KH-2026-11-29-2115-A2",
-   "ma_ke_hoach": "KH-2026-11-29-2115",
-   "mo_luc": "2026-11-30T05:31:03+07:00",
-   "gia_mo": 0.05682,
-   "btc_luc_mo": 59300.85,
-   "dong_luc": "2026-11-30T06:52:11+07:00",
-   "gia_dong": 0.05742,
-   "loi_pct_sau_phi": 0.85,
-   "ly_do_dong": "d7kh_hoi_m99",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-11-30T05:31:17+07:00",
-     "gia": 0.05682,
-     "gia_btc": 59300.85,
-     "stake": 91.88,
-     "von": "NUA"
-    }
-   ]
-  },
   {
    "trade_id": 160,
    "cap": "ETH/USDT",
@@ -229,11 +205,11 @@
    "mo_luc": "2026-12-02T04:06:02+07:00",
    "gia_mo": 1680.16,
    "btc_luc_mo": 60272.42,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-02T05:38:01+07:00",
+   "gia_dong": 1659.88,
+   "loi_pct_sau_phi": -1.4,
+   "ly_do_dong": "d7kh_thung_dd_btc",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-02T04:06:02+07:00",
@@ -242,8 +218,7 @@
      "stake": 360.23,
      "von": "HET"
     }
-   ],
-   "loi_pct_hien_tai": -0.22
+   ]
   },
   {
    "trade_id": 170,
@@ -254,11 +229,11 @@
    "mo_luc": "2026-12-02T04:06:02+07:00",
    "gia_mo": 0.05914,
    "btc_luc_mo": 60272.42,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-02T05:37:41+07:00",
+   "gia_dong": 0.05835,
+   "loi_pct_sau_phi": -1.53,
+   "ly_do_dong": "stop_loss",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-02T04:06:16+07:00",
@@ -267,8 +242,7 @@
      "stake": 360.34,
      "von": "HET"
     }
-   ],
-   "loi_pct_hien_tai": -0.47
+   ]
   }
  ],
  "lenh_cho_bi_chan": [
