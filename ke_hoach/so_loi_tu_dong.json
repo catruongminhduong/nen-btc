@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T17:15:00+07:00",
+ "cap_nhat": "2026-12-01T18:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6853,6 +6853,30 @@
    "ke_hoach": "KH-2026-12-01-1615",
    "ma_loi": "BO_LO",
    "mo_ta": "không mua sát đỉnh ở 60,92k (tới vùng bán < 1,5%) → 61.294 (+0,61%) rồi về 60.960 — bỏ lỡ biên, không nới luật"
+  },
+  {
+   "luc": "2026-12-01T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1415",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 18:15: dự LEN 60.350–60.950 → 61.301, đúng chiều ngoài vùng (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1015",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 18:15: dự NGANG 59.450–60.250 → 61.301, vượt mức đổi 60.800 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0615",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 18:15: dự LEN 59.350–59.900 → 61.301, vượt mức đổi 60.400 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1715",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mua ở 60,95k (tới trần M99 4h < 0,6%) → 61.365 (+0,67%) — chỉ ghi, không nới luật"
   }
  ],
  "luat_tam": [
@@ -8476,10 +8500,11 @@
   },
   {
    "cach": "Vùng bán sát trần M99 khung DH kế tiếp khi vùng % Bộ 5 8h nằm trên trần (0015: 60.200–60.290 chứa đỉnh chính 60.241, râu qua M99 1h)",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-11-30T01:15:00+07:00",
    "het_han": "2026-12-03T01:15:00+07:00",
-   "ghi_chu_1715": "1615 vùng 61.050–61.340 (trần M99 4h 61.348) chứa đỉnh 61.294"
+   "ghi_chu_1715": "1615 vùng 61.050–61.340 (trần M99 4h 61.348) chứa đỉnh 61.294",
+   "ghi_chu_1815": "1715 vùng 61.266–61.348 chứa đỉnh 61.365 (râu qua 17 USD, 1h đóng dưới)"
   },
   {
    "cach": "Không mua ngay khi hồi còn < 0,6% tới mục tiêu HOI[K_len] sau khi bỏ lỡ (0215: 60,62k → 60,92k còn 0,5%)",
@@ -8607,20 +8632,20 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T05:15:00+07:00",
-  "den": "2026-12-01T17:15:00+07:00",
+  "tu": "2026-12-01T06:15:00+07:00",
+  "den": "2026-12-01T18:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0
   },
-  "tong": 48,
-  "dung": 17,
-  "sai": 23,
-  "bo_lo": 6,
-  "cho": 2,
-  "ty_le_dung_pct": 35.4
+  "tong": 51,
+  "dung": 18,
+  "sai": 25,
+  "bo_lo": 7,
+  "cho": 1,
+  "ty_le_dung_pct": 35.3
  },
  "tu_sua": [
   {
@@ -8985,6 +9010,13 @@
    "het_han": "2026-12-02T04:15:00+07:00",
    "sai": "B7 mốc lộ trình đoán thấp lặp (3 mốc 16:15; 1215 lập sau tự sửa 11:15)",
    "sua": "SIẾT lộ trình (không đụng vùng mua): mốc trong Bộ 5 4h LÊN trước cuối nến 4 lấy giá tới vùng bán/trần M99 4h; doi_neu_vuot đặt TRÊN trần M99 4h (kỳ này 61.500)"
+  },
+  {
+   "luc": "2026-12-01T18:15:00+07:00",
+   "tu": "2026-12-01T18:15:00+07:00",
+   "het_han": "2026-12-02T06:15:00+07:00",
+   "sai": "B7 mốc lộ trình 1015/0615 đoán thấp (vượt mức đổi), lặp ≥2 lần/12h",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): tâm biên = giá hiện tại nghiêng theo hướng (CACH 5g), không đặt tâm ở cụm M rũ dự kiến; sau Đỉnh chính 4h chỉ ghi XUỐNG cho mốc đã qua cuối nến 4"
   }
  ],
  "thong_ke_ghi_chu": [
