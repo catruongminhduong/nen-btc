@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T15:15:00+07:00",
+ "cap_nhat": "2026-12-01T16:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6811,6 +6811,24 @@
    "ke_hoach": "KH-2026-12-01-0315",
    "ma_loi": "B7",
    "mo_ta": "+12h 15:15: dự LEN 58.800–59.400 → 60.698, vượt mức đổi 59.900 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T16:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1215",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 16:15: dự NGANG 59.900–60.650 → 60.902, vượt mức đổi 60.800 (SAI) — lập sau tự sửa 11:15"
+  },
+  {
+   "luc": "2026-12-01T16:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0815",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 16:15: dự NGANG 59.300–60.000 → 60.902, vượt mức đổi 60.300 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T16:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0415",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 16:15: dự LEN 58.900–59.600 → 60.902, vượt mức đổi 60.100 (SAI)"
   }
  ],
  "luat_tam": [
@@ -8545,31 +8563,38 @@
   },
   {
    "cach": "Không đuổi mua sau Đỉnh 1 khi tới đích đúng cỡ < 1,5% (0715) → giá rũ 59.297",
-   "so_lan_dung": 4,
+   "so_lan_dung": 5,
    "tu": "2026-12-01T08:15:00+07:00",
    "het_han": "2026-12-04T08:15:00+07:00",
    "ghi_nhan_them": [
     "12:15 01/12: 1115 không mua ở 60,55k → Đỉnh 2 phân kỳ 60.650, giá về 60,48k — đúng",
     "13:15 01/12: 1215 không mua ở 60,5k → Đỉnh 3 60.760 phân kỳ rồi về 60,45k — đúng",
-    "14:15 01/12: 1315 không mua 60,45k → rũ 60.243 — đúng (dù không cặp)"
+    "14:15 01/12: 1315 không mua 60,45k → rũ 60.243 — đúng (dù không cặp)",
+    "16:15 01/12: 1515 không mua ở 60,73k → đỉnh 61.009 (+0,46% < 0,6%) — đúng"
    ]
+  },
+  {
+   "cach": "Nén 15m sát biên trên + RSI 30m lên + Bộ 5 4h LÊN trước cuối nến 4 → thoát LÊN (1415/1515)",
+   "so_lan_dung": 2,
+   "tu": "2026-12-01T16:15:00+07:00",
+   "het_han": "2026-12-04T16:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T03:15:00+07:00",
-  "den": "2026-12-01T15:15:00+07:00",
+  "tu": "2026-12-01T04:15:00+07:00",
+  "den": "2026-12-01T16:15:00+07:00",
   "lenh_that": {
    "so_lenh": 1,
    "thang": 1,
    "thua": 0,
    "tong_pct": 1.37
   },
-  "tong": 43,
-  "dung": 16,
-  "sai": 18,
+  "tong": 45,
+  "dung": 18,
+  "sai": 20,
   "bo_lo": 5,
-  "cho": 4,
-  "ty_le_dung_pct": 41.0
+  "cho": 2,
+  "ty_le_dung_pct": 40.0
  },
  "tu_sua": [
   {
@@ -8927,6 +8952,13 @@
    "het_han": "2026-12-02T02:15:00+07:00",
    "sai": "B2 lộ trình: 1015 +4h XUỐNG trong Bộ 5 4h LÊN mới #2 (lặp B2 trong 48h)",
    "sua": "SIẾT lộ trình (không đụng vùng mua): mốc nằm trong Bộ 5 4h LÊN chưa qua cuối nến 4 không ghi XUỐNG; sau Đỉnh chính 2h phân kỳ chỉ ghi NGANG/LÊN tới Đỉnh chính 4h"
+  },
+  {
+   "luc": "2026-12-01T16:15:00+07:00",
+   "tu": "2026-12-01T16:15:00+07:00",
+   "het_han": "2026-12-02T04:15:00+07:00",
+   "sai": "B7 mốc lộ trình đoán thấp lặp (3 mốc 16:15; 1215 lập sau tự sửa 11:15)",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): mốc trong Bộ 5 4h LÊN trước cuối nến 4 lấy giá tới vùng bán/trần M99 4h; doi_neu_vuot đặt TRÊN trần M99 4h (kỳ này 61.500)"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -9109,6 +9141,10 @@
   {
    "luc": "2026-12-01T15:15:00+07:00",
    "de_xuat": "Cảnh báo cặp ETH/DOGE của KHD 06:10 làm 9 kỳ liền (0615–1515) không đặt được lệnh — Ba xét cho ETH tương quan ≥ 0,9 vẫn theo BTC"
+  },
+  {
+   "luc": "2026-12-01T16:15:00+07:00",
+   "de_xuat": "Cảnh báo cặp ETH/DOGE đã được Ba chốt 01/12 (cap luôn ETH+DOGE) — kế hoạch từ 16:15 ghi đủ 2 đồng"
   }
  ]
 }
