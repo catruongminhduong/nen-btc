@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T10:15:00+07:00",
+ "cap_nhat": "2026-12-01T11:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6697,6 +6697,30 @@
    "ke_hoach": "KH-2026-11-30-2215",
    "ma_loi": "B7",
    "mo_ta": "+12h 10:15: dự LEN 59.200–59.900 → 60.229 (ngoài +0,3%), thủng mức đổi 58.520 (57.873) rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1015",
+   "ma_loi": "B7",
+   "mo_ta": "vùng bán / lenh_cho_ban: dự 60.670–61.190 → đỉnh 60.628 (10:46), thiếu 0,07% (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0715",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 11:15: dự XUONG 58.850–59.350 → 60.567, vượt mức đổi 59.950 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0315",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 11:15: dự LEN 58.500–59.100 → 60.567, vượt mức đổi 59.500 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T11:15:00+07:00",
+   "ke_hoach": "KH-2026-11-30-2315",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 11:15: dự LEN 59.150–59.850 → 60.567, vượt mức đổi 60.300 (SAI)"
   }
  ],
  "luat_tam": [
@@ -8429,20 +8453,20 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-30T22:15:00+07:00",
-  "den": "2026-12-01T10:15:00+07:00",
+  "tu": "2026-11-30T23:15:00+07:00",
+  "den": "2026-12-01T11:15:00+07:00",
   "lenh_that": {
    "so_lenh": 3,
    "thang": 2,
    "thua": 1,
    "tong_pct": -0.14
   },
-  "tong": 60,
-  "dung": 25,
-  "sai": 26,
+  "tong": 64,
+  "dung": 26,
+  "sai": 29,
   "bo_lo": 5,
   "cho": 4,
-  "ty_le_dung_pct": 44.6
+  "ty_le_dung_pct": 43.3
  },
  "tu_sua": [
   {
@@ -8781,6 +8805,11 @@
    "sai": "B2 lộ trình 0615 +4h đoán rũ XUỐNG 58,6–59,15k khi Bộ 5 2h/4h đã đóng cắt lên M7",
    "sua": "SIẾT: mốc +4h theo chiều Bộ 5 2h đang chạy cho tới khi có đỉnh phân kỳ (đúng LT-B2-30-1615 phía lên)",
    "het_han": "2026-12-01T22:15:00+07:00"
+  },
+  {
+   "tu": "2026-12-01T11:15:00+07:00",
+   "het_han": "2026-12-01T23:15:00+07:00",
+   "sua": "(siết) khi 1h đã đóng trên M99 1h và 2h đang chạy trên M99 2h, giá mốc +4h lấy tới trần M99 4h, không dừng ở M7 Ngày/M99 2h (B7 lặp 3 mốc đến hạn 11:15)"
   }
  ],
  "thong_ke_ghi_chu": [
