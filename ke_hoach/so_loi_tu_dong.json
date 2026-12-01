@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T19:15:00+07:00",
+ "cap_nhat": "2026-12-01T20:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6895,6 +6895,18 @@
    "ke_hoach": "KH-2026-12-01-0715",
    "ma_loi": "B7",
    "mo_ta": "+12h 19:15: dự NGANG 59.300–59.900 → 61.222, vượt mức đổi 60.300 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T20:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1215",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 20:15: dự LEN 60.000–60.900 → 61.210, râu 61.500 chạm mức vượt 61.450 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T20:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0815",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 20:15: dự NGANG 59.200–59.900 → 61.210, vượt mức đổi 60.350 (SAI)"
   }
  ],
  "luat_tam": [
@@ -7749,7 +7761,8 @@
     "08:15 01/12: chấm 🔚 kỳ 0715 (đầu nến mới rũ 58,80–59,03k không dưới 58.250) — MỘT PHẦN (rũ nông 59.297, cửa sổ còn tới 11:00); không cộng/trừ; kỳ 0815 ngoài cửa sổ, biên kế 07:00 03/12",
     "12:15 01/12: ngoài cửa sổ biên (biên kế 07:00 03/12) — không chấm",
     "14:15 01/12: kỳ 1315 ghi 'ngoài cửa sổ biên' đúng; áp KH-1415 (ngoài cửa sổ, biên kế 07:00 03/12)",
-    "15:15 01/12: KH-1415 bien_nen_lon ngoài cửa sổ đúng → giup +1"
+    "15:15 01/12: KH-1415 bien_nen_lon ngoài cửa sổ đúng → giup +1",
+    "20:15 01/12: ngoài cửa sổ biên 3D (07:00 03/12, mở 07:00 02/12) — chỉ ghi bien_nen_lon"
    ]
   },
   {
@@ -7839,7 +7852,8 @@
     "22:15 30/11: 1415 +8h/1015 +12h LÊN (lập trước luật) sai → giup +1; kỳ này +4h LÊN (đã có đáy phân kỳ nến #5 2h), +8h NGANG, +12h LÊN",
     "00:15 01/12: KH-0015 có đáy chính phân kỳ (2h #5, 4h #3) → +4h/+8h/+12h LÊN, thủng dưới Đáy 3",
     "02:15 01/12: 2215 +4h ghi LEN sau đáy 58.700 phân kỳ → thủng 58.520 → khong_giup +1",
-    "14:15 01/12: áp KH-1415 — Bộ 5 4h LÊN, không cắt xuống M7 → +4h/+8h LÊN, +12h NGANG sau hết Bộ 5 4h"
+    "14:15 01/12: áp KH-1415 — Bộ 5 4h LÊN, không cắt xuống M7 → +4h/+8h LÊN, +12h NGANG sau hết Bộ 5 4h",
+    "20:15 01/12: áp lộ trình — +4h NGANG nghiêng xuống, +8h XUỐNG sau hết Bộ 5 4h 23:00"
    ],
    "khong_giup": 1
   },
@@ -8518,12 +8532,13 @@
   },
   {
    "cach": "Vùng bán sát trần M99 khung DH kế tiếp khi vùng % Bộ 5 8h nằm trên trần (0015: 60.200–60.290 chứa đỉnh chính 60.241, râu qua M99 1h)",
-   "so_lan_dung": 4,
+   "so_lan_dung": 5,
    "tu": "2026-11-30T01:15:00+07:00",
    "het_han": "2026-12-03T01:15:00+07:00",
    "ghi_chu_1715": "1615 vùng 61.050–61.340 (trần M99 4h 61.348) chứa đỉnh 61.294",
    "ghi_chu_1815": "1715 vùng 61.266–61.348 chứa đỉnh 61.365 (râu qua 17 USD, 1h đóng dưới)",
-   "ghi_chu_1915": "1815 vùng 61.301–61.352 bị chạm, đỉnh 61.500 râu qua 148 USD rồi 4h đóng 61.222 dưới"
+   "ghi_chu_1915": "1815 vùng 61.301–61.352 bị chạm, đỉnh 61.500 râu qua 148 USD rồi 4h đóng 61.222 dưới",
+   "ghi_chu_2015": "1915 vùng 61.317–61.351 chạm, râu 61.402 qua rồi 1h đóng 61.210 dưới"
   },
   {
    "cach": "Không mua ngay khi hồi còn < 0,6% tới mục tiêu HOI[K_len] sau khi bỏ lỡ (0215: 60,62k → 60,92k còn 0,5%)",
@@ -8632,7 +8647,7 @@
   },
   {
    "cach": "Không đuổi mua sau Đỉnh 1 khi tới đích đúng cỡ < 1,5% (0715) → giá rũ 59.297",
-   "so_lan_dung": 6,
+   "so_lan_dung": 7,
    "tu": "2026-12-01T08:15:00+07:00",
    "het_han": "2026-12-04T08:15:00+07:00",
    "ghi_nhan_them": [
@@ -8641,7 +8656,8 @@
     "14:15 01/12: 1315 không mua 60,45k → rũ 60.243 — đúng (dù không cặp)",
     "16:15 01/12: 1515 không mua ở 60,73k → đỉnh 61.009 (+0,46% < 0,6%) — đúng",
     "17:15 01/12: 1615 không mua ở 60,92k → đỉnh 61.294 (+0,61%) rồi về 60.960 — hòa/bỏ lỡ biên",
-    "19:15 01/12: 1815 không mua ở 61,28k → đỉnh 61.500 (+0,36%) rồi về 61,22k — đúng"
+    "19:15 01/12: 1815 không mua ở 61,28k → đỉnh 61.500 (+0,36%) rồi về 61,22k — đúng",
+    "20:15 01/12: 1915 không mua ở 61,22k → đỉnh nhẹ 61.402 (+0,3%) rồi 61.180 — đúng"
    ],
    "de_xuat_ba_chot": true
   },
@@ -8650,23 +8666,29 @@
    "so_lan_dung": 2,
    "tu": "2026-12-01T16:15:00+07:00",
    "het_han": "2026-12-04T16:15:00+07:00"
+  },
+  {
+   "cach": "Đầu nến 12h sau nến lên tới cuối nến → tìm đỉnh nhẹ trước rồi đảo (SO_GOC 1.3): 1915 dự ≤ 61,35–61,5k 19:00–21:00 → 61.402 lúc 19:52",
+   "so_lan_dung": 1,
+   "tu": "2026-12-01T20:15:00+07:00",
+   "het_han": "2026-12-04T20:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T07:15:00+07:00",
-  "den": "2026-12-01T19:15:00+07:00",
+  "tu": "2026-12-01T08:15:00+07:00",
+  "den": "2026-12-01T20:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0
   },
-  "tong": 55,
-  "dung": 25,
-  "sai": 24,
-  "bo_lo": 6,
+  "tong": 57,
+  "dung": 29,
+  "sai": 23,
+  "bo_lo": 5,
   "cho": 0,
-  "ty_le_dung_pct": 45.5
+  "ty_le_dung_pct": 50.9
  },
  "tu_sua": [
   {
