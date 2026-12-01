@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T22:15:00+07:00",
+ "cap_nhat": "2026-12-01T23:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6943,6 +6943,36 @@
    "ke_hoach": "KH-2026-12-01-1015",
    "ma_loi": "B7",
    "mo_ta": "+12h 22:15: dự LEN 59.800–60.600 → 61.091 đúng chiều ngoài vùng, râu 61.500 vượt 61.200 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2215",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng mua → rũ 60.445 (22:16, Đáy 2 cao hơn B3 5m) hồi 61.171 (+1,20%) — chỉ ghi, không nới luật"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2215",
+   "ma_loi": "B3",
+   "mo_ta": "nhịp kế XUỐNG 60.090–60.780 ~03:00 → chạm 60.445 lúc 22:16 (sớm ~5 giờ) rồi lên (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1915",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 23:15: NGANG 60.600–61.400 → 61.036 trong vùng, râu 60.137 thủng mức đổi 60.300 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1515",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 23:15: NGANG 60.300–61.100 → 61.036 trong vùng, râu 61.500 chạm mức vượt 61.500 (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1115",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 23:15: LEN 60.000–60.900 → 61.036 (±0,3%), râu 61.500 vượt 61.450 rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -7821,7 +7851,8 @@
     "15:15 30/11: không áp (Đỉnh 60.652 RSI 15m 63,2 < 70)",
     "10:15 01/12: áp — Đỉnh 1 RSI 15m 71,4 → lệnh chờ rũ mép trên ≤ 60.530 × (1 − 2,64%) = 58.932; kỳ này không lệnh (không cặp)",
     "12:15 01/12: áp — vùng chờ rũ ≤ 59.030 (Đỉnh 1 60.628 × (1−2,64%)); không cặp nên chưa ghi lệnh chờ",
-    "22:15 01/12: áp — Đáy 1 60.137 chưa tới tv 59.876; kỳ 2115 bỏ lỡ hồi +1,96% (vùng sẽ bị giữ ≤ 59.876) → không chấm giup/khong_giup (không lệnh), ghi đề xuất Ba"
+    "22:15 01/12: áp — Đáy 1 60.137 chưa tới tv 59.876; kỳ 2115 bỏ lỡ hồi +1,96% (vùng sẽ bị giữ ≤ 59.876) → không chấm giup/khong_giup (không lệnh), ghi đề xuất Ba",
+    "23:15 01/12: áp — Đáy 2 60.445 cao hơn, chưa tới tv 59.876; bỏ lỡ 2215 hồi +1,20% (không lệnh) → không chấm giup/khong_giup, ghi đề xuất Ba"
    ]
   },
   {
@@ -8728,20 +8759,22 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T10:15:00+07:00",
-  "den": "2026-12-01T22:15:00+07:00",
+  "tu": "2026-12-01T11:15:00+07:00",
+  "den": "2026-12-01T23:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0
   },
-  "tong": 64,
-  "dung": 34,
-  "sai": 24,
-  "bo_lo": 6,
-  "cho": 0,
-  "ty_le_dung_pct": 53.1
+  "tong": 67,
+  "dung": 23,
+  "mot_phan": 19,
+  "sai": 25,
+  "bo_lo": 1,
+  "cho": 7,
+  "ty_le_dung_pct": 48.5,
+  "cach_tinh": "cộng cham 12 kỳ 1215–2315; tỷ lệ = (đúng + ½ một phần)/tổng không tính chờ"
  },
  "tu_sua": [
   {
@@ -9113,6 +9146,13 @@
    "het_han": "2026-12-02T06:15:00+07:00",
    "sai": "B7 mốc lộ trình 1015/0615 đoán thấp (vượt mức đổi), lặp ≥2 lần/12h",
    "sua": "SIẾT lộ trình (không đụng vùng mua): tâm biên = giá hiện tại nghiêng theo hướng (CACH 5g), không đặt tâm ở cụm M rũ dự kiến; sau Đỉnh chính 4h chỉ ghi XUỐNG cho mốc đã qua cuối nến 4"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "tu": "2026-12-01T23:15:00+07:00",
+   "het_han": "2026-12-02T11:15:00+07:00",
+   "sai": "B7 mốc lộ trình MỘT PHẦN 3 lần lúc 23:15 (râu chạm mức đổi)",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): mức đổi đặt ngoài đỉnh/đáy đã có của nến 8h đang xây (thủng < 60.137, vượt > 61.500)"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -9311,6 +9351,10 @@
   {
    "luc": "2026-12-01T22:15:00+07:00",
    "de_xuat": "Bỏ lỡ lần 3 trong 12h (1615, 1715, 2115): Đáy 1 B3 5m ở mức râu 8h 2,1% (60.137) hồi +1,96% — LT-B7-30-0515 giữ vùng ≤ 59.876 dưới cụm M khi 8h/12h/Ngày LÊN; Ba xét giữ hay bỏ"
+  },
+  {
+   "luc": "2026-12-01T23:15:00+07:00",
+   "de_xuat": "Bỏ lỡ 2 kỳ liền (2115 +1,96%, 2215 +1,20%): đáy nhỏ B3 5m trong rũ của 8h, không có vùng vì LT-B7-30-0515 giữ ≤ 59.876 — Ba xét giữ hay bỏ"
   }
  ]
 }
