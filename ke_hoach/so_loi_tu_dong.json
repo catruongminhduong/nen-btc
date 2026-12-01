@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T09:15:00+07:00",
+ "cap_nhat": "2026-12-01T10:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6667,6 +6667,36 @@
    "ke_hoach": "KH-2026-11-30-2115",
    "ma_loi": "B7",
    "mo_ta": "+12h 09:15 LEN 59.300–60.000 → 59.397, chạm mức đổi 58.640 rồi quay lại (MỘT PHẦN)"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0915",
+   "ma_loi": "B7",
+   "mo_ta": "không mở vùng mua: dự tới trần M99 1h < 0,6%, không cặp → 59.577 → 60.530 (+1,6%) (SAI)"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0915",
+   "ma_loi": "B7",
+   "mo_ta": "vùng bán / lenh_cho_ban: dự 59.800–60.150, trần M99 2h 60.162 → đỉnh 60.530 lúc 09:51 (+0,63% trên vùng) (SAI)"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0615",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 10:15: dự XUONG 58.600–59.150 → 60.229, vượt mức đổi 59.600 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0215",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 10:15: dự LEN 58.700–59.300 → 60.229, vượt mức đổi 59.790 (SAI)"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "ke_hoach": "KH-2026-11-30-2215",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 10:15: dự LEN 59.200–59.900 → 60.229 (ngoài +0,3%), thủng mức đổi 58.520 (57.873) rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -7537,7 +7567,8 @@
     "05:15 30/11: tạo; Đáy 1 đã qua mức tv nên kỳ này áp cho A2 = Đáy 2 (59.350 → 58.950)",
     "06:15 30/11: A2 theo luật khớp 05:31 BTC 59.300 (#159 −0,59%, #157 mua thêm), đáy 59.200 chưa thủng dừng 58.650 → chờ; kỳ này vùng rũ 58.960–59.200 dưới mức tv 59.390",
     "07:15 30/11: A2 (theo luật, Đáy 2) → #159 DOGE +0,85% → giup +1; kỳ này không áp (RSI 15m 54,6)",
-    "15:15 30/11: không áp (Đỉnh 60.652 RSI 15m 63,2 < 70)"
+    "15:15 30/11: không áp (Đỉnh 60.652 RSI 15m 63,2 < 70)",
+    "10:15 01/12: áp — Đỉnh 1 RSI 15m 71,4 → lệnh chờ rũ mép trên ≤ 60.530 × (1 − 2,64%) = 58.932; kỳ này không lệnh (không cặp)"
    ]
   },
   {
@@ -8398,20 +8429,20 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-30T21:15:00+07:00",
-  "den": "2026-12-01T09:15:00+07:00",
+  "tu": "2026-11-30T22:15:00+07:00",
+  "den": "2026-12-01T10:15:00+07:00",
   "lenh_that": {
    "so_lenh": 3,
    "thang": 2,
    "thua": 1,
    "tong_pct": -0.14
   },
-  "tong": 54,
-  "dung": 23,
-  "sai": 23,
-  "bo_lo": 4,
+  "tong": 60,
+  "dung": 25,
+  "sai": 26,
+  "bo_lo": 5,
   "cho": 4,
-  "ty_le_dung_pct": 46.0
+  "ty_le_dung_pct": 44.6
  },
  "tu_sua": [
   {
@@ -8738,6 +8769,18 @@
    "sai": "Lộ trình 0415 +4h đặt doi_neu_vuot 59.300 sát giá, vượt không quay lại (B7 lặp)",
    "sua": "SIẾT: mức đổi lộ trình đặt ngoài vùng rũ/trần M99 gần nhất (kỳ này 58.780 / 60.170)",
    "het_han": "2026-12-01T20:15:00+07:00"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "sai": "B7 vùng bán 0915 đặt dưới trần M99 1h/2h trong khi nến khung đó đang chạy trên M99 → đỉnh 60.530 vượt 0,63%",
+   "sua": "SIẾT cách tính: vùng bán lấy theo K = khung lớn nhất có RSI cực trị (30m) + bảng 3b; trần M99 khung đang chạy chỉ là điều kiện (đóng dưới = Đỉnh, đóng trên = lên trần kế)",
+   "het_han": "2026-12-01T22:15:00+07:00"
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "sai": "B2 lộ trình 0615 +4h đoán rũ XUỐNG 58,6–59,15k khi Bộ 5 2h/4h đã đóng cắt lên M7",
+   "sua": "SIẾT: mốc +4h theo chiều Bộ 5 2h đang chạy cho tới khi có đỉnh phân kỳ (đúng LT-B2-30-1615 phía lên)",
+   "het_han": "2026-12-01T22:15:00+07:00"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -8904,6 +8947,10 @@
   {
    "luc": "2026-12-01T08:15:00+07:00",
    "noi_dung": "KHD 06:10 cảnh báo ETH (lệch 1,61%, tương quan 0,93) & DOGE → 3 kỳ liền (0615, 0715, 0815) không đặt được lệnh. Ba xem cho ETH tương quan ≥ 0,9 vẫn theo BTC."
+  },
+  {
+   "luc": "2026-12-01T10:15:00+07:00",
+   "noi_dung": "KHD 06:10 cảnh báo ETH (lệch 1,61%, tương quan 0,93) & DOGE → 5 kỳ liền (0615–1015) không đặt lệnh; bỏ lỡ 59.267 → 60.530 (+2,1%). Ba xem cho ETH tương quan ≥ 0,9 vẫn theo BTC"
   }
  ]
 }
