@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T23:15:00+07:00",
+ "cap_nhat": "2026-12-02T00:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6973,6 +6973,24 @@
    "ke_hoach": "KH-2026-12-01-1115",
    "ma_loi": "B7",
    "mo_ta": "+12h 23:15: LEN 60.000–60.900 → 61.036 (±0,3%), râu 61.500 vượt 61.450 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2315",
+   "ma_loi": "B7",
+   "mo_ta": "vùng bán 61.230–61.283 sát trần M99 4h → đỉnh 61.142 (23:03) dưới vùng 0,15% (SAI, không lệnh giữ)"
+  },
+  {
+   "luc": "2026-12-02T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1615",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 00:15: XUONG 60.000–60.700 → 60.660 trong vùng, râu 61.500 chạm mức vượt 61.500 (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1215",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 00:15: LEN 60.300–61.200 → 60.660 trong vùng, râu 61.500 vượt 61.450 rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8594,10 +8612,11 @@
   },
   {
    "cach": "Không mở vùng Hoi khi hồi còn < 0,6% tới trần M99 khung DH kế tiếp (2215: giá kẹp 0,36% dưới trần M99 1h)",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-11-29T23:15:00+07:00",
    "het_han": "2026-12-02T23:15:00+07:00",
-   "ghi_chu_0115": "0015 không mở ở 60,14k, giá chỉ +0,17% rồi về 59.827"
+   "ghi_chu_0115": "0015 không mở ở 60,14k, giá chỉ +0,17% rồi về 59.827",
+   "ghi_chu_0015": "2315 không mua ở 61,05k (tới trần 0,38%), giá về 60.577"
   },
   {
    "cach": "Vùng bán sát trần M99 khung DH kế tiếp khi vùng % Bộ 5 8h nằm trên trần (0015: 60.200–60.290 chứa đỉnh chính 60.241, râu qua M99 1h)",
@@ -8740,10 +8759,11 @@
   },
   {
    "cach": "Đầu nến 12h sau nến lên tới cuối nến → tìm đỉnh nhẹ trước rồi đảo (SO_GOC 1.3): 1915 dự ≤ 61,35–61,5k 19:00–21:00 → 61.402 lúc 19:52",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-12-01T20:15:00+07:00",
    "het_han": "2026-12-04T20:15:00+07:00",
-   "ghi_chu_2115": "sau đỉnh nhẹ 61.402 đảo xuống 60.490 (21:00) — xác nhận"
+   "ghi_chu_2115": "sau đỉnh nhẹ 61.402 đảo xuống 60.490 (21:00) — xác nhận",
+   "ghi_chu_0015": "đầu 4h/2h 23:00 tìm đỉnh nhẹ 61.142 (23:03) rồi đảo xuống 60.577"
   },
   {
    "cach": "Đỉnh 2 nhỏ phân kỳ + nén 15m ở đỉnh, giá nửa dưới, sau hết nến 4 Bộ 5 4h → thoát XUỐNG (2015: rũ 61.180 → 60.490)",
@@ -8759,22 +8779,22 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T11:15:00+07:00",
-  "den": "2026-12-01T23:15:00+07:00",
+  "tu": "2026-12-01T12:15:00+07:00",
+  "den": "2026-12-02T00:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0
   },
-  "tong": 67,
-  "dung": 23,
-  "mot_phan": 19,
-  "sai": 25,
-  "bo_lo": 1,
+  "tong": 76,
+  "dung": 26,
+  "mot_phan": 20,
+  "sai": 23,
+  "bo_lo": 4,
   "cho": 7,
-  "ty_le_dung_pct": 48.5,
-  "cach_tinh": "cộng cham 12 kỳ 1215–2315; tỷ lệ = (đúng + ½ một phần)/tổng không tính chờ"
+  "ty_le_dung_pct": 52.2,
+  "cach_tinh": "cộng cham 12 kỳ 1315–0015; tỷ lệ = (đúng + ½ một phần)/tổng không tính chờ"
  },
  "tu_sua": [
   {
@@ -9153,6 +9173,13 @@
    "het_han": "2026-12-02T11:15:00+07:00",
    "sai": "B7 mốc lộ trình MỘT PHẦN 3 lần lúc 23:15 (râu chạm mức đổi)",
    "sua": "SIẾT lộ trình (không đụng vùng mua): mức đổi đặt ngoài đỉnh/đáy đã có của nến 8h đang xây (thủng < 60.137, vượt > 61.500)"
+  },
+  {
+   "luc": "2026-12-02T00:15:00+07:00",
+   "tu": "2026-12-02T00:15:00+07:00",
+   "het_han": "2026-12-02T12:15:00+07:00",
+   "sai": "Vùng bán sát trần M99 4h trượt đỉnh 2 lần (2215, 2315) — sau Đỉnh 4h đỉnh nhỏ thấp dần",
+   "sua": "SIẾT vùng bán (không đụng vùng mua): khi 4h chưa đóng qua M99 4h và đỉnh nhỏ thấp dần, vùng bán hồi kế mép trên = đỉnh nhỏ gần nhất, mép dưới −0,25%"
   }
  ],
  "thong_ke_ghi_chu": [
