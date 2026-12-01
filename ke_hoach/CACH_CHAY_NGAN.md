@@ -77,7 +77,7 @@ LỆNH CHỜ KHỚP — Ba CHỐT 23/11/2026 lúc 16:31:
 - Mức nào kế hoạch đã nêu trong truc_dai/lo_trinh (VD "gặp M7 4h ~HH:MM quanh giá") mà thoả điều kiện trên thì PHẢI có lenh_cho tương ứng — không chỉ ghi chữ.
 - Vùng Hồi (vung_mua_btc loai "Hoi") cũng phải kéo xuống bao mức chạm lại đã dự kiến (bài học 23/11: vùng 61.250–61.650 trong khi chính kỳ đó đoán M7 4h ~61,2k) — khi hồi còn ≥ 0,6%.
 - ID ổn định: "<ma_ke_hoach kỳ tạo>-A1", "-A2"…; kỳ sau lệnh chờ còn đúng (theo số liệu kỳ này) thì GHI LẠI NGUYÊN id cũ (bot giữ trạng thái, gia hạn theo hiệu lực mới); không ghi lại = bot huỷ. Lệnh chờ cũ không còn đúng thì KHÔNG ghi lại.
-- "cap" mặc định ["ETH/USDT","DOGE/USDT"]; bỏ đồng nào kế hoạch dài cảnh báo không theo BTC. "muc_tieu_hoi_pct" của lệnh chờ = % từ giữa vùng tới đầu dưới vùng bán / mục tiêu hồi của đúng nến (≥ 0,6%; bot vẫn lọc phí 0,6%).
+- "cap" LUÔN ["ETH/USDT","DOGE/USDT"] (Ba chốt 01/12: lệnh mua theo các đồng coin, bán theo tín hiệu BTC); cảnh báo lệch của kế hoạch dài chỉ ghi thông tin trong tin/chi_tiet, KHÔNG bỏ đồng. "muc_tieu_hoi_pct" của lệnh chờ = % từ giữa vùng tới đầu dưới vùng bán / mục tiêu hồi của đúng nến (≥ 0,6%; bot vẫn lọc phí 0,6%).
 - Cửa sổ đáy (SO_GOC Bước 5.2) nằm xa hơn hieu_luc_den thì ghi mức + giờ vào sổ hướng và chi_tiet; kỳ nào cửa sổ rơi vào hiệu lực thì kỳ đó ghi lenh_cho (gio_den ≤ hieu_luc_den).
 - Bot chỉ mua lệnh chờ / mua ngay khi công tắc 🗺️🛒 D7_KH đang CHẠY; mỗi lệnh chờ khớp 1 lần mỗi cặp; thủng diem_dung_btc của lệnh chờ thì bot huỷ.
 

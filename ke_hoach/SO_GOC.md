@@ -81,7 +81,7 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
 9. MUA NGAY: kỳ trước sai, giá đang lên (có đáy, cắt lên M7), còn ≥ 0,6% tới mục tiêu tính từ ĐÁY THẬT.
 10. LỌC PHÍ 0,6% (không phải cổng): mọi vùng mua / lệnh chờ / mua ngay phải còn ≥ 0,6% tới mục tiêu đúng nến, đã cắt theo trần M99 gần nhất.
 11. Nén 15m/30m biên < 1%: không mua giữa biên; chỉ mua khi rũ thủng biên dưới mà RSI 1m/3m không thấp hơn đáy trước.
-12. VỐN [Ba chốt ngày 01/12]: mỗi lần mua dùng HẾT VỐN, không chia (`von` luôn "HET"). Đồng đang giữ lệnh thì không mua thêm.
+12. VỐN [Ba chốt ngày 01/12]: mỗi lần mua dùng HẾT VỐN, không chia (`von` luôn "HET"). Đồng đang giữ lệnh thì không mua thêm. CẶP: lệnh mua theo các đồng coin — `cap` luôn gồm ETH và DOGE; BÁN theo tín hiệu BTC. Cảnh báo "lệch BTC" của kế hoạch DÀI chỉ là thông tin, không bỏ đồng.
 13. VÙNG MUA → ĐIỂM DỪNG [Ba chốt ngày 01/12]: bot cắt khi ETH/DOGE lỗ −1,5% gồm phí (≈ −1,3% giá), mà lúc rơi ETH/DOGE rơi mạnh hơn BTC (~1,3 lần, BANG_SO mục 6). Nên từ MÉP TRÊN vùng mua / lệnh chờ xuống `diem_dung_btc` không quá **1,0% BTC**. Xa hơn thì hạ vùng xuống gần đáy dự kiến — không nới cắt lỗ, không bỏ vùng. (β hồi quy trong `quy_doi` kế hoạch DÀI đo lúc bình thường, ~1,0 — KHÔNG dùng cho luật này.)
 
 ### Bước 6 — Bán → `lenh_cho_ban`, `muc_tieu_hoi_pct`, `kieu_hoi`
