@@ -51,6 +51,8 @@ Tính từ giá lúc RSI cực trị, ghi tv · 75% · 90%:
 
 ## 4. Nhịp hồi: cỡ và thời gian theo khung có RSI cực trị ở đỉnh hồi [đo]
 
+Đây là nhịp HỒI sau một đáy dừng (đáy → đỉnh hồi), KHÁC với % đi của cả Bộ 5 ở mục 1. Dòng 30m mẫu ít nên số thấp hơn 15m — chỉ tham khảo.
+
 | RSI cực trị ở | Là đỉnh của | Đáy → đỉnh | % hồi |
 |---|---|---|---|
 | 5m | Bộ 5 2h | ~3,5 giờ | 0,9–1,7% |
@@ -83,7 +85,7 @@ Tính từ giá lúc RSI cực trị, ghi tv · 75% · 90%:
 | #165 | ETH | −1,30% | −0,72% | 1,81 |
 | #167 | ETH | −1,42% | −1,32% | 1,08 |
 
-- Bot cắt ở −1,3% giá đồng ≈ **1,0% BTC** (1,3% ÷ ~1,3). Kế hoạch DÀI đo β mỗi kỳ trong `quy_doi` — dùng số đó khi có.
+- Bot cắt ở −1,3% giá đồng ≈ **1,0% BTC** (1,3% ÷ ~1,3) — số dùng cho SO_GOC Bước 5.13. β trong `quy_doi` kế hoạch DÀI đo lúc bình thường (~1,0), chỉ để quy giá, không dùng cho luật này.
 
 ## 7. Kết quả đo để biết luật nào nặng ký [đo]
 

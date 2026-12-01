@@ -2,7 +2,8 @@
 
 - Đọc ĐẦU TIÊN mỗi kỳ, đọc HẾT. Khi khác với lời dặn hay file bộ nhớ thì theo sổ này.
 - Cùng thư mục `ke_hoach/`: `BANG_SO.md` (số) · `CACH_CHAY_NGAN.md` / `CACH_CHAY_DAI.md` (cách chạy, ý nghĩa trường, mẫu ghi, mẫu tin). Bảng % nhịp theo vị trí: bộ nhớ `/areas/bo5-lon-phan-tram.md`. Các file bộ nhớ khác là kho mẫu cũ, chỉ mở khi cần.
-- Trần **16KB**. Ba chốt luật mới = SỬA đúng dòng ở đúng bước, không chép thêm đoạn theo ngày.
+- Trần khoảng **16–20KB**. Ba chốt luật mới = SỬA đúng dòng ở đúng bước, không chép thêm đoạn theo ngày.
+- Luật tạm còn hạn trong `so_loi_tu_dong.json` đứng DƯỚI sổ này: chỉ siết cách tính trong khuôn sổ này; mâu thuẫn với sổ này thì theo sổ này và ghi lại trong chi_tiet.
 
 ## 0. CÁCH NHÌN: CON DỐC
 
@@ -24,7 +25,7 @@
 
 ## 2. MỖI KỲ LÀM ĐÚNG THỨ TỰ
 
-Phiếu nến lớn 6 ô = Bước 1–5: ① xuất phát · ② thân/râu (Bước 1) · ③ cỡ · ④ bảng nối nến + thang (Bước 2, 4) · ⑤ nhịp kế + sổ hướng (Bước 3) · ⑥ 4 mốc A–D (Bước 4–6).
+Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (Bước 1) · ③ cỡ · ④ bảng nối nến + thang (Bước 2, 4) · ⑤ nhịp kế + sổ hướng (Bước 3) · ⑥ 4 mốc mỗi Bộ 5 (trường `moc`): **A** nến 1 cắt M dứt khoát · **B** RSI cực trị = Đỉnh 1 / Đáy 1 (Bước 4.5, 5–6) · **C** nến #4–5: đỉnh mới + RSI thấp hơn + biên nến lớn → bán (đáy đối xứng → mua) · **D** hết Bộ 5 → hướng Bộ 5 kế lấy từ sổ hướng.
 
 ### Bước 1 — Nến lớn và nến trước → `phieu_nen_lon`, `truc_dai.cuoi_dau_3d_tuan`
 
@@ -55,7 +56,7 @@ Phiếu nến lớn 6 ô = Bước 1–5: ① xuất phát · ② thân/râu (B�
 2. Giá đích = cụm M trùng nằm trong vùng tv → 75% của đúng tầng + dạng; không quá trần M99 khung DH kế tiếp.
 3. BẢNG GIỜ (LT-BA-30-1445): giờ Bộ 5 của 15m · 30m · 1h · 2h · 4h · 6h · 8h · 12h · Ngày. CỬA SỔ = chỗ nhiều khung trùng cuối nến 4 / nến 5; ưu tiên trùng biên 07:00 / 19:00, biên 3D / Tuần. Mốc giờ hay gặp: 10h · 20h · 40h · 60h từ đỉnh/đáy.
 4. NHỊP NẰM GỌN (LT-BA-30-1524): từ hướng → điểm dừng + 1/3 thời gian + lúc xuất phát → nến hiện tại nằm gọn trong quãng nào; phần còn lại là râu hoặc nối qua nến sau.
-5. SỔ HƯỚNG (2h → Ngày, mỗi khung 1 dòng): đọc sổ kỳ trước, chép lại. HẾT HIỆU LỰC khi: hết Bộ 5 kế · thủng điểm dừng · có đáy/đỉnh MỚI đúng tầng sau `tinh_luc` → tính lại SỐ (hướng có thể giữ).
+5. SỔ HƯỚNG (2h → Ngày, mỗi khung 1 dòng; `huong_ke` / `vung_ke` = của Bộ 5 KẾ TIẾP, sau khi Bộ 5 đang chạy kết): đọc sổ kỳ trước, chép lại. HẾT HIỆU LỰC khi: hết Bộ 5 kế · thủng điểm dừng · có đáy/đỉnh MỚI đúng tầng sau `tinh_luc` → tính lại SỐ (hướng có thể giữ).
 
 ### Bước 4 — Dừng ở đâu
 
@@ -81,12 +82,12 @@ Phiếu nến lớn 6 ô = Bước 1–5: ① xuất phát · ② thân/râu (B�
 10. LỌC PHÍ 0,6% (không phải cổng): mọi vùng mua / lệnh chờ / mua ngay phải còn ≥ 0,6% tới mục tiêu đúng nến, đã cắt theo trần M99 gần nhất.
 11. Nén 15m/30m biên < 1%: không mua giữa biên; chỉ mua khi rũ thủng biên dưới mà RSI 1m/3m không thấp hơn đáy trước.
 12. VỐN [Ba chốt ngày 01/12]: mỗi lần mua dùng HẾT VỐN, không chia (`von` luôn "HET"). Đồng đang giữ lệnh thì không mua thêm.
-13. VÙNG MUA → ĐIỂM DỪNG [Ba chốt ngày 01/12]: bot cắt khi ETH/DOGE lỗ −1,5% gồm phí (≈ −1,3% giá), mà ETH/DOGE rơi mạnh hơn BTC. Nên từ MÉP TRÊN vùng mua / lệnh chờ xuống `diem_dung_btc` không quá 1,3% ÷ β (β lớn hơn của ETH/DOGE trong `quy_doi` kế hoạch DÀI; thiếu thì 1,3) ≈ **1,0% BTC**. Xa hơn thì hạ vùng xuống gần đáy dự kiến — không nới cắt lỗ, không bỏ vùng.
+13. VÙNG MUA → ĐIỂM DỪNG [Ba chốt ngày 01/12]: bot cắt khi ETH/DOGE lỗ −1,5% gồm phí (≈ −1,3% giá), mà lúc rơi ETH/DOGE rơi mạnh hơn BTC (~1,3 lần, BANG_SO mục 6). Nên từ MÉP TRÊN vùng mua / lệnh chờ xuống `diem_dung_btc` không quá **1,0% BTC**. Xa hơn thì hạ vùng xuống gần đáy dự kiến — không nới cắt lỗ, không bỏ vùng. (β hồi quy trong `quy_doi` kế hoạch DÀI đo lúc bình thường, ~1,0 — KHÔNG dùng cho luật này.)
 
 ### Bước 6 — Bán → `lenh_cho_ban`, `muc_tieu_hoi_pct`, `kieu_hoi`
 
 1. Bán theo ĐÚNG CỠ: mua ở điểm dừng cỡ nào thì bán theo cỡ đó (bảng Bước 7).
-2. VÙNG BÁN: K = khung lớn nhất có RSI cao nhất khi giá trên M99 → giá lúc cực trị + trung vị → mức 75% bảng ĐỈNH của K. Không cao hơn trần M99 khung DH kế tiếp. Râu qua trần rồi đóng lại dưới = ĐỈNH, bán ngay.
+2. VÙNG BÁN: K = khung lớn nhất có RSI cao nhất khi giá trên M99 → giá lúc cực trị + trung vị → mức 75% bảng ĐỈNH của K. Không cao hơn TRẦN = M99 của khung DH lớn hơn ĐẦU TIÊN mà giá còn DƯỚI (đi lên từng khung từ khung kế tiếp của K; khung nào giá đã đóng trên M99 thì bỏ qua). Râu qua trần rồi đóng lại dưới = ĐỈNH, bán ngay.
 3. % chốt GIÁ (râu hồi đúng nến + cụm M + trần M99) · 1/3 thời gian chốt GIỜ (hết 1/3 thời gian thì phần lên chính đã xong).
 4. BÁN HẾT MỘT LẦN ở đó. RSI cực trị > 80: không bán ở Đỉnh 1, đặt lệnh chờ bán hết ở vùng bán.
 5. Hết 1/3 thời gian mà mới đi < 40% quãng = hồi yếu → bán sớm hoặc hạ đích xuống cỡ nhỏ hơn.
@@ -130,7 +131,7 @@ Phiếu nến lớn 6 ô = Bước 1–5: ① xuất phát · ② thân/râu (B�
 4. % đích có phải % của chính nến đang xây, không quy đổi từ khung khác? (Bước 3)
 5. Điểm dừng có phải của chính nến đang xây, đúng khung thang? (Bước 4)
 6. Có đáy/đỉnh mới sau `tinh_luc` không? Nếu có, đã tính lại số chưa? (Bước 4)
-7. Có vùng mua nào đặt ở Đỉnh 1, ở mép trên khi nhịp kế là xuống, khi chưa có đáy, hoặc cách điểm dừng quá 1,3% ÷ β không? (Bước 5)
+7. Có vùng mua nào đặt ở Đỉnh 1, ở mép trên khi nhịp kế là xuống, khi chưa có đáy, hoặc cách điểm dừng quá 1,0% BTC không? (Bước 5)
 8. Đã ghi cách bán theo đúng cỡ cho từng lệnh đang giữ chưa? (Bước 6)
 
 ## 4. CHỜ BOT (luật đã chốt, bot chưa làm)
