@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T02:15:00+07:00",
+ "cap_nhat": "2026-12-02T03:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7021,6 +7021,12 @@
    "ke_hoach": "KH-2026-12-01-1415",
    "ma_loi": "B7",
    "mo_ta": "+12h 02:15: dự NGANG 60.000–60.900 (đổi 59.300/61.450) → 60.768 trong vùng; râu 61.500 vượt 61.450 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T03:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1515",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 03:15: dự NGANG 60.000–60.900 (đổi 59.400/61.500) → 60.661 trong vùng; râu 61.500 chạm mức vượt 61.500 (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -7902,7 +7908,8 @@
     "12:15 01/12: áp — vùng chờ rũ ≤ 59.030 (Đỉnh 1 60.628 × (1−2,64%)); không cặp nên chưa ghi lệnh chờ",
     "22:15 01/12: áp — Đáy 1 60.137 chưa tới tv 59.876; kỳ 2115 bỏ lỡ hồi +1,96% (vùng sẽ bị giữ ≤ 59.876) → không chấm giup/khong_giup (không lệnh), ghi đề xuất Ba",
     "23:15 01/12: áp — Đáy 2 60.445 cao hơn, chưa tới tv 59.876; bỏ lỡ 2215 hồi +1,20% (không lệnh) → không chấm giup/khong_giup, ghi đề xuất Ba",
-    "02:15 02/12: áp — Đáy 2 60.352 B3 (cao hơn Đáy 1), chưa tới tv 59.876; bỏ lỡ 0115 hồi +1,04% (không lệnh) → không chấm giup/khong_giup; cụm 60,30–60,45k cửa sổ 03:00–07:00 bị giữ → đề xuất Ba bỏ (5 bỏ lỡ/12h)"
+    "02:15 02/12: áp — Đáy 2 60.352 B3 (cao hơn Đáy 1), chưa tới tv 59.876; bỏ lỡ 0115 hồi +1,04% (không lệnh) → không chấm giup/khong_giup; cụm 60,30–60,45k cửa sổ 03:00–07:00 bị giữ → đề xuất Ba bỏ (5 bỏ lỡ/12h)",
+    "03:15 02/12: KHÔNG áp — mâu thuẫn SO_GOC 5.2/4.1 (vùng ≤ 59.876 nằm dưới Đáy 1 60.137, trong vùng KHD 12h gọi nhầm nến < 59.745; râu 8h đã đủ 2,22% ≥ 2,1% + Đáy 2 B3) → theo sổ: lệnh chờ A1 60.150–60.380 trong cửa sổ; chờ Ba xét bỏ"
    ]
   },
   {
@@ -8811,25 +8818,31 @@
    "so_lan_dung": 1,
    "tu": "2026-12-01T22:15:00+07:00",
    "het_han": "2026-12-04T22:15:00+07:00"
+  },
+  {
+   "cach": "Vùng bán hồi sau đỉnh nhỏ thấp dần, dưới trần M99 4h (0215: 60.830–60.982 chứa đỉnh nhỏ 60.895)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-02T03:15:00+07:00",
+   "het_han": "2026-12-05T03:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T14:15:00+07:00",
-  "den": "2026-12-02T02:15:00+07:00",
+  "tu": "2026-12-01T15:15:00+07:00",
+  "den": "2026-12-02T03:15:00+07:00",
   "lenh_that": {
    "so_lenh": 0,
    "thang": 0,
    "thua": 0,
    "tong_pct": 0.0
   },
-  "tong": 79,
-  "dung": 30,
-  "mot_phan": 19,
-  "sai": 18,
+  "tong": 80,
+  "dung": 32,
+  "mot_phan": 20,
+  "sai": 17,
   "bo_lo": 5,
-  "cho": 7,
-  "ty_le_dung_pct": 54.9,
-  "cach_tinh": "sai/một phần/bỏ lỡ đếm từ mục loi 14:15–02:15; đúng ước (kỳ trước 28 + 2 mốc đúng kỳ này); tỷ lệ = (đúng + ½ một phần)/(tổng − chờ)"
+  "cho": 6,
+  "ty_le_dung_pct": 56.1,
+  "cach_tinh": "ước theo kỳ 0215 + 4 đúng / 1 một phần kỳ này, bỏ mục trước 15:15; tỷ lệ = đúng/(đúng+sai+bỏ lỡ)"
  },
  "tu_sua": [
   {
@@ -9222,6 +9235,13 @@
    "het_han": "2026-12-02T13:15:00+07:00",
    "sai": "B7 lộ trình MỘT PHẦN 3 lần lúc 01:15 (râu 61.318/61.500 chạm mức đổi lập trước 23:15)",
    "sua": "SIẾT lộ trình (không đụng vùng mua): giữ mức đổi ngoài đỉnh/đáy đã có của nến 8h đang xây (thủng < 60.137 → 59.850, vượt > 61.500 → 61.550)"
+  },
+  {
+   "luc": "2026-12-02T03:15:00+07:00",
+   "tu": "2026-12-02T03:15:00+07:00",
+   "het_han": "2026-12-02T15:15:00+07:00",
+   "sai": "Bỏ lỡ 5 lần/12h (1615, 1715, 2115, 2215, 0115) vì vùng bị giữ dưới Đáy 1",
+   "sua": "SIẾT theo SO_GOC 5.2/4.1 (không nới): vùng đáy chính chỉ trong cửa sổ, ở cụm M trùng, đáy ≥ Đáy 1 đã dừng B3, dừng dưới Đáy 1 và ≤ 1,0% BTC từ mép trên; không mua đuổi, không vùng chạm lại"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -9428,6 +9448,10 @@
   {
    "luc": "2026-12-02T02:15:00+07:00",
    "de_xuat": "Bỏ lỡ lần 5 trong 12h (1615, 1715, 2115, 2215, 0115): Đáy 2 B3 5m 60.352 hồi +1,04% — LT-B7-30-0515 giữ vùng ≤ 59.876 trong khi cụm 60,30–60,45k cửa sổ 03:00–07:00 đủ SO_GOC 5.2 — Ba xét bỏ"
+  },
+  {
+   "luc": "2026-12-02T03:15:00+07:00",
+   "de_xuat": "LT-B7-30-0515 mâu thuẫn SO_GOC 5.2 (vùng ≤ 59.876 dưới Đáy 1 60.137) — kỳ 0315 theo sổ, mở A1 60.150–60.380 trong cửa sổ 03:00–07:00; Ba xét bỏ luật"
   }
  ]
 }
