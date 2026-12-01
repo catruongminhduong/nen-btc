@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-01T08:15:00+07:00",
+ "cap_nhat": "2026-12-01T09:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -6649,6 +6649,24 @@
    "ke_hoach": "KH-2026-12-01-0715",
    "ma_loi": "BO_LO",
    "mo_ta": "râu 5m 07:30 59.297 → 59.675 (+0,64%) không mua — không cặp (KHD cảnh báo ETH & DOGE); vùng rũ 58,80–59,03k chưa chạm (chờ tới 11:00)"
+  },
+  {
+   "luc": "2026-12-01T09:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0515",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 09:15 LEN 58.750–59.400 → 59.397, chạm mức đổi vượt 59.740 rồi quay lại (MỘT PHẦN)"
+  },
+  {
+   "luc": "2026-12-01T09:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-0115",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 09:15 LEN 59.050–59.550 → 59.397, chạm mức đổi 58.540 rồi quay lại (MỘT PHẦN)"
+  },
+  {
+   "luc": "2026-12-01T09:15:00+07:00",
+   "ke_hoach": "KH-2026-11-30-2115",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 09:15 LEN 59.300–60.000 → 59.397, chạm mức đổi 58.640 rồi quay lại (MỘT PHẦN)"
   }
  ],
  "luat_tam": [
@@ -8380,20 +8398,20 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-11-30T20:15:00+07:00",
-  "den": "2026-12-01T08:15:00+07:00",
+  "tu": "2026-11-30T21:15:00+07:00",
+  "den": "2026-12-01T09:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 4,
+   "so_lenh": 3,
    "thang": 2,
-   "thua": 2,
-   "tong_pct": -1.64
+   "thua": 1,
+   "tong_pct": -0.14
   },
-  "tong": 52,
-  "dung": 22,
-  "sai": 24,
+  "tong": 54,
+  "dung": 23,
+  "sai": 23,
   "bo_lo": 4,
-  "cho": 2,
-  "ty_le_dung_pct": 44.0
+  "cho": 4,
+  "ty_le_dung_pct": 46.0
  },
  "tu_sua": [
   {
