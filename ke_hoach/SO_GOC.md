@@ -77,11 +77,12 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
 5. MUA THEO XU HƯỚNG — đủ 4: hướng thuận · còn tới đích đúng cỡ ≥ 0,6% VÀ ≥ khoảng tới điểm dừng (~1,5%) · chưa quá ½ quãng đáy → đích · RSI khung nhỏ không đang cực trị trên M99.
 6. Quá ½ quãng → chờ QUÃNG NGHỈ cỡ 1h (chỉ cỡ 1h), đủ 4: chạm cụm M25 1h ≈ M7 4h · lùi 38–62% đoạn chân → đỉnh nhỏ · RSI 15m ≥ 40, RSI 1h trên ~50 · còn ≥ 0,6% tới đỉnh cũ. RSI 15m < 40 hoặc thủng chân dốc = dốc gãy → chờ đáy mới.
 7. SAU ĐỈNH ĐỔI CÁCH MUA: vùng mua / lệnh chờ tính trước đỉnh hết hiệu lực. Tính lại theo nến của đỉnh đó: giá = râu rũ / nhịp ngược sau đo từ đỉnh + cụm M · giờ = cuối nến 4, cửa sổ, biên · điểm dừng mới theo B3. Vùng mới cao hay thấp hơn đều được, miễn tính từ đỉnh. Sổ hướng nhịp kế XUỐNG → vùng mua ở đích nhịp xuống, không ở mép trên. Điểm dừng của lệnh nằm dưới đích rũ.
-8. Lệnh chờ KHỚP THẲNG (không chờ RSI): đặt đúng mức chạm, không giữa đường. Mức đã nêu trong trục/lộ trình mà đủ điều kiện thì phải có lệnh chờ.
+8. Lệnh chờ đặt đúng mức chạm, không giữa đường; ghi đủ `khung_dh` (bot dùng làm khung nhỏ của đồng, Bước 5.12). Mức đã nêu trong trục/lộ trình mà đủ điều kiện thì phải có lệnh chờ.
 9. MUA NGAY: kỳ trước sai, giá đang lên (có đáy, cắt lên M7), còn ≥ 0,6% tới mục tiêu tính từ ĐÁY THẬT.
 10. LỌC PHÍ 0,6% (không phải cổng): mọi vùng mua / lệnh chờ / mua ngay phải còn ≥ 0,6% tới mục tiêu đúng nến, đã cắt theo trần M99 gần nhất.
 11. Nén 15m/30m biên < 1%: không mua giữa biên; chỉ mua khi rũ thủng biên dưới mà RSI 1m/3m không thấp hơn đáy trước.
 12. VỐN [Ba chốt ngày 01/12]: mỗi lần mua dùng HẾT VỐN, không chia (`von` luôn "HET"). Đồng đang giữ lệnh thì không mua thêm. CẶP: lệnh mua theo các đồng coin — `cap` luôn gồm ETH và DOGE; BÁN theo tín hiệu BTC. Cảnh báo "lệch BTC" của kế hoạch DÀI chỉ là thông tin, không bỏ đồng.
+   - GIỜ VÀO LỆNH THEO KHUNG NHỎ CỦA TỪNG ĐỒNG [Ba chốt ngày 01/12, thay "khớp thẳng" 23/11]: khung lớn lấy BTC (kế hoạch: vùng mua, giờ, điểm dừng, `khung_dh`). BTC trong vùng + trong giờ → bot xét RSI14 nến ĐÃ ĐÓNG của CHÍNH ETH / DOGE ở khung `khung_dh` (1m–30m; lớn hơn 30m dùng 30m; thiếu dùng 15m): dưới 40 = có tín hiệu. Đồng nào có trước mua đồng đó, hết vốn; cùng phút → đồng RSI thấp hơn. Hết giờ / thủng điểm dừng mà chưa đồng nào có → không mua. Kế hoạch KHÔNG tự đổi gì vì luật này (vẫn đặt vùng + giờ + `khung_dh` theo BTC).
 13. VÙNG MUA → ĐIỂM DỪNG [Ba chốt ngày 01/12]: bot cắt khi ETH/DOGE lỗ −1,5% gồm phí (≈ −1,3% giá), mà lúc rơi ETH/DOGE rơi mạnh hơn BTC (~1,3 lần, BANG_SO mục 6). Nên từ MÉP TRÊN vùng mua / lệnh chờ xuống `diem_dung_btc` không quá **1,0% BTC**. Xa hơn thì hạ vùng xuống gần đáy dự kiến — không nới cắt lỗ, không bỏ vùng. (β hồi quy trong `quy_doi` kế hoạch DÀI đo lúc bình thường, ~1,0 — KHÔNG dùng cho luật này.)
 
 ### Bước 6 — Bán → `lenh_cho_ban`, `muc_tieu_hoi_pct`, `kieu_hoi`
@@ -138,3 +139,4 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
 
 1. Bước 8.3 — bán ngay khi BTC thủng điểm dừng kế hoạch của lệnh đang giữ.
 2. Bước 5.12 — không mua thêm vào đồng đang giữ lệnh.
+3. Bước 5.12 — giờ vào lệnh theo RSI khung nhỏ của từng đồng (bot chưa có thì vẫn khớp thẳng như cũ).

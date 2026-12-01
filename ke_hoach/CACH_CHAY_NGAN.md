@@ -55,7 +55,7 @@ Làm đúng Bước 1–7 của SO_GOC theo thứ tự, số lấy từ kho, tí
 - VỊ TRÍ: ghi bằng số "đã đi x% / % của đúng nến y%" rồi mới gọi ĐẦU / GIỮA / CUỐI.
 - LỌC PHÍ (giữ, không phải cổng): vùng mua / lệnh chờ / mua ngay chỉ ghi khi tính ra nhịp hồi/lên ≥ 0,6% (từ giữa vùng tới mục tiêu hồi của đúng nến HOI[K_len] hoặc đầu dưới vùng bán, đã cắt theo trần M99 gần nhất).
 - LỆNH D7KH_HOICQ (bot commit 81a8dd3): bot TỰ mua hồi cuối quãng dưới M99 5m theo công thức riêng (quãng ≥ 6 giờ, RSI 1m đáy quãng, 3m/5m phân kỳ ≥ 5 điểm, cách biên ≤ 30 phút), bán bằng bán hồi — kế hoạch KHÔNG ghi vùng cho lối này, chỉ chấm lệnh thật.
-- KHỚP THẲNG (Ba chốt 23/11) giữ nguyên — không chờ RSI.
+- GIỜ VÀO LỆNH (SO_GOC 5.12, Ba chốt 01/12, thay khớp thẳng 23/11): bot chờ RSI khung `khung_dh` của chính ETH/DOGE dưới 40 rồi mới mua — bot chưa có thì vẫn khớp thẳng. Kế hoạch không đổi cách đặt vùng/lệnh chờ, chỉ phải ghi đủ `khung_dh`. Chấm lệnh chờ: chạm vùng mà bot chờ đồng chưa mua là ĐÚNG luật, không tính bỏ lỡ do bot.
 
 - vung_mua_btc: GHI vung_mua_btc {"tu","den" = vùng giá; "gio_tu" = đầu cửa sổ đáy với vùng mua chính (SO_GOC Bước 5.2), = tao_luc với Day1 / Hoi; "gio_den" = min(hieu_luc_den, T1 + 6 nến NH); "tang" = nến lệnh hợp khung NH (15m/1h/2h→"2h", 4h→"4h", 8h→"8h", 12h→"12h", Ngày→"Ngay", 3D→"3D"); "loai": "Day1" (cực trị nến #1–2) hoặc "Day2" (cực trị nến #3–5); "cham_m": false}; diem_dung_btc = điểm dừng của vùng chính.
 
