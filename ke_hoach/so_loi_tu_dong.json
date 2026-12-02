@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T14:15:00+07:00",
+ "cap_nhat": "2026-12-02T15:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7219,6 +7219,24 @@
    "ke_hoach": "KH-2026-12-02-0215",
    "ma_loi": "B2",
    "mo_ta": "+12h 14:15: LEN 60.700–61.400 (đổi 59.850) → 59.892 (SAI) — cùng gốc đã siết 07:15"
+  },
+  {
+   "luc": "2026-12-02T15:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1115",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 15:15: XUONG 59.250–59.800 (đổi 60.150) → 1h đóng 60.190, râu 60.521 (SAI) — đáy chính 59.679 cuối 4h #3 + 2h đóng trên M7 2h"
+  },
+  {
+   "luc": "2026-12-02T15:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0715",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 15:15: XUONG 59.150–59.750 (đổi 60.500) → 60.190, râu 60.521 vượt (SAI) — cùng gốc"
+  },
+  {
+   "luc": "2026-12-02T15:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0315",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 15:15: LEN 60.700–61.400 (đổi 59.850) → 60.190, đã thủng 59.850 (SAI) — gốc đã siết 07:15"
   }
  ],
  "luat_tam": [
@@ -8976,7 +8994,7 @@
   },
   {
    "cach": "Không đuổi mua sau Đỉnh 1 khi tới đích đúng cỡ < 1,5% (0715) → giá rũ 59.297",
-   "so_lan_dung": 8,
+   "so_lan_dung": 9,
    "tu": "2026-12-01T08:15:00+07:00",
    "het_han": "2026-12-04T08:15:00+07:00",
    "ghi_nhan_them": [
@@ -8987,7 +9005,8 @@
     "17:15 01/12: 1615 không mua ở 60,92k → đỉnh 61.294 (+0,61%) rồi về 60.960 — hòa/bỏ lỡ biên",
     "19:15 01/12: 1815 không mua ở 61,28k → đỉnh 61.500 (+0,36%) rồi về 61,22k — đúng",
     "20:15 01/12: 1915 không mua ở 61,22k → đỉnh nhẹ 61.402 (+0,3%) rồi 61.180 — đúng",
-    "13:15 02/12: 1215 không mua 60,15k sau Đỉnh 1 60.301 → rũ 59.808 — đúng"
+    "13:15 02/12: 1215 không mua 60,15k sau Đỉnh 1 60.301 → rũ 59.808 — đúng",
+    "15:15 02/12: không đuổi ở 60,49k (tới M99 4h còn 1,0%), chờ rũ 60,00–60,15k"
    ],
    "de_xuat_ba_chot": true
   },
@@ -9060,6 +9079,12 @@
    "so_lan_dung": 1,
    "tu": "2026-12-02T12:15:00+07:00",
    "het_han": "2026-12-05T12:15:00+07:00"
+  },
+  {
+   "cach": "Lệnh chờ Đáy 2 ở biên dưới nén 15m trong cửa sổ đáy 4h #3–5, cuối nến 4h (1315/1415-A1 chứa đáy chính 59.679 → BTC +1,4%, bot mua ETH)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-02T15:15:00+07:00",
+   "het_han": "2026-12-05T15:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
@@ -9506,6 +9531,13 @@
    "het_han": "2026-12-03T01:15:00+07:00",
    "sai": "Kỳ 1215 đặt nhánh sâu (đáy chính 59,10–59,33k) theo 1 nến 2h đóng sát dưới M99 2h (−0,13%) dù B3 15m/30m/1h còn giữ",
    "sua": "SIẾT cách tính nến (không nới vùng): nhánh sâu / gọi nhầm nến chỉ khi thủng điểm dừng B3 của nến đang xây; nến đóng sát M (< ~0,2%) không đổi nhánh"
+  },
+  {
+   "luc": "2026-12-02T15:15:00+07:00",
+   "tu": "2026-12-02T15:15:00+07:00",
+   "het_han": "2026-12-03T03:15:00+07:00",
+   "sai": "Lộ trình B2 SAI 2 lần lúc 15:15 (1115 +4h, 0715 +8h XUỐNG → 60.190/60.521)",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): khi đã có đáy chính B3 nến đã đóng 15m/30m/1h trong cửa sổ đáy 4h #3–5 và 2h đã đóng trên M7 2h thì mốc +4h theo Bộ 5 2h LÊN, không ghi XUỐNG dù 4h còn dưới M7 4h (làm rõ tu_sua 07:15)"
   }
  ],
  "thong_ke_ghi_chu": [
