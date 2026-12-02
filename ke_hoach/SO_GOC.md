@@ -35,12 +35,13 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
    - Cuối nến trước đi LÊN → đầu nến sau tìm ĐỈNH trước.
    - Cuối nến trước đi XUỐNG tới cuối nến → đầu nến sau tìm ĐÁY trước.
    - Đỉnh/đáy đó của nến nào → tính bằng RSI cực trị (Bước 2.1).
-   - ĐỈNH NỐI ĐẦU NẾN — CỦA NẾN NÀO [Ba chốt ngày 02/12, mọi khung]: cuối nến L trước lên tới giờ cuối + nến NH đầu của L lên nối, lập đỉnh mới CAO HƠN đỉnh của nến L trước + RSI cao:
-     1. K = khung lớn nhất RSI > 60 và giá trên M99; khung kế trên đóng dưới M99 (râu qua rồi đóng lại) = TRẦN → đỉnh Bộ 5 NH(K) đúng bảng 1.3 (5m → Bộ 5 2h, không gọi 1h).
-     2. Nến NH chứa đỉnh ĐÓNG cắt xuống M7 NH = nến 1 Bộ 5 NH XUỐNG. Nến 1–4 = THÂN XUỐNG của nến L mở ở đỉnh (4 nến 15m = 1h · 1h = 4h · 2h = 8h · 6h = Ngày; khung khác: cuối nến 4 = T1 + 4 × NH, xem rơi biên nào). [đo] Đáy hay ở nến #2 hoặc #4 (BANG_SO mục 8); nến 5 = đầu nến L kế → hồi.
-     3. Từ ĐỈNH tới hết nến 4: không gọi rũ giữa sườn Bộ 5 lên, không đặt vùng mua hồi sát dưới đỉnh. Vùng mua theo Bước 5.7 (% Bộ 5 NH xuống từ đỉnh + cửa sổ nến #2–4 + B3 khung K). Lệnh đang giữ → bán.
-     4. [đo] Nến NH đầu đóng TRÊN M7 NH = chưa xác nhận (đỉnh chỉ giữ ~⅓) → bỏ mục 3, tính lại, giá có thể còn lên.
-     5. Đáy nối đầu nến đối xứng. Đỉnh không cao hơn đỉnh nến L trước = không phải mẫu này → Bước 5.7. Mẫu 02/12 ở BANG_SO mục 8.
+   - ĐỈNH NỐI ĐẦU NẾN — CỦA NẾN NÀO [Ba chốt ngày 02/12, mọi khung]: cuối nến L trước lên tới giờ cuối + đầu nến L lên nối + RSI cao (giá đầu nến có thể cao hơn, bằng hoặc thấp hơn):
+     1. K theo Bước 2.1 (nhiều khung cực trị → chọn bằng %, đúng dạng); khung kế trên đóng dưới M99 = TRẦN → đỉnh Bộ 5 NH(K).
+     1b. ĐỈNH CỦA NẾN NÀO [Ba chốt ngày 02/12]: so RSI cuối nến trước với đầu nến sau. Đầu nến sau cao hơn → đỉnh của nến sau rồi đảo xuống. Cuối nến trước cao hơn → đỉnh là của nến trước. Không xét giá cao hay thấp hơn.
+     2. Nến NH chứa đỉnh ĐÓNG cắt xuống M7 NH = nến 1. Nến 1–4 = THÂN XUỐNG của nến L = 4 × NH(K) mở ở đỉnh, không mặc định nến lớn nhất (15m→1h · 1h→4h · 2h→8h · 6h→Ngày; khác: cuối nến 4 = T1 + 4 × NH). [đo] Đáy hay ở nến #2 hoặc #4; nến 5 = đầu nến L kế → hồi.
+     3. Từ ĐỈNH tới hết nến 4: không coi là rũ giữa sườn, không đặt vùng mua hồi sát dưới đỉnh; vùng mua theo Bước 5.7. Lệnh đang giữ → bán.
+     4. [đo] Nến NH đầu đóng TRÊN M7 NH = chưa xác nhận (đỉnh chỉ giữ ~⅓) → bỏ mục 3.
+     5. Đáy nối đầu nến đối xứng. Mẫu 02/12 ở BANG_SO mục 8.
 4. BIÊN 3D/TUẦN (LT-BA-29-1540, không hết hạn): còn ≤ 2 nến 12h tới biên, hoặc trong 2 nến 12h đầu nến mới → ghi `cuoi_dau_3d_tuan`: nến nhỏ cuối nến lớn làm gì, đóng ở đâu, đỉnh/đáy đầu nến mới.
 5. Kế hoạch DÀI: phác nến 3D theo 6 nến 12h (dòng 🕯️), kỳ sau chấm phác kỳ trước.
 
