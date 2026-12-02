@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T07:15:00+07:00",
+ "cap_nhat": "2026-12-02T08:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7087,6 +7087,24 @@
    "ke_hoach": "KH-2026-12-01-1915",
    "ma_loi": "B7",
    "mo_ta": "+12h 07:15: NGANG 60.100–60.900 (đổi 59.600) → 59.696; râu 59.550 chạm mức đổi rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0415",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 08:15: NGANG 60.200–60.850 (đổi 59.850) → 59.865, đáy 59.550 thủng mức đổi (SAI) — lập khi 4h 03:00 đang dưới M7 4h"
+  },
+  {
+   "luc": "2026-12-02T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0015",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 08:15: NGANG 60.200–60.900 (đổi 59.850) → 59.865 (SAI) — chưa thấy Bộ 5 4h XUỐNG"
+  },
+  {
+   "luc": "2026-12-02T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2015",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 08:15: NGANG 60.200–61.000 (đổi 59.600) → 59.865; râu 59.550 chạm mức đổi rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8868,7 +8886,8 @@
    "tu": "2026-12-01T20:15:00+07:00",
    "het_han": "2026-12-04T20:15:00+07:00",
    "ghi_chu_2115": "sau đỉnh nhẹ 61.402 đảo xuống 60.490 (21:00) — xác nhận",
-   "ghi_chu_0015": "đầu 4h/2h 23:00 tìm đỉnh nhẹ 61.142 (23:03) rồi đảo xuống 60.577"
+   "ghi_chu_0015": "đầu 4h/2h 23:00 tìm đỉnh nhẹ 61.142 (23:03) rồi đảo xuống 60.577",
+   "ghi_chu_0815": "đối xứng: 0615/0715 cuối nến xuống → đầu nến 07:00 tìm đáy trước → 59.584 (07:36) rồi hồi — đúng"
   },
   {
    "cach": "Đỉnh 2 nhỏ phân kỳ + nén 15m ở đỉnh, giá nửa dưới, sau hết nến 4 Bộ 5 4h → thoát XUỐNG (2015: rũ 61.180 → 60.490)",
@@ -8905,14 +8924,15 @@
   },
   {
    "cach": "Không mở vùng mua khi đáy B3 5m/15m nằm ở nến #1 Bộ 5 4h XUỐNG (0615 → rũ tiếp 59.550)",
-   "so_lan_dung": 1,
+   "so_lan_dung": 2,
    "tu": "2026-12-02T07:15:00+07:00",
-   "het_han": "2026-12-05T07:15:00+07:00"
+   "het_han": "2026-12-05T07:15:00+07:00",
+   "ghi_chu_0815": "0715 không mở (B3 ở nến #1–2 4h) → chạm lại 59.584, hồi chỉ +0,57% — đúng"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T19:15:00+07:00",
-  "den": "2026-12-02T07:15:00+07:00",
+  "tu": "2026-12-01T20:15:00+07:00",
+  "den": "2026-12-02T08:15:00+07:00",
   "lenh_that": {
    "so_lenh": 2,
    "thang": 0,
@@ -8920,13 +8940,13 @@
    "tong_pct": -2.93,
    "ghi_chu": "#169 ETH −1,40% (d7kh_thung_dd_btc), #170 DOGE −1,53% (stop_loss) — cùng lệnh chờ 0315-A1"
   },
-  "tong": 47,
+  "tong": 46,
   "dung": 31,
-  "sai": 12,
+  "sai": 11,
   "bo_lo": 4,
   "cho": 3,
-  "ty_le_dung_pct": 66.0,
-  "cach_tinh": "cửa sổ 1915–0615: bỏ 4 quyết định kỳ 1815 (3 đúng, 1 sai vùng bán), thêm 0615 (không mở đúng, hướng đúng, biên đúng, vùng bán chờ, đầu ngày chờ)"
+  "ty_le_dung_pct": 67.4,
+  "cach_tinh": "cửa sổ 2015–0715: bỏ 4 quyết định kỳ 1915 (không mở đúng, vùng bán sai, hướng đúng, biên đúng), thêm 0715 (không mở đúng, biên đúng, hướng chờ) và chấm 0615 hướng đầu ngày đúng; tổng không tính 'chờ'"
  },
  "tu_sua": [
   {
