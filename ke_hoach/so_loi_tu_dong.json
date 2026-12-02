@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T18:15:00+07:00",
+ "cap_nhat": "2026-12-02T19:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7315,6 +7315,36 @@
    "ke_hoach": "KH-2026-12-02-1015",
    "ma_loi": "B7",
    "mo_ta": "+8h 18:15 XUONG 59.150–59.650 → 59.640, râu 60.751 vượt 60.250 rồi quay lại (MOT_PHAN, cùng gốc)"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1815",
+   "ma_loi": "B4",
+   "mo_ta": "lệnh chờ đáy 59.400–59.590 chờ đáy sâu hơn trong khi đáy chính 59.586 (B3 15m/30m nến đã đóng, cuối nến 4 4h, cuối 12h) đã có → giá lên 59.720 → 60.105 (+0,64%), không chạm (SAI/BỎ LỠ)"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1815",
+   "ma_loi": "LT-BA-29-1540",
+   "mo_ta": "biên 3D: dự 12h #5 đóng 19:00 dưới M7 12h ~59,55–59,70k → đóng 60.026 trên M7 12h 59.864 (SAI)"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1515",
+   "ma_loi": "B1",
+   "mo_ta": "+4h 19:15: LEN 60.300–60.850 (đổi 59.620) → 60.026, đã thủng 59.620 rồi quay lại, ngược chiều (SAI) — gốc đỉnh nối đầu nến 60.751 đã chấm 16:15"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1115",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 19:15: NGANG 59.200–59.800 (đổi 60.150) → 60.026; râu 60.751 vượt rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0715",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 19:15: NGANG 59.250–60.050 (đổi 60.600) → 60.026 trong vùng; râu 60.751 vượt rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8339,6 +8369,20 @@
     "06:15 01/12: áp — nến 2h 05:00 chưa đóng (đang trên M7 2h +0,5%) → không mở Hồi trên 58.220; giá không rũ (chưa chấm)",
     "07:15 01/12: hết điều kiện — nến 2h 05:00 ĐÓNG 59.613 trên M7 2h 59.014; không áp kỳ này. Chấm: siết không gây lỡ lệnh (không cặp), giá lên 59.808 → không giúp/không hại"
    ]
+  },
+  {
+   "id": "LT-B4-02-1915",
+   "tu": "2026-12-02T19:15:00+07:00",
+   "het_han": "2026-12-05T19:15:00+07:00",
+   "trang_thai": "dang_ap",
+   "ma_loi": "B4",
+   "luat": "SIẾT cách gọi đáy chính (SO_GOC Bước 4.3, không nới vùng, không chặn mua): khi lần chạm sau có B3 bằng RSI 15m/30m NẾN ĐÃ ĐÓNG, nằm trong cửa sổ cuối nến 4 của Bộ 5 4h và trùng cuối/đầu nến 12h hoặc 4h → gọi đó là ĐÁY CHÍNH, không chờ một 'đáy chính' thấp hơn; kỳ sau có đỉnh hồi mới thì vùng mua kế tính từ đỉnh đó (Bước 5.7), không chép vùng thấp cũ",
+   "can_cu": "B4 lặp ≥ 2 trong 48h: 12:15 ×2 (1115 đỉnh ≤ 60.050 → 60.301; 0815 +4h) và 19:15 (1815 chờ 59.400–59.590 khi đáy chính 59.586 đã đủ → bỏ lỡ +0,64%)",
+   "ket_qua": {
+    "giup": 0,
+    "khong_giup": 0
+   },
+   "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn"
   }
  ],
  "phat_huy": [
@@ -9162,7 +9206,8 @@
    "cach": "Đầu nến sau nến lên tới cuối nến → tìm ĐỈNH trước (SO_GOC 1.3): 1115 đầu 4h #3 → 60.301 lúc 11:35",
    "so_lan_dung": 1,
    "tu": "2026-12-02T12:15:00+07:00",
-   "het_han": "2026-12-05T12:15:00+07:00"
+   "het_han": "2026-12-05T12:15:00+07:00",
+   "ghi_chu_1915": "dùng lại: 12h 07:00 đi lên tới cuối nến → đầu 12h 19:00 tìm đỉnh 60,20–60,27k (chờ chấm)"
   },
   {
    "cach": "Lệnh chờ Đáy 2 ở biên dưới nén 15m trong cửa sổ đáy 4h #3–5, cuối nến 4h (1315/1415-A1 chứa đáy chính 59.679 → BTC +1,4%, bot mua ETH)",
@@ -9181,26 +9226,28 @@
    "cach": "Không mở vùng ở cụm M sau khi 2h vừa đóng dưới M99 2h trong thân xuống 2h (1715 → giá đi ngang 59,59–59,70k, không hồi 0,6%)",
    "so_lan_dung": 1,
    "tu": "2026-12-02T18:15:00+07:00",
-   "het_han": "2026-12-05T18:15:00+07:00"
+   "het_han": "2026-12-05T18:15:00+07:00",
+   "ghi_chu_1915": "SAI 1 lần: 1815 không mở ở cụm M, chờ biên dưới 4h → giá lên +0,64% (bỏ lỡ) — đáy chính đã có ở #2"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-02T04:15:00+07:00",
-  "den": "2026-12-02T16:15:00+07:00",
+  "tu": "2026-12-02T07:15:00+07:00",
+  "den": "2026-12-02T19:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 2,
+   "so_lenh": 1,
    "thang": 0,
-   "thua": 2,
-   "tong_pct": -2.93,
-   "ghi_chu": "#169 ETH −1,40%, #170 DOGE −1,53% (0315-A1, đóng 05:37)"
+   "thua": 1,
+   "tong_pct": -0.92,
+   "ghi_chu": "#171 DOGE −0,92% (1515-A1)"
   },
-  "tong": 65,
-  "dung": 29,
-  "sai": 30,
-  "bo_lo": 3,
-  "cho": 3,
-  "ty_le_dung_pct": 46.8,
-  "cach_tinh": "cuốn chiếu ước: bỏ 5 chấm lúc 04:15 (4 đúng, 1 một phần), thêm 6 chấm 16:15 (1 đúng, 2 một phần, 2 sai, 1 chờ); MỘT PHẦN tính vào sai"
+  "tong": 16,
+  "dung": 6,
+  "sai": 4,
+  "bo_lo": 4,
+  "cho": 0,
+  "mot_phan": 2,
+  "ty_le_dung_pct": 37.5,
+  "cach_tinh": "12 kế hoạch 0715–1815 + mốc 19:15; MỘT PHẦN đếm trong tổng, không tính đúng"
  },
  "tu_sua": [
   {
@@ -9649,6 +9696,13 @@
    "het_han": "2026-12-03T05:15:00+07:00",
    "sai": "mo_vung_mua thua/đang lỗ 3 lệnh trong 12 giờ (#169, #170, #171) — vùng ở giữa nến 4h NGANG khi 4h dưới M7 4h",
    "sua": "SIẾT vị trí vùng (không chặn mua, không nới): sau Đỉnh 1 nhỏ (Bộ 5 1h) trong nến 4h NGANG đang dưới M7 4h, vùng Hồi / lệnh chờ chỉ đặt ở biên dưới nến 4h (đáy dừng 12h) trong cửa sổ cuối nến 4 / biên 12h, không đặt ở cụm M giữa biên"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "tu": "2026-12-02T19:15:00+07:00",
+   "het_han": "2026-12-03T07:15:00+07:00",
+   "sai": "1815 bỏ lỡ +0,64% (mo_vung_mua sai/bỏ lỡ ≥ 2 trong 12h: #171, 1815-A1)",
+   "sua": "SIẾT cách gọi đáy (không nới vùng): áp LT-B4-02-1915 — đáy B3 nến đã đóng trong cửa sổ cuối nến 4 + biên nến lớn = đáy chính; vùng kế tính từ đỉnh hồi"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -9867,6 +9921,10 @@
   {
    "luc": "2026-12-02T11:15:00+07:00",
    "de_xuat": "Bỏ lỡ râu trong nén 15m ~1% 2 kỳ liền (0915, 1015) ở nến #2 Bộ 5 4h XUỐNG — Ba xem có muốn luật ăn biên – biên nén 15m khi biên ≥ 0,9%; con không tự nới"
+  },
+  {
+   "luc": "2026-12-02T19:15:00+07:00",
+   "de_xuat": "LT-B4-02-1915 (đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn) — bỏ lỡ 4 lần trong 12h; Ba xét chốt"
   }
  ]
 }
