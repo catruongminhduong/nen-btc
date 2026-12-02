@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T08:15:00+07:00",
+ "cap_nhat": "2026-12-02T09:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7105,6 +7105,24 @@
    "ke_hoach": "KH-2026-12-01-2015",
    "ma_loi": "B7",
    "mo_ta": "+12h 08:15: NGANG 60.200–61.000 (đổi 59.600) → 59.865; râu 59.550 chạm mức đổi rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T09:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0515",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 09:15: NGANG 60.100–60.800 (đổi 59.850) → 59.711 (SAI) — lập trước khi thấy Bộ 5 4h XUỐNG T1 03:00; gốc đã siết 07:15"
+  },
+  {
+   "luc": "2026-12-02T09:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0115",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 09:15: NGANG 60.150–60.900 (đổi 59.850) → 59.711 (SAI) — lập trước khi thấy Bộ 5 4h XUỐNG T1 03:00; gốc đã siết 07:15"
+  },
+  {
+   "luc": "2026-12-02T09:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2115",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 09:15: LEN 60.100–60.850 (đổi 59.400) → 59.711 (SAI) — lập trước khi thấy Bộ 5 4h XUỐNG T1 03:00; gốc đã siết 07:15"
   }
  ],
  "luat_tam": [
@@ -8058,7 +8076,8 @@
     "02:15 01/12: 2215 +4h ghi LEN sau đáy 58.700 phân kỳ → thủng 58.520 → khong_giup +1",
     "14:15 01/12: áp KH-1415 — Bộ 5 4h LÊN, không cắt xuống M7 → +4h/+8h LÊN, +12h NGANG sau hết Bộ 5 4h",
     "20:15 01/12: áp lộ trình — +4h NGANG nghiêng xuống, +8h XUỐNG sau hết Bộ 5 4h 23:00",
-    "07:15 02/12: 0315 +4h / 2315 +8h NGANG sai — lập khi 4h 03:00 chưa đóng nên luật chưa áp → không chấm; kỳ 0715 +4h/+8h XUỐNG"
+    "07:15 02/12: 0315 +4h / 2315 +8h NGANG sai — lập khi 4h 03:00 chưa đóng nên luật chưa áp → không chấm; kỳ 0715 +4h/+8h XUỐNG",
+    "09:15 02/12: 0815 lộ trình +4h/+8h XUỐNG theo Bộ 5 4h XUỐNG — chờ chấm; 3 mốc SAI lập trước 06:15 (không áp được)"
    ],
    "khong_giup": 1
   },
@@ -8924,10 +8943,11 @@
   },
   {
    "cach": "Không mở vùng mua khi đáy B3 5m/15m nằm ở nến #1 Bộ 5 4h XUỐNG (0615 → rũ tiếp 59.550)",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-12-02T07:15:00+07:00",
    "het_han": "2026-12-05T07:15:00+07:00",
-   "ghi_chu_0815": "0715 không mở (B3 ở nến #1–2 4h) → chạm lại 59.584, hồi chỉ +0,57% — đúng"
+   "ghi_chu_0815": "0715 không mở (B3 ở nến #1–2 4h) → chạm lại 59.584, hồi chỉ +0,57% — đúng",
+   "ghi_chu_0915": "0815 không mở (B3 ở nến #2 4h) → đi ngang 59.628–59.874, hồi ≤ +0,39% — đúng"
   }
  ],
  "thong_ke_12h": {
