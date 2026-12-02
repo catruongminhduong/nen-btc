@@ -8231,7 +8231,7 @@
    "luat": "Sau Đỉnh 1 của Bộ 5 4h/8h (RSI 15m/30m ≥ 70 trên M99), trước khi giá tới mức tv của Bộ 5 2h THẲNG XUỐNG tính từ Đỉnh 1 (Đỉnh 1 × (1 − 2,64%)): lệnh chờ / vùng Hồi chờ rũ đặt mép trên ≤ mức tv đó, vùng tới mức 75% (−3,64%); không đặt ở cụm M7 phía trên mức tv — chỉ SIẾT vị trí vùng, không chặn mua",
    "can_cu": "B7 lặp trong 48h: A3 kỳ 0315 nới lên 59,6–59,9k và kỳ 0415 giữ 59,48–59,9k (cụm M7 2h/4h/8h) → khớp 04:02 BTC 59.913, giá rũ 59.233 (Bộ 5 2h thẳng xuống tv 59.390); #157/#158 đang −1%",
    "het_han": "2026-12-03T05:15:00+07:00",
-   "trang_thai": "dang_ap",
+   "trang_thai": "da_bo",
    "ket_qua": {
     "giup": 1,
     "khong_giup": 0
@@ -8247,7 +8247,8 @@
     "23:15 01/12: áp — Đáy 2 60.445 cao hơn, chưa tới tv 59.876; bỏ lỡ 2215 hồi +1,20% (không lệnh) → không chấm giup/khong_giup, ghi đề xuất Ba",
     "02:15 02/12: áp — Đáy 2 60.352 B3 (cao hơn Đáy 1), chưa tới tv 59.876; bỏ lỡ 0115 hồi +1,04% (không lệnh) → không chấm giup/khong_giup; cụm 60,30–60,45k cửa sổ 03:00–07:00 bị giữ → đề xuất Ba bỏ (5 bỏ lỡ/12h)",
     "03:15 02/12: KHÔNG áp — mâu thuẫn SO_GOC 5.2/4.1 (vùng ≤ 59.876 nằm dưới Đáy 1 60.137, trong vùng KHD 12h gọi nhầm nến < 59.745; râu 8h đã đủ 2,22% ≥ 2,1% + Đáy 2 B3) → theo sổ: lệnh chờ A1 60.150–60.380 trong cửa sổ; chờ Ba xét bỏ"
-   ]
+   ],
+   "ly_do_bo": "02/12 20:50: trái SO_GOC Bước 3.1 — ghi cứng % của một nến cố định (LT-B7-01-0215 = Bộ 5 4h thẳng 4,01%: giữ vùng Hồi ≤ 59.034 suốt 06:15–12:15, bỏ lỡ đáy 59.501 → 60.751; LT-B7-30-0515 = Bộ 5 2h thẳng). Thay bằng luật MỘT NẾN (SO_GOC 2.1)."
   },
   {
    "id": "LT-BA-30-1445",
@@ -8374,7 +8375,7 @@
    "id": "LT-B7-01-0215",
    "tu": "2026-12-01T02:15:00+07:00",
    "het_han": "2026-12-04T02:15:00+07:00",
-   "trang_thai": "dang_ap",
+   "trang_thai": "da_bo",
    "ma_loi": "B7",
    "luat": "SIẾT vị trí vùng (không chặn mua): khi Bộ 5 2h đang THẲNG XUỐNG mà chưa có nến 2h ĐÓNG trên M7 2h (râu chạm M7 2h không tính là kết), vùng Hồi / lệnh chờ loai hoi không đặt trên mức tv Bộ 5 4h THẲNG XUỐNG tính từ đỉnh đầu nhịp (Đỉnh × (1 − 4,01%)); đỉnh hồi nhỏ RSI 3m/5m giữa đường không đổi điều này",
    "can_cu": "#165 (2015-A1 Hồi 59.320–59.560, −1,50%) và #167 (0015-A2 Hồi 58.715–58.840, −0,97% đang mở) — cùng mua giữa đường rũ trong 48h",
@@ -8386,7 +8387,8 @@
     "04:15 01/12: áp — vùng Hồi/A1 mép trên 58.220 (60.652 × (1 − 4,01%)) dù giá 58.345 đã trên; #167 (lập trước luật) cắt lỗ −1,62% xác nhận căn cứ",
     "06:15 01/12: áp — nến 2h 05:00 chưa đóng (đang trên M7 2h +0,5%) → không mở Hồi trên 58.220; giá không rũ (chưa chấm)",
     "07:15 01/12: hết điều kiện — nến 2h 05:00 ĐÓNG 59.613 trên M7 2h 59.014; không áp kỳ này. Chấm: siết không gây lỡ lệnh (không cặp), giá lên 59.808 → không giúp/không hại"
-   ]
+   ],
+   "ly_do_bo": "02/12 20:50: trái SO_GOC Bước 3.1 — ghi cứng % của một nến cố định (LT-B7-01-0215 = Bộ 5 4h thẳng 4,01%: giữ vùng Hồi ≤ 59.034 suốt 06:15–12:15, bỏ lỡ đáy 59.501 → 60.751; LT-B7-30-0515 = Bộ 5 2h thẳng). Thay bằng luật MỘT NẾN (SO_GOC 2.1)."
   },
   {
    "id": "LT-B4-02-1915",
