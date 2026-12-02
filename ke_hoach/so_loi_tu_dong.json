@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T11:15:00+07:00",
+ "cap_nhat": "2026-12-02T12:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7159,6 +7159,30 @@
    "ke_hoach": "KH-2026-12-01-2315",
    "ma_loi": "B2",
    "mo_ta": "+12h 11:15: LEN 60.450–61.200 (đổi 59.700) → 59.860 (SAI) — cùng gốc"
+  },
+  {
+   "luc": "2026-12-02T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1115",
+   "ma_loi": "B4",
+   "mo_ta": "đỉnh đầu 4h #3 dự ≤ 60.050 → 60.301 (11:35); gọi B3 15m/30m/1h là mở nhịp; bỏ lỡ +0,71% — chỉ ghi, không nới"
+  },
+  {
+   "luc": "2026-12-02T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0815",
+   "ma_loi": "B4",
+   "mo_ta": "+4h 12:15: XUONG 59.400–59.950 → 60.153 (SAI)"
+  },
+  {
+   "luc": "2026-12-02T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0415",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 12:15: LEN 60.450–61.150 (đổi 59.850) → 60.153, thủng 59.850 (SAI)"
+  },
+  {
+   "luc": "2026-12-02T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0015",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 12:15: LEN 60.400–61.150 (đổi 59.850) → 60.153 (SAI)"
   }
  ],
  "luat_tam": [
@@ -8993,6 +9017,12 @@
    "so_lan_dung": 1,
    "tu": "2026-12-02T11:15:00+07:00",
    "het_han": "2026-12-05T11:15:00+07:00"
+  },
+  {
+   "cach": "Đầu nến sau nến lên tới cuối nến → tìm ĐỈNH trước (SO_GOC 1.3): 1115 đầu 4h #3 → 60.301 lúc 11:35",
+   "so_lan_dung": 1,
+   "tu": "2026-12-02T12:15:00+07:00",
+   "het_han": "2026-12-05T12:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
@@ -9425,6 +9455,13 @@
    "het_han": "2026-12-02T19:15:00+07:00",
    "sai": "Lộ trình B2 SAI 2 lần lúc 07:15 (0315 +4h, 2315 +8h NGANG 60,1–60,9k → 59.696)",
    "sua": "SIẾT lộ trình (không đụng vùng mua): nến 4h đang chạy đã dưới M7 4h > 0,4% (chưa đóng) thì mốc trong Bộ 5 đó ghi XUỐNG tới mức tv 4h ngang, không ghi NGANG trên giá"
+  },
+  {
+   "luc": "2026-12-02T12:15:00+07:00",
+   "tu": "2026-12-02T12:15:00+07:00",
+   "het_han": "2026-12-03T00:15:00+07:00",
+   "sai": "B4 2 lần lúc 12:15 (1115 đỉnh ≤ 60.050 → 60.301; 0815 +4h XUỐNG → 60.153) vì gọi B3 đủ chuỗi 15m→30m→1h là 'mở nhịp' ở 4h #2",
+   "sua": "SIẾT cách tính nến (không đụng vùng mua): chuỗi B3 nến đã đóng leo tới khung thang của nến lớn hơn (1h → 12h) thì coi nến đó đã dừng; đỉnh đầu nến kế và mức đổi lộ trình tính tới cụm M lớn hơn (M25 12h / M7 2h / M99 15m)"
   }
  ],
  "thong_ke_ghi_chu": [
