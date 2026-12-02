@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T16:15:00+07:00",
+ "cap_nhat": "2026-12-02T17:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7261,6 +7261,36 @@
    "ke_hoach": "KH-2026-12-02-0415",
    "ma_loi": "B2",
    "mo_ta": "+12h 16:15: dự LEN 60.600–61.300 (đổi 59.850) → 60.082, đã thủng 59.850 (59.501) (SAI)"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1615",
+   "ma_loi": "B5",
+   "mo_ta": "vùng Hồi A1 59.900–60.050 ở cụm M giữa nến 4h NGANG dưới M7 4h → DOGE #171 khớp 16:30 (BTC 59.840), giá rũ 59.648, đang −0,67% (chờ đóng)"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1615",
+   "ma_loi": "B2",
+   "mo_ta": "nhịp kế tìm đáy 59,90–60,00k rồi lên → đáy 59.648, 2h 15:00 đóng dưới M99 2h (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1315",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 17:15: XUONG 59.550–59.950 → 59.710 trong vùng, râu 60.751 vượt 60.300 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0915",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 17:15: XUONG 59.150–59.650 → 59.710, râu 60.751 vượt 60.250 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0515",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 17:15: LEN 60.500–61.300 (đổi 59.850) → 59.710 (SAI) — gốc đã siết 07:15"
   }
  ],
  "luat_tam": [
@@ -8896,7 +8926,10 @@
    "tu": "2026-11-29T23:15:00+07:00",
    "het_han": "2026-12-02T23:15:00+07:00",
    "ghi_chu_0115": "0015 không mở ở 60,66k (hồi tới M99 5m 0,55%) → giá về 60.491 — đúng",
-   "ghi_chu_0015": "2315 không mua ở 61,05k (tới trần 0,38%), giá về 60.577"
+   "ghi_chu_0015": "2315 không mua ở 61,05k (tới trần 0,38%), giá về 60.577",
+   "ghi_nhan_them": [
+    "17:15 02/12: dùng lại — 59,66k → M99 5m 59,94k chỉ 0,46%, không mở (chờ chấm)"
+   ]
   },
   {
    "cach": "Vùng bán sát trần M99 khung DH kế tiếp khi vùng % Bộ 5 8h nằm trên trần (0015: 60.200–60.290 chứa đỉnh chính 60.241, râu qua M99 1h)",
@@ -9019,7 +9052,7 @@
   },
   {
    "cach": "Không đuổi mua sau Đỉnh 1 khi tới đích đúng cỡ < 1,5% (0715) → giá rũ 59.297",
-   "so_lan_dung": 10,
+   "so_lan_dung": 11,
    "tu": "2026-12-01T08:15:00+07:00",
    "het_han": "2026-12-04T08:15:00+07:00",
    "ghi_nhan_them": [
@@ -9032,7 +9065,8 @@
     "20:15 01/12: 1915 không mua ở 61,22k → đỉnh nhẹ 61.402 (+0,3%) rồi 61.180 — đúng",
     "13:15 02/12: 1215 không mua 60,15k sau Đỉnh 1 60.301 → rũ 59.808 — đúng",
     "15:15 02/12: không đuổi ở 60,49k (tới M99 4h còn 1,0%), chờ rũ 60,00–60,15k",
-    "16:15 02/12: 1515 không đuổi ở 60,49k → về 59.956 — đúng"
+    "16:15 02/12: 1515 không đuổi ở 60,49k → về 59.956 — đúng",
+    "17:15 02/12: 1615 không mua trên 60,2k → giá về 59.648 — đúng"
    ],
    "de_xuat_ba_chot": true
   },
@@ -9116,7 +9150,8 @@
    "cach": "Nhịp kế rũ sau Đỉnh 1 Bộ 5 1h về cụm M7 1h/2h/8h (1515 dự 60,00–60,15k ~16:30 → 59.956 lúc 15:52)",
    "so_lan_dung": 1,
    "tu": "2026-12-02T16:15:00+07:00",
-   "het_han": "2026-12-05T16:15:00+07:00"
+   "het_han": "2026-12-05T16:15:00+07:00",
+   "ghi_chu_1715": "sau 59.956 giá rũ tiếp 59.648 (2h đóng dưới M99 2h) — vùng chờ ở cụm M bị xuyên, xem tu_sua 17:15"
   }
  ],
  "thong_ke_12h": {
@@ -9577,6 +9612,13 @@
    "het_han": "2026-12-03T04:15:00+07:00",
    "sai": "Vùng bán 1515 (60.550–60.680, trần M99 4h) trượt râu 60.751; lập khi dữ liệu tới 15:01 và lấy trần 4h theo 15m TẠM trên M99 15m",
    "sua": "SIẾT cách tính vùng bán: trần = M99 khung kế tiếp mà nến ĐÃ ĐÓNG chưa qua (15m), không theo giá tạm; đỉnh mới sau t_du_lieu kỳ trước → tính lại vùng mua/bán từ đỉnh đó"
+  },
+  {
+   "luc": "2026-12-02T17:15:00+07:00",
+   "tu": "2026-12-02T17:15:00+07:00",
+   "het_han": "2026-12-03T05:15:00+07:00",
+   "sai": "mo_vung_mua thua/đang lỗ 3 lệnh trong 12 giờ (#169, #170, #171) — vùng ở giữa nến 4h NGANG khi 4h dưới M7 4h",
+   "sua": "SIẾT vị trí vùng (không chặn mua, không nới): sau Đỉnh 1 nhỏ (Bộ 5 1h) trong nến 4h NGANG đang dưới M7 4h, vùng Hồi / lệnh chờ chỉ đặt ở biên dưới nến 4h (đáy dừng 12h) trong cửa sổ cuối nến 4 / biên 12h, không đặt ở cụm M giữa biên"
   }
  ],
  "thong_ke_ghi_chu": [
