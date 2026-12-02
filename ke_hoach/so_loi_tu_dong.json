@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T01:15:00+07:00",
+ "cap_nhat": "2026-12-03T02:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7465,6 +7465,24 @@
    "ke_hoach": "KH-2026-12-02-1315",
    "ma_loi": "B2",
    "mo_ta": "+12h 01:15 LEN 60.100–60.700 (đổi 59.450) → 59.566, đã thủng 59.450 (SAI) — gốc đã siết"
+  },
+  {
+   "luc": "2026-12-03T02:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2215",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 02:15 LEN 59.500–59.950 (đổi 58.950/60.160) → 1h đóng 59.407 trong ±0,3%; râu 60.199 vượt 60.160 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T02:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1815",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 02:15 LEN 59.700–60.150 (đổi 59.240) → 59.407, râu 59.224 thủng 59.240, ngược chiều (SAI) — coi 59.586 là đáy chính khi RSI 1h còn xuống"
+  },
+  {
+   "luc": "2026-12-03T02:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1415",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 02:15 LEN 60.100–60.700 (đổi 59.450) → 59.407, đã thủng 59.450 (SAI) — gốc đã siết"
   }
  ],
  "luat_tam": [
@@ -8409,7 +8427,7 @@
    "trang_thai": "dang_ap",
    "ket_qua": {
     "giup": 2,
-    "khong_giup": 0
+    "khong_giup": 1
    },
    "ghi_nhan": [
     "16:15 30/11: áp cho KH-1615 — +4h XUỐNG, +8h NGANG (cửa sổ đáy chính), +12h LÊN (sau cửa sổ đáy, nối biên Tháng)",
@@ -8421,7 +8439,8 @@
     "14:15 01/12: áp KH-1415 — Bộ 5 4h LÊN, không cắt xuống M7 → +4h/+8h LÊN, +12h NGANG sau hết Bộ 5 4h",
     "20:15 01/12: áp lộ trình — +4h NGANG nghiêng xuống, +8h XUỐNG sau hết Bộ 5 4h 23:00",
     "07:15 02/12: 0315 +4h / 2315 +8h NGANG sai — lập khi 4h 03:00 chưa đóng nên luật chưa áp → không chấm; kỳ 0715 +4h/+8h XUỐNG",
-    "09:15 02/12: 0815 lộ trình +4h/+8h XUỐNG theo Bộ 5 4h XUỐNG — chờ chấm; 3 mốc SAI lập trước 06:15 (không áp được)"
+    "09:15 02/12: 0815 lộ trình +4h/+8h XUỐNG theo Bộ 5 4h XUỐNG — chờ chấm; 3 mốc SAI lập trước 06:15 (không áp được)",
+    "02:15 03/12: 1815 +8h LEN (sau 'đáy chính' 59.586) SAI → khong_giup +1; kỳ 0215 +4h XUỐNG, +8h/+12h NGANG"
    ],
    "khong_giup": 1
   },
@@ -9377,14 +9396,21 @@
   },
   {
    "cach": "Không mở vùng mua trong thân xuống 4 nến 2h sau đỉnh nối đầu nến, đáy nhỏ chỉ RSI 1m ở nến #1 (0015 → 59.366, hồi chỉ +0,43%)",
-   "so_lan_dung": 1,
+   "so_lan_dung": 2,
    "tu": "2026-12-03T01:15:00+07:00",
-   "het_han": "2026-12-06T01:15:00+07:00"
+   "het_han": "2026-12-06T01:15:00+07:00",
+   "ghi_chu_0215": "0115 không mở → đáy mới 59.343 (01:36), hồi chỉ +0,11% — đúng"
+  },
+  {
+   "cach": "Dự đỉnh nhỏ đầu nến 2h #2 ở cụm M25 5m/M99 5m rồi rũ tiếp trong thân xuống (0115: 59,62–59,72k → 59.615 rồi 59.343)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-03T02:15:00+07:00",
+   "het_han": "2026-12-06T02:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-02T13:15:00+07:00",
-  "den": "2026-12-03T01:15:00+07:00",
+  "tu": "2026-12-02T14:15:00+07:00",
+  "den": "2026-12-03T02:15:00+07:00",
   "lenh_that": {
    "so_lenh": 3,
    "thang": 0,
@@ -9398,7 +9424,7 @@
   "bo_lo": 2,
   "cho": 0,
   "ty_le_dung_pct": 41.2,
-  "cach_tinh": "kế hoạch 1315–0015 + mốc 01:15"
+  "cach_tinh": "kế hoạch 1415–0115 + mốc 02:15"
  },
  "tu_sua": [
   {
@@ -9875,6 +9901,13 @@
    "het_han": "2026-12-03T12:15:00+07:00",
    "sai": "mo_vung_mua SAI 3 lần trong 12h (#171 −0,92, #172 −0,05, #173 −0,45): hồi BTC chỉ tới M99 5m, ETH/DOGE yếu hơn BTC",
    "sua": "SIẾT cách tính mục tiêu (không nới vùng, không chặn mua): % hồi / lọc phí 0,6% tính từ MÉP TRÊN vùng mua tới đích đúng nến (không từ giữa vùng); kỳ 0015: 59.450 → 59.967 = 0,87%"
+  },
+  {
+   "luc": "2026-12-03T02:15:00+07:00",
+   "tu": "2026-12-03T02:15:00+07:00",
+   "het_han": "2026-12-03T14:15:00+07:00",
+   "sai": "Lộ trình B2 SAI 2 lần lúc 02:15 (1815 +8h, 1415 +12h LÊN → 59.407)",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): khi RSI 1h nến đã đóng còn làm cực trị mới < 40 (dốc 12h chưa dừng) thì mốc +4h/+8h không ghi LÊN; chỉ XUỐNG/NGANG tới khi có đáy B3 30m/1h nến đã đóng"
   }
  ],
  "thong_ke_ghi_chu": [
