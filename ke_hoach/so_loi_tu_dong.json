@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T06:15:00+07:00",
+ "cap_nhat": "2026-12-02T07:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7069,6 +7069,24 @@
    "ke_hoach": "KH-2026-12-01-1815",
    "ma_loi": "B7",
    "mo_ta": "+12h 06:15: NGANG 60.100–60.900 (đổi 59.600) → 59.871 dưới vùng (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0315",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 07:15: NGANG 60.250–60.900 (đổi 59.850) → 59.696, thủng mức đổi không quay lại (SAI) — 4h 03:00 đang cắt xuống M7 4h lúc lập"
+  },
+  {
+   "luc": "2026-12-02T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2315",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 07:15: NGANG 60.100–60.750 (đổi 59.700) → 59.696 (SAI) — dự đáy chính 2h 03:00–07:00, thật là nến #1 Bộ 5 4h xuống"
+  },
+  {
+   "luc": "2026-12-02T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-1915",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 07:15: NGANG 60.100–60.900 (đổi 59.600) → 59.696; râu 59.550 chạm mức đổi rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8021,7 +8039,8 @@
     "00:15 01/12: KH-0015 có đáy chính phân kỳ (2h #5, 4h #3) → +4h/+8h/+12h LÊN, thủng dưới Đáy 3",
     "02:15 01/12: 2215 +4h ghi LEN sau đáy 58.700 phân kỳ → thủng 58.520 → khong_giup +1",
     "14:15 01/12: áp KH-1415 — Bộ 5 4h LÊN, không cắt xuống M7 → +4h/+8h LÊN, +12h NGANG sau hết Bộ 5 4h",
-    "20:15 01/12: áp lộ trình — +4h NGANG nghiêng xuống, +8h XUỐNG sau hết Bộ 5 4h 23:00"
+    "20:15 01/12: áp lộ trình — +4h NGANG nghiêng xuống, +8h XUỐNG sau hết Bộ 5 4h 23:00",
+    "07:15 02/12: 0315 +4h / 2315 +8h NGANG sai — lập khi 4h 03:00 chưa đóng nên luật chưa áp → không chấm; kỳ 0715 +4h/+8h XUỐNG"
    ],
    "khong_giup": 1
   },
@@ -8883,11 +8902,17 @@
    "het_han": "2026-12-02T06:15:00+07:00",
    "ghi_chu": "khớp #169/#170 — chờ chấm lệnh thật",
    "ghi_chu_0615": "SAI theo lệnh thật: #169 −1,40%, #170 −1,53% (thủng 59.930) — so_lan_dung giữ 0, không dùng lại khi 4h đang dưới M7 4h"
+  },
+  {
+   "cach": "Không mở vùng mua khi đáy B3 5m/15m nằm ở nến #1 Bộ 5 4h XUỐNG (0615 → rũ tiếp 59.550)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-02T07:15:00+07:00",
+   "het_han": "2026-12-05T07:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-01T18:15:00+07:00",
-  "den": "2026-12-02T06:15:00+07:00",
+  "tu": "2026-12-01T19:15:00+07:00",
+  "den": "2026-12-02T07:15:00+07:00",
   "lenh_that": {
    "so_lenh": 2,
    "thang": 0,
@@ -8895,13 +8920,13 @@
    "tong_pct": -2.93,
    "ghi_chu": "#169 ETH −1,40% (d7kh_thung_dd_btc), #170 DOGE −1,53% (stop_loss) — cùng lệnh chờ 0315-A1"
   },
-  "tong": 48,
+  "tong": 47,
   "dung": 31,
-  "sai": 13,
+  "sai": 12,
   "bo_lo": 4,
-  "cho": 1,
-  "ty_le_dung_pct": 64.6,
-  "cach_tinh": "đếm lại 12 kỳ 1815–0515: mở vùng 0/3, không mở 5/9, vùng bán 3/12, hướng nhịp kế 11/12, biên 12/12; tỷ lệ = đúng/(đúng+sai+bỏ lỡ)"
+  "cho": 3,
+  "ty_le_dung_pct": 66.0,
+  "cach_tinh": "cửa sổ 1915–0615: bỏ 4 quyết định kỳ 1815 (3 đúng, 1 sai vùng bán), thêm 0615 (không mở đúng, hướng đúng, biên đúng, vùng bán chờ, đầu ngày chờ)"
  },
  "tu_sua": [
   {
@@ -9308,6 +9333,13 @@
    "het_han": "2026-12-02T18:15:00+07:00",
    "sai": "Lệnh thật thua 2/2 (#169, #170) vì mua đáy Bộ 5 2h khi nến 4h 03:00 đang cắt xuống M7 4h (nến #1 Bộ 5 4h XUỐNG)",
    "sua": "SIẾT (không nới, không chặn chung): khi nến 4h đang chạy dưới M7 4h mà chưa tới cửa sổ đáy 4h #3–5, đáy B3 5m chỉ là Day1 tầng 2h; điểm dừng phải dưới mức tv Bộ 5 4h ngang tính từ đỉnh đầu nhịp — không đạt ≤ 1,0% BTC từ mép trên thì không đặt vùng/lệnh chờ ở đáy 2h, chờ đáy chính 4h"
+  },
+  {
+   "luc": "2026-12-02T07:15:00+07:00",
+   "tu": "2026-12-02T07:15:00+07:00",
+   "het_han": "2026-12-02T19:15:00+07:00",
+   "sai": "Lộ trình B2 SAI 2 lần lúc 07:15 (0315 +4h, 2315 +8h NGANG 60,1–60,9k → 59.696)",
+   "sua": "SIẾT lộ trình (không đụng vùng mua): nến 4h đang chạy đã dưới M7 4h > 0,4% (chưa đóng) thì mốc trong Bộ 5 đó ghi XUỐNG tới mức tv 4h ngang, không ghi NGANG trên giá"
   }
  ],
  "thong_ke_ghi_chu": [
