@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-02T15:26:01+07:00",
+ "cap_nhat_luc": "2026-12-02T15:56:16+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -179,7 +179,45 @@
    "btc_vung_den": 59160.0,
    "low_xuyen": 58942.84,
    "ma_ke_hoach": "KH-2026-11-30-2115"
+  },
+  {
+   "id": "KH-2026-12-02-1515-A1",
+   "ly_do": "xuyen_vung",
+   "luc": "2026-12-02T15:52:00+07:00",
+   "luc_chan": "2026-12-02T15:53:00+07:00",
+   "btc_vung_tu": 60000.0,
+   "btc_vung_den": 60150.0,
+   "low_xuyen": 59955.62,
+   "ma_ke_hoach": "KH-2026-12-02-1515"
   }
  ],
- "cua_cho_dong": []
+ "cua_cho_dong": [
+  {
+   "id": "KH-2026-12-02-1515-A1",
+   "loai": "CHO",
+   "mo_luc": "2026-12-02T15:51:00+07:00",
+   "khung_k": "5m",
+   "het_han": "2026-12-02T16:45:00+07:00",
+   "diem_dung_btc": 59620.0,
+   "btc_dau_tren": 60150.0,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 50.76,
+     "luc": "2026-12-02T15:50:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 49.27,
+     "luc": "2026-12-02T15:50:00+07:00"
+    }
+   },
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  }
+ ]
 }
