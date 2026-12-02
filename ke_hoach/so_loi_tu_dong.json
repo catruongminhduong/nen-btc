@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T09:15:00+07:00",
+ "cap_nhat": "2026-12-02T10:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7123,6 +7123,24 @@
    "ke_hoach": "KH-2026-12-01-2115",
    "ma_loi": "B2",
    "mo_ta": "+12h 09:15: LEN 60.100–60.850 (đổi 59.400) → 59.711 (SAI) — lập trước khi thấy Bộ 5 4h XUỐNG T1 03:00; gốc đã siết 07:15"
+  },
+  {
+   "luc": "2026-12-02T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0915",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng; râu 59.599 → 60.123 (+0,88%) 09:10–09:43 trong nén 15m < 1%, RSI 5m dưới M99 5m — chỉ ghi lại, không nới"
+  },
+  {
+   "luc": "2026-12-02T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-0215",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 10:15: LEN 60.500–61.200 (đổi 59.850) → 59.793 (SAI) — lập trước khi thấy Bộ 5 4h XUỐNG T1 03:00; gốc đã siết 07:15"
+  },
+  {
+   "luc": "2026-12-02T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-01-2215",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 10:15: LEN 60.400–61.150 (đổi 59.700) → 59.793 (SAI) — cùng gốc"
   }
  ],
  "luat_tam": [
