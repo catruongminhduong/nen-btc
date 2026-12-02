@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T23:15:00+07:00",
+ "cap_nhat": "2026-12-03T00:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7417,6 +7417,42 @@
    "ke_hoach": "KH-2026-12-02-1115",
    "ma_loi": "B7",
    "mo_ta": "+12h 23:15: NGANG 59.400–60.050 (đổi 60.450) → 59.707 trong vùng; râu 60.751 vượt rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2315",
+   "ma_loi": "B6",
+   "mo_ta": "đỉnh đầu nến 4h 23:00 dự 59.797–59.960 → râu 60.199 lúc 23:50 (vượt 0,40%), 1h đóng 59.757 lại dưới M99 1h (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2315",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng mua ở 59.707 (tới 59.960 còn 0,42%) → râu 60.199 (+0,82%) 1 phút rồi về 59,69k — chỉ ghi lại, không nới"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2015",
+   "ma_loi": "B5",
+   "mo_ta": "#173 DOGE (2015-A1, BTC 59.426) bán 23:25 d7kh_hoi_m99 −0,45% sau phí trong khi BTC +0,25% — hồi BTC tới M99 5m quá ít cho DOGE (SAI, lệnh thật)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2015",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 00:15 XUONG 59.500–59.850 → 59.757 trong vùng; râu 59.224/60.199 chạm hai mức đổi rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1615",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 00:15 NGANG 60.000–60.600 → 59.757 dưới vùng, thủng 59.620 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1215",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 00:15 LEN 60.300–60.900 (đổi 59.700) → 59.757, đã thủng 59.700 (SAI)"
   }
  ],
  "luat_tam": [
@@ -8454,13 +8490,14 @@
    "luat": "SIẾT cách gọi đáy chính (SO_GOC Bước 4.3, không nới vùng, không chặn mua): khi lần chạm sau có B3 bằng RSI 15m/30m NẾN ĐÃ ĐÓNG, nằm trong cửa sổ cuối nến 4 của Bộ 5 4h và trùng cuối/đầu nến 12h hoặc 4h → gọi đó là ĐÁY CHÍNH, không chờ một 'đáy chính' thấp hơn; kỳ sau có đỉnh hồi mới thì vùng mua kế tính từ đỉnh đó (Bước 5.7), không chép vùng thấp cũ",
    "can_cu": "B4 lặp ≥ 2 trong 48h: 12:15 ×2 (1115 đỉnh ≤ 60.050 → 60.301; 0815 +4h) và 19:15 (1815 chờ 59.400–59.590 khi đáy chính 59.586 đã đủ → bỏ lỡ +0,64%)",
    "ket_qua": {
-    "giup": 1,
+    "giup": 2,
     "khong_giup": 0
    },
    "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn",
    "ghi_nhan": [
     "22:15 02/12: đáy 59.233 + chạm lại 59.364 B3 15m/30m nến đã đóng 21:30, sát biên 23:00 → gọi đáy chính, vùng 2215-A1 trong dải B3 (chờ chấm)",
-    "23:15 02/12: đáy chính 59.233 gọi lúc 22:15 giữ — Đáy 2 59.224 chỉ thấp hơn $8 với RSI 1m→30m cao hơn (30m nến đã đóng 38,4 > 36,8), hồi 59.745 → giup +1"
+    "23:15 02/12: đáy chính 59.233 gọi lúc 22:15 giữ — Đáy 2 59.224 chỉ thấp hơn $8 với RSI 1m→30m cao hơn (30m nến đã đóng 38,4 > 36,8), hồi 59.745 → giup +1",
+    "00:15 03/12: đáy chính 59.224 (B3 30m nến đã đóng, biên 4h 23:00) giữ, giá lên 60.199 (+1,65%) → giup +1"
    ]
   },
   {
@@ -9299,11 +9336,12 @@
   },
   {
    "cach": "Đầu nến sau nến lên tới cuối nến → tìm ĐỈNH trước (SO_GOC 1.3): 1115 đầu 4h #3 → 60.301 lúc 11:35",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-12-02T12:15:00+07:00",
    "het_han": "2026-12-05T12:15:00+07:00",
    "ghi_chu_1915": "dùng lại: 12h 07:00 đi lên tới cuối nến → đầu 12h 19:00 tìm đỉnh 60,20–60,27k (chờ chấm)",
-   "ghi_chu_2015": "1915 dự đỉnh đầu 12h 19:00 → 60.156 lúc 19:21 rồi rũ 59.852 — đúng"
+   "ghi_chu_2015": "1915 dự đỉnh đầu 12h 19:00 → 60.156 lúc 19:21 rồi rũ 59.852 — đúng",
+   "ghi_chu_0015": "2315 dự đỉnh đầu 4h 23:00 → 60.199 lúc 23:50 rồi xuống (giá râu vượt dự 0,4%)"
   },
   {
    "cach": "Lệnh chờ Đáy 2 ở biên dưới nén 15m trong cửa sổ đáy 4h #3–5, cuối nến 4h (1315/1415-A1 chứa đáy chính 59.679 → BTC +1,4%, bot mua ETH)",
@@ -9812,6 +9850,13 @@
    "het_han": "2026-12-03T10:15:00+07:00",
    "sai": "mo_vung_mua SAI 2 lần trong 12h (#171 −0,92%, #172 −0,05%): vùng đặt nông trên đáy thật 0,45–0,7%",
    "sua": "SIẾT cách tính vùng (không nới, không chặn): vùng đáy thân xuống không đặt ở mức 25% BANG_SO 8; sau đáy B3 nến đã đóng thì vùng = dải B3 (≤ Đáy 1 + 0,5%) rũ từ đỉnh hồi, dừng dưới tv nến lớn hơn (≤ 1,0%)"
+  },
+  {
+   "luc": "2026-12-03T00:15:00+07:00",
+   "tu": "2026-12-03T00:15:00+07:00",
+   "het_han": "2026-12-03T12:15:00+07:00",
+   "sai": "mo_vung_mua SAI 3 lần trong 12h (#171 −0,92, #172 −0,05, #173 −0,45): hồi BTC chỉ tới M99 5m, ETH/DOGE yếu hơn BTC",
+   "sua": "SIẾT cách tính mục tiêu (không nới vùng, không chặn mua): % hồi / lọc phí 0,6% tính từ MÉP TRÊN vùng mua tới đích đúng nến (không từ giữa vùng); kỳ 0015: 59.450 → 59.967 = 0,87%"
   }
  ],
  "thong_ke_ghi_chu": [
