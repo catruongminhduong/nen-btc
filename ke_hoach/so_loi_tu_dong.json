@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T21:15:00+07:00",
+ "cap_nhat": "2026-12-02T22:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7381,6 +7381,24 @@
    "ke_hoach": "KH-2026-12-02-0915",
    "ma_loi": "B7",
    "mo_ta": "+12h 21:15: NGANG 59.300–60.050 (đổi 58.700/60.600) → 59.847 trong vùng · râu 60.751 vượt 60.600 rồi quay lại (MOT_PHAN, cùng gốc râu 60.751)"
+  },
+  {
+   "luc": "2026-12-02T22:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2115",
+   "ma_loi": "B5",
+   "mo_ta": "lệnh chờ 2015-A1 59.500–59.650 (mức 25% BANG_SO 8) → #172 ETH mua BTC 59.649, đáy 59.233 lúc 21:12 thấp hơn vùng 0,45% (râu dưới dừng 59.240 $7), bán hồi sàn −0,05% (SAI, lệnh thật)"
+  },
+  {
+   "luc": "2026-12-02T22:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1815",
+   "ma_loi": "B5",
+   "mo_ta": "+4h 22:15: XUONG 59.400–59.750 → 59.574 trong vùng, râu 59.233 chạm mức đổi 59.240 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T22:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1415",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 22:15: NGANG 59.800–60.400 (đổi 59.450) → 59.574, thủng 59.450 rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8420,7 +8438,10 @@
     "giup": 0,
     "khong_giup": 0
    },
-   "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn"
+   "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn",
+   "ghi_nhan": [
+    "22:15 02/12: đáy 59.233 + chạm lại 59.364 B3 15m/30m nến đã đóng 21:30, sát biên 23:00 → gọi đáy chính, vùng 2215-A1 trong dải B3 (chờ chấm)"
+   ]
   },
   {
    "id": "LT-B6-02-2015",
@@ -9764,6 +9785,13 @@
    "het_han": "2026-12-03T08:15:00+07:00",
    "sai": "vung_ban sai 2 lần trong 12h (1515 thấp hơn râu 60.751; 1915 cao hơn đỉnh 60.156)",
    "sua": "SIẾT vùng bán đỉnh dốc nhỏ: từ giá cực trị K + 0,1% khi khung kế RSI < 60 (LT-B6-02-2015)"
+  },
+  {
+   "luc": "2026-12-02T22:15:00+07:00",
+   "tu": "2026-12-02T22:15:00+07:00",
+   "het_han": "2026-12-03T10:15:00+07:00",
+   "sai": "mo_vung_mua SAI 2 lần trong 12h (#171 −0,92%, #172 −0,05%): vùng đặt nông trên đáy thật 0,45–0,7%",
+   "sua": "SIẾT cách tính vùng (không nới, không chặn): vùng đáy thân xuống không đặt ở mức 25% BANG_SO 8; sau đáy B3 nến đã đóng thì vùng = dải B3 (≤ Đáy 1 + 0,5%) rũ từ đỉnh hồi, dừng dưới tv nến lớn hơn (≤ 1,0%)"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -9990,6 +10018,10 @@
   {
    "luc": "2026-12-02T20:15:00+07:00",
    "de_xuat": "LT-B6-02-2015: vùng bán đỉnh dốc nhỏ (khung kế RSI < 60, chưa chạm M99) tính từ giá cực trị + 0,1% — Ba xét chốt"
+  },
+  {
+   "luc": "2026-12-02T22:15:00+07:00",
+   "de_xuat": "Lệnh chờ đáy thân xuống 4 nến NH: mép trên ở tv BANG_SO 8 thay vì mức 25% (2 lệnh #171/#172 mua cao hơn đáy 0,45–0,7%)"
   }
  ]
 }
