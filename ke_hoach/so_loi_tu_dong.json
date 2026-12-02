@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-02T22:15:00+07:00",
+ "cap_nhat": "2026-12-02T23:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7399,6 +7399,24 @@
    "ke_hoach": "KH-2026-12-02-1415",
    "ma_loi": "B7",
    "mo_ta": "+8h 22:15: NGANG 59.800–60.400 (đổi 59.450) → 59.574, thủng 59.450 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1915",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 23:15: NGANG 59.700–60.250 (đổi 59.450) → 59.707 trong vùng; râu 59.224 thủng 59.450 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-02T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1515",
+   "ma_loi": "B1",
+   "mo_ta": "+8h 23:15: NGANG 60.400–61.050 (đổi 59.620) → 59.707 dưới vùng, thủng 59.620 rồi quay lại (MOT_PHAN) — gốc đỉnh nối đầu nến 60.751 đã chấm 16:15"
+  },
+  {
+   "luc": "2026-12-02T23:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1115",
+   "ma_loi": "B7",
+   "mo_ta": "+12h 23:15: NGANG 59.400–60.050 (đổi 60.450) → 59.707 trong vùng; râu 60.751 vượt rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -8392,7 +8410,7 @@
    "tu": "2026-11-30T23:15:00+07:00",
    "het_han": "2026-12-03T23:15:00+07:00",
    "luat": "SIẾT: B3 / đáy dừng / loại nhánh sâu chỉ nhận RSI nến khung DH ĐÃ ĐÓNG; RSI nến đang chạy chỉ ghi 'tạm', vùng mua Day2 khi đó đặt tới P0 − 1,3% (30m) thay vì sát trên đáy tạm",
-   "giup": 4,
+   "giup": 5,
    "khong_giup": 2,
    "ghi_nhan": [
     "00:15 01/12: B3 xác nhận bằng nến 30m 22:30 đã đóng (36,8 > 30,4); đáy 58.463 giữ, Đáy 3 58.723 cao hơn → giup +1",
@@ -8404,7 +8422,8 @@
     "01:15 02/12: RSI 5m 38,8 lấy ở nến 00:55 ĐÃ ĐÓNG; không gọi đáy vì vẫn làm thấp hơn — áp",
     "02:15 02/12: B3 bằng nến đã đóng (5m 01:05 33,8 > 20,7; 15m 01:00 39,9 > 33,3) → Đáy 2 60.352 giữ, hồi +1,04% → giup +1",
     "06:15 02/12: B3 5m bằng nến đã đóng (28,8 > 20,7) ở 60.194 vẫn bị phá tới 59.637 (lệnh #169/#170 lỗ) → khong_giup +1 (gốc: gọi nhầm nến 2h trong nến #1 Bộ 5 4h xuống)",
-    "11:15 02/12: đáy mới 59.501 xét bằng RSI 15m/30m nến đã đóng (43,8/40,5) → không gọi đáy chính, chờ chấm"
+    "11:15 02/12: đáy mới 59.501 xét bằng RSI 15m/30m nến đã đóng (43,8/40,5) → không gọi đáy chính, chờ chấm",
+    "23:15 02/12: B3 30m bằng nến 22:00 ĐÃ ĐÓNG (38,4 > 36,8) ở Đáy 2 59.224 → đáy giữ, hồi +0,88% → giup +1"
    ]
   },
   {
@@ -8435,12 +8454,13 @@
    "luat": "SIẾT cách gọi đáy chính (SO_GOC Bước 4.3, không nới vùng, không chặn mua): khi lần chạm sau có B3 bằng RSI 15m/30m NẾN ĐÃ ĐÓNG, nằm trong cửa sổ cuối nến 4 của Bộ 5 4h và trùng cuối/đầu nến 12h hoặc 4h → gọi đó là ĐÁY CHÍNH, không chờ một 'đáy chính' thấp hơn; kỳ sau có đỉnh hồi mới thì vùng mua kế tính từ đỉnh đó (Bước 5.7), không chép vùng thấp cũ",
    "can_cu": "B4 lặp ≥ 2 trong 48h: 12:15 ×2 (1115 đỉnh ≤ 60.050 → 60.301; 0815 +4h) và 19:15 (1815 chờ 59.400–59.590 khi đáy chính 59.586 đã đủ → bỏ lỡ +0,64%)",
    "ket_qua": {
-    "giup": 0,
+    "giup": 1,
     "khong_giup": 0
    },
    "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn",
    "ghi_nhan": [
-    "22:15 02/12: đáy 59.233 + chạm lại 59.364 B3 15m/30m nến đã đóng 21:30, sát biên 23:00 → gọi đáy chính, vùng 2215-A1 trong dải B3 (chờ chấm)"
+    "22:15 02/12: đáy 59.233 + chạm lại 59.364 B3 15m/30m nến đã đóng 21:30, sát biên 23:00 → gọi đáy chính, vùng 2215-A1 trong dải B3 (chờ chấm)",
+    "23:15 02/12: đáy chính 59.233 gọi lúc 22:15 giữ — Đáy 2 59.224 chỉ thấp hơn $8 với RSI 1m→30m cao hơn (30m nến đã đóng 38,4 > 36,8), hồi 59.745 → giup +1"
    ]
   },
   {
@@ -9124,13 +9144,14 @@
   },
   {
    "cach": "Đáy chính đặt trong cửa sổ trùng giờ / biên nối (LT-BA-30-1524), Đáy 1 trước cửa sổ chỉ NUA ăn hồi",
-   "so_lan_dung": 2,
+   "so_lan_dung": 3,
    "tu": "2026-11-30T16:15:00+07:00",
    "het_han": "2026-12-03T16:15:00+07:00",
    "ghi_chu": "mới áp, chờ chấm bằng lệnh thật",
    "ghi_chu_2015": "Đáy 2 59.005 lúc 19:08 đúng mốc trùng 19:00 → hồi +1,57% (chấm bằng giá; lệnh bị chặn xuyen_vung)",
    "ghi_chu_2215": "58.700 lúc 21:53 ở nến #5 2h (sau cuối nến 4 21:00, trước mốc trùng 23:00), B3 mọi khung DH — chấm bằng giá",
-   "ghi_chu_0515": "0315-A1 khớp 04:06 BTC 60.272 trong cửa sổ 03:00–07:00, đáy thật 60.194 trong vùng — chờ chấm lệnh thật #169/#170"
+   "ghi_chu_0515": "0315-A1 khớp 04:06 BTC 60.272 trong cửa sổ 03:00–07:00, đáy thật 60.194 trong vùng — chờ chấm lệnh thật #169/#170",
+   "ghi_chu_2315": "2215-A1 trong cửa sổ biên 23:00: Đáy 2 59.224 sát mép dưới, hồi +0,61% (đúng theo giá; bot chặn xuyen_vung nên chưa thành lệnh)"
   },
   {
    "cach": "Không mua hồi râu cỡ Bộ 5 1h (chỉ RSI 3m trên M99) khi tới M99 5m còn < 0,6% — kỳ 1815 đúng, giá quay xuống 59,30k",
@@ -9306,23 +9327,22 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-02T09:15:00+07:00",
-  "den": "2026-12-02T21:15:00+07:00",
+  "tu": "2026-12-02T11:15:00+07:00",
+  "den": "2026-12-02T23:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 1,
+   "so_lenh": 3,
    "thang": 0,
-   "thua": 1,
-   "tong_pct": -0.92,
-   "ghi_chu": "#171 DOGE −0,92% (1515-A1)"
+   "thua": 2,
+   "tong_pct": -0.97,
+   "ghi_chu": "#171 DOGE −0,92% · #172 ETH −0,05% · #173 DOGE đang giữ"
   },
-  "tong": 18,
-  "dung": 5,
-  "sai": 7,
-  "bo_lo": 4,
+  "tong": 20,
+  "dung": 8,
+  "sai": 8,
+  "bo_lo": 2,
   "cho": 2,
-  "mot_phan": 3,
-  "ty_le_dung_pct": 31.3,
-  "cach_tinh": "kế hoạch 0915–2015 + mốc 21:15; MỘT PHẦN đếm là sai"
+  "ty_le_dung_pct": 44.4,
+  "cach_tinh": "kế hoạch 1115–2215 + mốc 23:15; MỘT PHẦN mốc không đếm vào quyết định"
  },
  "tu_sua": [
   {
@@ -10022,6 +10042,10 @@
   {
    "luc": "2026-12-02T22:15:00+07:00",
    "de_xuat": "Lệnh chờ đáy thân xuống 4 nến NH: mép trên ở tv BANG_SO 8 thay vì mức 25% (2 lệnh #171/#172 mua cao hơn đáy 0,45–0,7%)"
+  },
+  {
+   "luc": "2026-12-02T23:15:00+07:00",
+   "de_xuat": "Bot chặn lệnh chờ 'xuyen_vung' (2215-A1: BTC 59.263 dưới mép dưới 59.280, trên dừng 58.950) — khác SO_GOC 5.12 (Ba chọn A ngày 02/12: dưới mép dưới mà còn trên điểm dừng thì vẫn chờ); sau đó Đáy 2 59.224 hồi +0,61%"
   }
  ]
 }
