@@ -141,6 +141,4 @@ Phiếu nến lớn 6 ô = Bước 1–6: ① xuất phát · ② thân/râu (B�
 
 ## 4. CHỜ BOT (luật đã chốt, bot chưa làm)
 
-1. Bước 8.3 — bán ngay khi BTC thủng điểm dừng kế hoạch của lệnh đang giữ.
-2. Bước 5.12 — không mua thêm vào đồng đang giữ lệnh.
-3. Bước 5.12 — giờ vào lệnh theo RSI khung nhỏ của từng đồng (bot chưa có thì vẫn khớp thẳng như cũ).
+- Hiện không còn việc nào. Bước 8.3, Bước 5.12 (không mua thêm, giờ vào lệnh theo RSI khung nhỏ từng đồng) bot đã chạy thật (ngày 01–02/12).
