@@ -97,3 +97,19 @@ Tính từ giá lúc RSI cực trị, ghi tv · 75% · 90%:
 | + ≥ 2 khung trùng / sát biên 07:00 | 46% | +0,57% |
 | Quãng nghỉ 1h, RSI 15m ≥ 40 | 62% | +0,15% |
 | + trên M7 12h + lùi 38–62% | 82% (11 lần) | +0,68% |
+
+## 8. Đỉnh nối đầu nến → thân xuống 4 nến NH [đo ngày 02/12, SỔ GỐC Bước 1.3]
+
+Mẫu: nến NH cuối của nến L trước xanh, đóng nửa trên · nến NH #1 của L lập đỉnh cao hơn cả nến L trước. Đo trên nến kho (15m 1 năm, 1h/2h 2 năm, 6h 3 năm).
+
+| 4 nến NH = nến L | NH #1 đóng | Số lần | Đỉnh giữ hết L | L đỏ | Đáy ở nến NH #1 · #2 · #3 · #4 | % đỉnh → đáy L (25 · tv · 75) | Nến 5 không thủng đáy |
+|---|---|---|---|---|---|---|---|
+| 15m → 1h | cắt xuống M7 | 106 | 75% | 69% | 21 · 33 · 24 · 23% | 0,26 · 0,47 · 0,68 | 77% |
+| 1h → 4h | cắt xuống M7 | 42 | 71% | 79% | 7 · 36 · 17 · 40% | 0,65 · 1,09 · 1,76 | 69% |
+| 2h → 8h | cắt xuống M7 | 29 | 66% | 66% | 21 · 38 · 10 · 31% | 1,04 · 1,71 · 2,06 | 76% |
+| 6h → Ngày | cắt xuống M7 | 9 | 67% | 67% | 11 · 33 · 22 · 33% | 1,84 · 3,08 · 4,67 | 89% |
+| 2h → 8h | còn trên M7 | 347 | 35% | 37% | 45 · 12 · 16 · 26% | — | — |
+
+- NH #1 đóng cắt xuống M7 NH làm đỉnh giữ được gấp đôi (≈ ⅔ so với ≈ ⅓) → đó là chỗ gọi nến 1.
+- Đáy rơi nến #2 (sớm) hoặc #4 (cuối nến L), ít khi #3 → cửa sổ = nến #2–4, không chỉ cuối nến 4.
+- Mẫu 02/12: 59.679 (14:05) lên tới cuối 8h 07:00, nối đầu 8h 15:00 tới 60.751 (15:01): RSI 5m 74,7 trên M99 5m · 15m 63,1 nhưng đóng 60.373 dưới M99 15m 60.439 (trần) · 30m 57 → ĐỈNH Bộ 5 2h. 2h 15:00 đóng 59.709 dưới M7/M25/M99 2h = nến 1 → thân xuống = 2h 15:00 · 17:00 · 19:00 · 21:00 của nến 8h 15:00, cuối nến 4 = 23:00, nến 5 (23:00, đầu 8h mới) hồi. Kỳ 16:15 gọi "đỉnh Bộ 5 1h, rũ giữa sườn Bộ 5 2h LÊN #2" → vùng mua 59,90–60,05k → #171 DOGE mua 16:30, bán vì thủng 59.620 lúc 17:20 (−0,92%).
