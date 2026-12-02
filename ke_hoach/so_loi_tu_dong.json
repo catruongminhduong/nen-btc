@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T05:15:00+07:00",
+ "cap_nhat": "2026-12-03T06:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7549,6 +7549,24 @@
    "ke_hoach": "KH-2026-12-02-2115",
    "ma_loi": "B2",
    "mo_ta": "+8h 05:15 NGANG 59.600–60.050 (đổi 59.240) → 59.171, thủng 59.240 không quay lại (SAI)"
+  },
+  {
+   "luc": "2026-12-03T06:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0215",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 06:15 XUONG 59.150–59.500 (đổi 59.850) → 59.209 trong vùng; gờ 59.855 vượt 59.850 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T06:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2215",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 06:15 NGANG 59.350–59.950 (đổi 60.160) → 59.209 trong ±0,3%; râu 60.199 vượt rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T06:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1815",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 06:15 LEN 59.850–60.300 (đổi 59.240) → 59.209, thủng 59.240, ngược chiều (SAI) — gốc đã siết LT-B2-30-1615"
   }
  ],
  "luat_tam": [
@@ -8626,7 +8644,10 @@
    "ket_qua": {
     "giup": 0,
     "khong_giup": 0
-   }
+   },
+   "ghi_nhan": [
+    "06:15 03/12: A1 58.950–59.100 (P0 30m) bị chạm 59.095 lúc 06:00, chưa thủng 58.540 — chờ lệnh thật"
+   ]
   }
  ],
  "phat_huy": [
