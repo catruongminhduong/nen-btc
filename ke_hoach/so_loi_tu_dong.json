@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-04T02:15:00+07:00",
+ "cap_nhat": "2026-12-04T03:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -8047,6 +8047,30 @@
    "ke_hoach": "KH-2026-12-03-1415",
    "ma_loi": "B1",
    "mo_ta": "+12h 02:15: NGANG 56.000–57.800 (đổi 55.130) → 51.856 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0215",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng mua: chưa có đáy (RSI 30m/1h còn cực trị) → rũ −1,2% tới 51.222 rồi râu 51.919 (+1,36%) 02:46, về lại 51.227 lúc 03:00 (BO_LO)"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-2315",
+   "ma_loi": "B3",
+   "mo_ta": "+4h 03:15: XUỐNG 53.800–54.700 (đổi thủng 52.800) → 1h đóng 51.356, thủng 52.800 không quay lại (SAI)"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1915",
+   "ma_loi": "B1",
+   "mo_ta": "+8h 03:15: LÊN 51.850–53.750 (đổi thủng 51.330) → thủng 51.222 rồi 1h đóng 51.356 (quay lại trên mức đổi, ngoài vùng) (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1515",
+   "ma_loi": "B1",
+   "mo_ta": "+12h 03:15: NGANG 55.400–57.200 (đổi thủng 54.700) → 51.356, thủng không quay lại (SAI)"
   }
  ],
  "luat_tam": [
@@ -9183,12 +9207,13 @@
    "luat": "SIẾT cách tính % thân xuống (không nới vùng, không chặn mua): sau đỉnh nối đầu nến, khi giá đã qua 75% của dòng đang gọi (BANG_SO 8 hoặc THẲNG XUỐNG của NH(K)) → đổi ngay sang Bộ 5 nến lớn kế (Bước 2.3); đáy dự / sàn lấy 75% THẲNG XUỐNG của nến đó + đáy cũ gần nhất cùng phía, mức đổi = 90%; không giữ % dòng nhỏ khi RSI 1h/2h nến đã đóng còn làm cực trị trong chân xuống",
    "can_cu": "B3 lặp ≥ 2 trong 48h: 1915 (51.330 → 50.855), 1615 +4h, 0015 sàn 53.450 / đổi 52.950 → 52.766, 1315 +12h",
    "ket_qua": {
-    "giup": 0,
+    "giup": 1,
     "khong_giup": 0
    },
    "de_xuat_ba": "Ba xem chốt: thân xuống vượt 75% dòng đang gọi thì lên Bộ 5 nến lớn kế",
    "ghi_nhan": [
-    "02:15 04/12: áp ở 0115 (lên 4h, sàn 75% 52.213) vẫn xuyên tới 51.486 nhưng chưa tới mức đổi 90% 51.255 — kỳ này áp lần 2: lên Bộ 5 8h (75% 51.211, đổi 49.945); chưa chấm giúp/không giúp"
+    "02:15 04/12: áp ở 0115 (lên 4h, sàn 75% 52.213) vẫn xuyên tới 51.486 nhưng chưa tới mức đổi 90% 51.255 — kỳ này áp lần 2: lên Bộ 5 8h (75% 51.211, đổi 49.945); chưa chấm giúp/không giúp",
+    "03:15 04/12: áp ở 0215 (lên 8h, đích 75% 51.211) → đáy 51.222, chưa thủng dừng 50.700 → GIÚP +1; kỳ này áp lần 3: −6,97% chạm 75% 8h → lên Bộ 5 12h"
    ]
   }
  ],
@@ -10132,24 +10157,30 @@
    "so_lan_dung": 1,
    "tu": "2026-12-04T00:15:00+07:00",
    "het_han": "2026-12-07T00:15:00+07:00"
+  },
+  {
+   "cach": "Thân xuống quá 75% dòng đang gọi → lên Bộ 5 nến lớn kế (0215 lên 8h: đích 51.211 → đáy 51.222 lúc 02:32)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-04T03:15:00+07:00",
+   "het_han": "2026-12-07T03:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-03T13:15:00+07:00",
-  "den": "2026-12-04T01:15:00+07:00",
+  "tu": "2026-12-03T15:15:00+07:00",
+  "den": "2026-12-04T03:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 7,
+   "so_lenh": 5,
    "thang": 2,
-   "thua": 5,
-   "tong_pct": 2.67
+   "thua": 3,
+   "tong_pct": 5.95
   },
-  "tong": 48,
-  "dung": 25,
-  "sai": 19,
-  "bo_lo": 4,
-  "cho": 0,
-  "ty_le_dung_pct": 28.6,
-  "cach_tinh": "lăn từ kỳ 0015: bỏ 1215 (4 SAI, 1 MOT_PHAN), thêm 0115 (3 MOT_PHAN tính vào dung, 2 SAI, 1 BO_LO); ty_le theo lệnh thật 2/7"
+  "tong": 52,
+  "dung": 26,
+  "sai": 18,
+  "bo_lo": 6,
+  "cho": 2,
+  "ty_le_dung_pct": 40.0,
+  "cach_tinh": "lăn từ kỳ 0215: bỏ 1415 (lệnh #178 SAI + 3 mốc SAI), thêm 0315 (1 DUNG, 2 MOT_PHAN tính vào dung — 1 là chờ cửa sổ, 2 SAI, 1 BO_LO); lệnh thật đóng trong cửa sổ: #178 −0,24 · #179 −1,61 · #180 −1,65 · #181 +4,64 · #182 +4,81; tỷ lệ theo lệnh thật 2/5"
  },
  "tu_sua": [
   {
@@ -10780,6 +10811,13 @@
    "het_han": "2026-12-04T14:15:00+07:00",
    "sai": "sàn đáy thân xuống xuyên lần 3 (0015 → 52.766; 0115 52.100–52.350 → 51.486) — B3 lặp",
    "sua": "SIẾT theo LT-B3-04-0115: quá 75% 4h → lên Bộ 5 8h THẲNG XUỐNG, đáy dự 75% 51.211 + Đáy 1 50.855, mức đổi 90% 49.945; mốc +4h theo chiều sườn khi RSI 30m/1h còn cực trị"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "tu": "2026-12-04T03:15:00+07:00",
+   "het_han": "2026-12-04T15:15:00+07:00",
+   "sai": "mốc lộ trình lập trước sai (2315 +4h sàn 52.800 thủng; 1515 +12h NGANG) — B3/B1 lặp",
+   "sua": "SIẾT theo LT-B1-03-2115 / LT-B3-04-0115: mốc theo Bộ 5 12h #3 kết 07:00 + đầu nến 12h tìm đáy trước; không ghi NGANG khi RSI 1h nến đã đóng còn cực trị; mức đổi = 90% 8h 49.945"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -11048,6 +11086,10 @@
   {
    "luc": "2026-12-04T01:15:00+07:00",
    "de_xuat": "Chốt luật: thân xuống sau đỉnh nối đầu nến vượt 75% dòng đang gọi thì lên Bộ 5 nến lớn kế (đối xứng LT-B2-03-2315 phía râu)"
+  },
+  {
+   "luc": "2026-12-04T03:15:00+07:00",
+   "de_xuat": "Bỏ lỡ 02:32→02:46 râu +1,36% (51.222→51.919) giữa thân xuống — chỉ ghi lại; Ba xem chốt LT-B3-04-0115 (giúp 1)"
   }
  ]
 }
