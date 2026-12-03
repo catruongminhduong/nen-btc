@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T23:15:00+07:00",
+ "cap_nhat": "2026-12-04T00:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7963,6 +7963,24 @@
    "ke_hoach": "KH-2026-12-03-1115",
    "ma_loi": "B1",
    "mo_ta": "+12h 23:15: NGANG 59.250–59.850 → 54.682 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-2015",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 00:15: XUỐNG 50.400–51.600 (đổi 52.450) → 54.060 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1615",
+   "ma_loi": "B1",
+   "mo_ta": "+8h 00:15: NGANG 55.300–56.600 (đổi 54.650) → 54.060 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T00:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1215",
+   "ma_loi": "B1",
+   "mo_ta": "+12h 00:15: NGANG 58.500–59.450 → 54.060 (SAI)"
   }
  ],
  "luat_tam": [
@@ -9081,7 +9099,7 @@
    "luat": "SIẾT cách gọi cỡ râu (không nới vùng, không chặn mua): sau Đáy 1, khi % râu vượt 75% THẲNG LÊN của cỡ đang gọi (Bước 2.3) và 5m đã đóng trên M99 5m → đổi cỡ râu lên nến lớn hơn theo % (8h / 12h / râu 3D ~10%), đích râu = cụm M trùng ≤ trần M99 khung DH kế trên; nhịp kế / mốc XUỐNG chỉ ghi sau Đỉnh 1 RSI 5m trên M99 VÀ nến 2h đóng dưới M7 2h",
    "can_cu": "B2 lặp ≥ 2 trong 48h: 1115 nhịp kế (12:15), 2115 nhịp kế XUỐNG → râu 54.791, 1915 +4h XUỐNG → 54.682",
    "ket_qua": {
-    "giup": 0,
+    "giup": 1,
     "khong_giup": 0
    },
    "de_xuat_ba": "Ba xem chốt: râu sau Đáy 1 vượt 75% cỡ thì gọi theo % nến lớn hơn"
@@ -9908,14 +9926,15 @@
   },
   {
    "cach": "Đầu nến sau nến lên tới cuối nến → tìm ĐỈNH trước (SO_GOC 1.3): 1115 đầu 4h #3 → 60.301 lúc 11:35",
-   "so_lan_dung": 4,
+   "so_lan_dung": 5,
    "tu": "2026-12-02T12:15:00+07:00",
-   "het_han": "2026-12-05T12:15:00+07:00",
+   "het_han": "2026-12-07T00:15:00+07:00",
    "ghi_chu_1915": "dùng lại: 12h 07:00 đi lên tới cuối nến → đầu 12h 19:00 tìm đỉnh 60,20–60,27k (chờ chấm)",
    "ghi_chu_2015": "1915 dự đỉnh đầu 12h 19:00 → 60.156 lúc 19:21 rồi rũ 59.852 — đúng",
    "ghi_chu_0015": "2315 dự đỉnh đầu 4h 23:00 → 60.199 lúc 23:50 rồi xuống (giá râu vượt dự 0,4%)",
    "ghi_nhan_them": "0315: đầu 4h 03:00 → 59.855 lúc 03:27 rồi rũ",
-   "ghi_chu_2315": "dùng lại: 4h/8h 19:00/15:00 lên tới cuối nến 23:00 → đầu nến 23:00 tìm đỉnh 54,85–55,05k (chờ chấm)"
+   "ghi_chu_2315": "dùng lại: 4h/8h 19:00/15:00 lên tới cuối nến 23:00 → đầu nến 23:00 tìm đỉnh 54,85–55,05k (chờ chấm)",
+   "de_xuat_ba_chot": true
   },
   {
    "cach": "Lệnh chờ Đáy 2 ở biên dưới nén 15m trong cửa sổ đáy 4h #3–5, cuối nến 4h (1315/1415-A1 chứa đáy chính 59.679 → BTC +1,4%, bot mua ETH)",
@@ -10017,24 +10036,30 @@
    "so_lan_dung": 1,
    "tu": "2026-12-03T23:15:00+07:00",
    "het_han": "2026-12-06T23:15:00+07:00"
+  },
+  {
+   "cach": "Đỉnh nối đầu nến 2h/4h/8h sau râu lên tới cuối nến: vùng bán = cực trị 5m + BANG_SO 2, ≤ trần đáy Tháng 11 (2315: 54.850–55.050 → 55.060 lúc 23:05)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-04T00:15:00+07:00",
+   "het_han": "2026-12-07T00:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-03T08:15:00+07:00",
-  "den": "2026-12-03T20:15:00+07:00",
+  "tu": "2026-12-03T12:15:00+07:00",
+  "den": "2026-12-04T00:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 3,
-   "thang": 0,
-   "thua": 3,
-   "tong_pct": -1.76
+   "so_lenh": 6,
+   "thang": 2,
+   "thua": 4,
+   "tong_pct": 4.44
   },
-  "tong": 27,
-  "dung": 12,
-  "sai": 13,
-  "bo_lo": 2,
+  "tong": 47,
+  "dung": 23,
+  "sai": 21,
+  "bo_lo": 3,
   "cho": 0,
-  "ty_le_dung_pct": 44.0,
-  "cach_tinh": "ước từ kỳ 1915: bỏ 0715, thêm 1915 (không mở đúng · sàn sai) + 3 mốc 20:15 SAI"
+  "ty_le_dung_pct": 48.9,
+  "cach_tinh": "ước từ kỳ 2315: bỏ 1115, thêm 2315 (4 ĐÚNG) + 3 mốc 00:15 SAI"
  },
  "tu_sua": [
   {
@@ -10644,6 +10669,13 @@
    "het_han": "2026-12-04T11:15:00+07:00",
    "sai": "nhịp kế XUỐNG sai 2 kỳ liền (2015, 2115) + mốc 1915 +4h XUỐNG: râu chạy +7,7% (54.791)",
    "sua": "SIẾT (không nới, không chặn): râu vượt 75% cỡ đang gọi + 5m đóng trên M99 5m → cỡ râu theo % nến lớn hơn (râu 3D 55,9–56,2k); XUỐNG chỉ sau Đỉnh 1 RSI 5m trên M99 + 2h đóng dưới M7 2h; chống lỳ: chiều kế hoạch LÊN, tự tin thấp"
+  },
+  {
+   "luc": "2026-12-04T00:15:00+07:00",
+   "tu": "2026-12-04T00:15:00+07:00",
+   "het_han": "2026-12-04T12:15:00+07:00",
+   "sai": "mốc lộ trình lập trước đổ dốc/râu sai thêm 3 (2015 +4h XUỐNG, 1615 +8h NGANG, 1215 +12h NGANG → 54.060) — B1/B2 lặp",
+   "sua": "SIẾT theo LT-B1-03-2115: mốc theo thân xuống 8h 23:00 → nến 5 hồi → râu 12h; không NGANG khi RSI 1h/2h/4h nến đã đóng còn cực trị; mức đổi ngoài đỉnh 55.060 / lùi 50% râu 52.958"
   }
  ],
  "thong_ke_ghi_chu": [
