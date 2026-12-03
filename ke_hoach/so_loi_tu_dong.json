@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T06:15:00+07:00",
+ "cap_nhat": "2026-12-03T07:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7567,6 +7567,30 @@
    "ke_hoach": "KH-2026-12-02-1815",
    "ma_loi": "B2",
    "mo_ta": "+12h 06:15 LEN 59.850–60.300 (đổi 59.240) → 59.209, thủng 59.240, ngược chiều (SAI) — gốc đã siết LT-B2-30-1615"
+  },
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0515",
+   "ma_loi": "B4",
+   "mo_ta": "A1 Đáy 2 58.950–59.100 gọi bằng B3 30m (đóng 05:30) khi RSI 1h/2h còn xuống → #174 DOGE mua 06:12, BTC rũ 58.800 (06:22), 30m đóng 33,4 < 36,7 — B3 gãy (MOT_PHAN, lệnh đang giữ)"
+  },
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0315",
+   "ma_loi": "B3",
+   "mo_ta": "+4h 07:15 XUONG 59.400–59.750 (đổi 59.050) → 58.935, thủng không quay lại (SAI) — % đáy lấy theo Bộ 5 nhỏ"
+  },
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2315",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 07:15 LEN 59.450–59.950 (đổi 58.950) → 58.935 (SAI) — gốc đã siết LT-B2-30-1615"
+  },
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-1915",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 07:15 LEN 59.850–60.400 (đổi 59.240) → 58.935 (SAI) — gốc đã siết"
   }
  ],
  "luat_tam": [
@@ -8607,7 +8631,7 @@
    "can_cu": "B4 lặp ≥ 2 trong 48h: 12:15 ×2 (1115 đỉnh ≤ 60.050 → 60.301; 0815 +4h) và 19:15 (1815 chờ 59.400–59.590 khi đáy chính 59.586 đã đủ → bỏ lỡ +0,64%)",
    "ket_qua": {
     "giup": 2,
-    "khong_giup": 1
+    "khong_giup": 2
    },
    "de_xuat_ba_chot": "Ba xét chốt: đáy B3 nến đã đóng + cửa sổ cuối nến 4 + biên nến lớn = đáy chính, không chờ sâu hơn",
    "ghi_nhan": [
@@ -8615,7 +8639,8 @@
     "23:15 02/12: đáy chính 59.233 gọi lúc 22:15 giữ — Đáy 2 59.224 chỉ thấp hơn $8 với RSI 1m→30m cao hơn (30m nến đã đóng 38,4 > 36,8), hồi 59.745 → giup +1",
     "00:15 03/12: đáy chính 59.224 (B3 30m nến đã đóng, biên 4h 23:00) giữ, giá lên 60.199 (+1,65%) → giup +1",
     "03:15 03/12: đáy 59.343 (B3 30m nến đã đóng) ngoài cửa sổ cuối nến 4 → luật không áp; 0215 không gọi đáy → bỏ lỡ hồi +0,75% (không tính giúp/không giúp)",
-    "05:15 03/12: đáy chính 59.224 (B3 30m) bị thủng → 58.973 → khong_giup +1"
+    "05:15 03/12: đáy chính 59.224 (B3 30m) bị thủng → 58.973 → khong_giup +1",
+    "07:15 03/12: đáy 58.973 + B3 30m (05:30) gọi đáy chính → thủng 58.800, RSI 30m 33,4 thấp hơn → khong_giup +1"
    ]
   },
   {
@@ -8646,7 +8671,8 @@
     "khong_giup": 0
    },
    "ghi_nhan": [
-    "06:15 03/12: A1 58.950–59.100 (P0 30m) bị chạm 59.095 lúc 06:00, chưa thủng 58.540 — chờ lệnh thật"
+    "06:15 03/12: A1 58.950–59.100 (P0 30m) bị chạm 59.095 lúc 06:00, chưa thủng 58.540 — chờ lệnh thật",
+    "07:15 03/12: vùng P0 30m 58.950–59.100 → #174 khớp 59.077, đáy mới 58.800 dưới vùng 0,25%, chưa thủng 58.540 — chờ lệnh đóng"
    ]
   }
  ],
@@ -10040,6 +10066,13 @@
    "het_han": "2026-12-03T17:15:00+07:00",
    "sai": "mo_vung_mua sai 3 lần trong 12h (#172, #173, 0415-A1 thủng 59.050)",
    "sua": "SIẾT: vùng Đáy 2 theo % của chính nến 8h (P0 30m −1,0…1,3%), không theo tv Bộ 5 15m (LT-B5-03-0515) — 0515: 58.950–59.100 dừng 58.540"
+  },
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "tu": "2026-12-03T07:15:00+07:00",
+   "het_han": "2026-12-03T19:15:00+07:00",
+   "sai": "mo_vung_mua sai 4 lần trong 12h (#172, #173, 0415-A1, 0515-A1 rũ dưới vùng 58.800)",
+   "sua": "SIẾT vùng Đáy 2 (không nới, không chặn): khi RSI 1h/2h nến đã đóng còn làm cực trị mới thì vùng Đáy 2 nến 8h đặt ở mức 75% bảng % của nến (58.290) + cụm M, không ở tv / P0 30m; 0715 chưa có đáy nên không mở"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -10279,6 +10312,10 @@
    "luc": "2026-12-03T03:15:00+07:00",
    "de_xuat": "Bỏ lỡ 2 lần trong 12h (2315 +0,82%, 0215 +0,75%) cùng dạng: hồi ngay sau đáy thân xuống khi RSI 1h còn cực trị — Ba xét: đáy thân đủ tv BANG_SO 8 + B3 30m nến đã đóng = Đáy 1 cho lệnh 'hoi' ăn tới M99 2h"
   },
-  "05:15 03/12: Ba xét chốt LT-B5-03-0515: lệnh chờ Đáy 2 khi nến đang xây 8h trở lên đã qua tv — vùng theo P0 30m −1,0…1,3%, không theo tv Bộ 5 15m"
+  "05:15 03/12: Ba xét chốt LT-B5-03-0515: lệnh chờ Đáy 2 khi nến đang xây 8h trở lên đã qua tv — vùng theo P0 30m −1,0…1,3%, không theo tv Bộ 5 15m",
+  {
+   "luc": "2026-12-03T07:15:00+07:00",
+   "noi_dung": "LT-B4-02-1915 giúp 2 · không giúp 2: Ba xét thêm điều kiện 'RSI 1h không làm cực trị mới' khi gọi đáy chính bằng B3 15m/30m"
+  }
  ]
 }
