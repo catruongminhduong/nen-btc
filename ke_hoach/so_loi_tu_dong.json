@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-04T05:15:00+07:00",
+ "cap_nhat": "2026-12-04T06:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -8131,6 +8131,18 @@
    "ke_hoach": "KH-2026-12-03-1715",
    "ma_loi": "B1",
    "mo_ta": "+12h 05:15 XUONG 51.000–53.000: 1h đóng 53.746 (+1,4% trên mép trên, ngược chiều), chạm 54.574 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T06:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0215",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 06:15 XUONG 50.850–51.750 (đổi vượt 52.400) → 1h đóng 53.726 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T06:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1815",
+   "ma_loi": "B3",
+   "mo_ta": "+12h 06:15 LEN 52.800–54.000: đóng 53.726 trong vùng nhưng đã chạm 50.855 < 51.400 rồi quay lại (MOT_PHAN)"
   }
  ],
  "luat_tam": [
@@ -10016,7 +10028,7 @@
   },
   {
    "cach": "Không đuổi mua sau Đỉnh 1 khi tới đích đúng cỡ < 1,5% (0715) → giá rũ 59.297",
-   "so_lan_dung": 12,
+   "so_lan_dung": 13,
    "tu": "2026-12-01T08:15:00+07:00",
    "het_han": "2026-12-04T08:15:00+07:00",
    "ghi_nhan_them": [
@@ -10030,7 +10042,8 @@
     "13:15 02/12: 1215 không mua 60,15k sau Đỉnh 1 60.301 → rũ 59.808 — đúng",
     "15:15 02/12: không đuổi ở 60,49k (tới M99 4h còn 1,0%), chờ rũ 60,00–60,15k",
     "16:15 02/12: 1515 không đuổi ở 60,49k → về 59.956 — đúng",
-    "17:15 02/12: 1615 không mua trên 60,2k → giá về 59.648 — đúng"
+    "17:15 02/12: 1615 không mua trên 60,2k → giá về 59.648 — đúng",
+    "06:15 04/12: 0515 không mua 53,8k → đỉnh nhỏ 54.349 (< Đỉnh 1) rồi về 53,6k — đúng"
    ],
    "de_xuat_ba_chot": true,
    "ghi_chu_2015": "1915 không mua ở 60.026 → giá về 59.852 — đúng"
@@ -10909,6 +10922,13 @@
    "het_han": "2026-12-04T17:15:00+07:00",
    "sai": "0415 vùng Hồi chứa đáy nghỉ 52.006 nhưng giờ chờ 05:00 → bỏ lỡ +4,94%; mốc XUỐNG lập trước sai thêm 3 (0115, 2115, 1715)",
    "sua": "SIẾT (không nới, không chặn): lệnh Hồi/Day1 gio_tu = tao_luc (Bước 5.3); mốc chỉ ghi XUỐNG khi Đỉnh 1 5m trên M99 VÀ 2h đóng dưới M7 2h (LT-B2)"
+  },
+  {
+   "luc": "2026-12-04T06:15:00+07:00",
+   "tu": "2026-12-04T06:15:00+07:00",
+   "het_han": "2026-12-04T18:15:00+07:00",
+   "sai": "mốc XUỐNG lập trước sai thêm (0215 +4h → 53.726) — B2 lặp",
+   "sua": "SIẾT theo LT-B2 (không nới, không chặn): 2h 05:00 tạm trên M7 2h → mốc +4h LÊN/nghỉ; XUỐNG chỉ sau hết Bộ 5 2h LÊN hoặc 2h đóng dưới M7 2h"
   }
  ],
  "thong_ke_ghi_chu": [
