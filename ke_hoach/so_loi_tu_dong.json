@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T17:15:00+07:00",
+ "cap_nhat": "2026-12-03T18:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7825,6 +7825,24 @@
    "ke_hoach": "KH-2026-12-03-0515",
    "ma_loi": "B1",
    "mo_ta": "+12h 17:15: NGANG 59.100–59.850 (đổi 58.540) → 53.067 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1415",
+   "ma_loi": "B1",
+   "mo_ta": "+4h 18:15: NGANG 56.300–57.800 (đổi 55.560) → 1h đóng 52.929 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1015",
+   "ma_loi": "B3",
+   "mo_ta": "+8h 18:15: NGANG 59.150–59.700 (đổi 58.540) → 52.929 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T18:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0615",
+   "ma_loi": "B1",
+   "mo_ta": "+12h 18:15: NGANG 59.250–59.900 (đổi 58.368) → 52.929 (SAI)"
   }
  ],
  "luat_tam": [
@@ -9804,12 +9822,14 @@
   },
   {
    "cach": "Không mở vùng mua khi RSI 30m/1h nến đã đóng còn làm cực trị mới (1215 không mở ở 58.650 → rũ 56.704)",
-   "so_lan_dung": 4,
+   "so_lan_dung": 5,
    "tu": "2026-12-03T13:15:00+07:00",
    "het_han": "2026-12-06T13:15:00+07:00",
    "ghi_chu_1415": "1315 không mở ở 56,8k → rũ 56.073 (đúng), nhưng sau đó hồi +2,78% (bỏ lỡ ghi riêng)",
    "ghi_chu_1615": "1515 không mở ở 56.167 (RSI 1h mới) → 55.888, RSI 1h 20,2 mới tiếp — đúng",
-   "ghi_chu_1715": "1615 không mở ở 55,9k → sập 52.200 — đúng"
+   "ghi_chu_1715": "1615 không mở ở 55,9k → sập 52.200 — đúng",
+   "ghi_chu_1815": "1715 không mở ở 53,6k (RSI 1h 12,7 → 12,5) → giá về 52.839, hồi max +0,5% — đúng",
+   "de_xuat_ba_chot": true
   },
   {
    "cach": "Đáy dự theo cụm 12h THẲNG 75% + BANG_SO 2 (1h) 75%, trần 55.980 (1315 dự 56.100–56.580 → đáy 56.073 lúc 13:17)",
@@ -10422,6 +10442,13 @@
    "het_han": "2026-12-04T05:15:00+07:00",
    "sai": "đáy dự / nhịp kế lấy 12h/Ngày với sàn đáy Tháng 55.130 → xuyên tới 52.200; 3 mốc NGANG 17:15 SAI",
    "sua": "SIẾT % (không nới, không chặn): khi giá cách đáy Tháng/3D ≤ 1,5% mà RSI 1h nến đã đóng còn cực trị mới, nhánh sâu và mức đổi lộ trình tính theo nến lớn hơn (3D 75%/90%), không lấy đáy cũ làm sàn"
+  },
+  {
+   "luc": "2026-12-03T18:15:00+07:00",
+   "tu": "2026-12-03T18:15:00+07:00",
+   "het_han": "2026-12-04T06:15:00+07:00",
+   "sai": "mo_vung_mua sai 3 lần trong 12h (#174 −0,32, #175 −1,20, #178 −0,24)",
+   "sua": "SIẾT (không nới, không chặn): khi nến đang xây là 3D/Ngày chưa dừng, vùng Đáy 1 chỉ mở khi có B3 RSI 1h VÀ 2h NẾN ĐÃ ĐÓNG (chạm ≤ đáy + 0,5%), vùng theo BANG_SO 2 dòng 12h/Ngày từ giá lúc cực trị, mép trên ≤ 1,0% trên điểm dừng"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -10678,6 +10705,10 @@
   {
    "luc": "2026-12-03T17:15:00+07:00",
    "noi_dung": "Ba xem: thủng đáy Tháng 11 → nhịp lớn là 3D/Tuần; kế hoạch dài 18:00 nên lập lại đầy đủ theo 3D 75% 51.906 / 90% 49.692"
+  },
+  {
+   "luc": "2026-12-03T18:15:00+07:00",
+   "de_xuat": "Lối bot D7KH_HOIDAY1 (không theo kế hoạch) vẫn mua khi day_sau 'chay' và RSI 1h còn cực trị: #176 −1,77 · #177 −1,51 · #179/#180 đang mở (17:00, BTC 53.039) — Ba xem có tắt lối này không"
   }
  ]
 }
