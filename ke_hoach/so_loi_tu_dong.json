@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T09:15:00+07:00",
+ "cap_nhat": "2026-12-03T10:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7627,6 +7627,24 @@
    "ke_hoach": "KH-2026-12-02-2115",
    "ma_loi": "B2",
    "mo_ta": "+12h 09:15 LEN 59.800–60.300 (đổi 59.240) → 59.526, đã thủng 59.240 (SAI) — gốc đã siết LT-B2-30-1615"
+  },
+  {
+   "luc": "2026-12-03T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0515",
+   "ma_loi": "B5",
+   "mo_ta": "#174 DOGE (0515-A1, BTC 59.077) đóng 09:26 d7kh_mocb_ban_het −0,32% sau phí: BTC đỉnh 59.640 (09:04, +0,95%) nhưng bán ở ~59,40k sau đỉnh, DOGE yếu hơn BTC (SAI, lệnh thật)"
+  },
+  {
+   "luc": "2026-12-03T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0215",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 10:15 NGANG 59.300–59.900 (đổi 58.900) → 59.313 trong vùng; râu 58.800 thủng 58.900 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T10:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2215",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 10:15 LEN 59.650–60.150 (đổi 58.950) → 59.313, đã thủng 58.950 (SAI) — gốc đã siết LT-B2-30-1615"
   }
  ],
  "luat_tam": [
@@ -8485,7 +8503,8 @@
     "20:15 01/12: ngoài cửa sổ biên 3D (07:00 03/12, mở 07:00 02/12) — chỉ ghi bien_nen_lon",
     "22:15 01/12: ngoài cửa sổ biên (3D 07:00 03/12, mở 07:00 02/12) — không chấm",
     "02:15 02/12: ngoài cửa sổ biên 3D (2,4 nến 12h) — ghi cuoi_dau_3d_tuan theo KHD; biên Ngày 07:00 đúng hướng tìm đáy trước → giup +1",
-    "16:15 02/12: 1515 cuoi_dau_3d_tuan dự 12h #5 đỉnh nhỏ rồi rũ 60,00–60,15k (15:15–17:00) → 60.751 rồi 59.956 lúc 15:52 → giup +1"
+    "16:15 02/12: 1515 cuoi_dau_3d_tuan dự 12h #5 đỉnh nhỏ rồi rũ 60,00–60,15k (15:15–17:00) → 60.751 rồi 59.956 lúc 15:52 → giup +1",
+    "10:15 03/12: chấm 🔚 0915 — đầu 3D hồi tới 59.640 trong mép dưới vùng KHD (ĐÚNG phần hồi); chạm lại 58,96–59,10k chờ"
    ]
   },
   {
@@ -8704,11 +8723,12 @@
    "can_cu": "B5 lặp ≥ 2 trong 48h: #172 (2015-A1), #173 (2015-A1), 0415-A1 (59.330–59.460 thủng 59.050 → 58.973; KHD có 58.905–59.084)",
    "ket_qua": {
     "giup": 0,
-    "khong_giup": 0
+    "khong_giup": 1
    },
    "ghi_nhan": [
     "06:15 03/12: A1 58.950–59.100 (P0 30m) bị chạm 59.095 lúc 06:00, chưa thủng 58.540 — chờ lệnh thật",
-    "07:15 03/12: vùng P0 30m 58.950–59.100 → #174 khớp 59.077, đáy mới 58.800 dưới vùng 0,25%, chưa thủng 58.540 — chờ lệnh đóng"
+    "07:15 03/12: vùng P0 30m 58.950–59.100 → #174 khớp 59.077, đáy mới 58.800 dưới vùng 0,25%, chưa thủng 58.540 — chờ lệnh đóng",
+    "10:15 03/12: #174 (vùng P0 30m 58.950–59.100) đóng −0,32% — chạm vùng trước đáy 58.800, hồi BTC +0,95% nhưng bán sau đỉnh → khong_giup +1"
    ]
   }
  ],
@@ -9585,25 +9605,31 @@
    "so_lan_dung": 1,
    "tu": "2026-12-03T09:15:00+07:00",
    "het_han": "2026-12-06T09:15:00+07:00"
+  },
+  {
+   "cach": "Vùng bán Đỉnh 2 Bộ 5 1h = cực trị 3m + BANG_SO 2 (1h), dưới trần M99 15m; đỉnh nối đầu nến 2h ≤ trần (0915: 59.616–59.690 chứa 59.640)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-03T10:15:00+07:00",
+   "het_han": "2026-12-06T10:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-02T20:15:00+07:00",
-  "den": "2026-12-03T08:15:00+07:00",
+  "tu": "2026-12-02T22:15:00+07:00",
+  "den": "2026-12-03T10:15:00+07:00",
   "lenh_that": {
    "so_lenh": 2,
    "thang": 0,
    "thua": 2,
-   "tong_pct": -0.5,
-   "ghi_chu": "#172 ETH −0,05% · #173 DOGE −0,45% · #174 DOGE đang giữ"
+   "tong_pct": -0.77,
+   "ghi_chu": "#173 DOGE −0,45% · #174 DOGE −0,32%"
   },
-  "tong": 21,
-  "dung": 6,
-  "sai": 10,
-  "bo_lo": 2,
+  "tong": 24,
+  "dung": 10,
+  "sai": 8,
+  "bo_lo": 3,
   "cho": 3,
-  "ty_le_dung_pct": 33.3,
-  "cach_tinh": "ước từ kỳ 0715: bỏ quyết định 1915, thêm 0715 + mốc 08:15"
+  "ty_le_dung_pct": 47.6,
+  "cach_tinh": "ước từ kỳ 0915: bỏ quyết định 2115, thêm vùng bán 0915 ĐÚNG + mốc 10:15"
  },
  "tu_sua": [
   {
@@ -10129,6 +10155,13 @@
    "het_han": "2026-12-03T21:15:00+07:00",
    "sai": "mo_vung_mua sai 4 lần trong 12h (#172, #173, 0415-A1, 0515-A1/#174)",
    "sua": "SIẾT (không nới, không chặn): vùng Đáy 2 tính TỪ ĐỈNH hồi (5.7) theo thân xuống 4 nến NH(K) đúng BANG_SO 8, phải trùng B3 ≤ Đáy 1 + 0,5% và P0 30m −1,0…1,3%; giờ = nến #2–4 thân xuống; dừng ≤ 1,0% dưới mép trên"
+  },
+  {
+   "luc": "2026-12-03T10:15:00+07:00",
+   "tu": "2026-12-03T10:15:00+07:00",
+   "het_han": "2026-12-03T22:15:00+07:00",
+   "sai": "mo_vung_mua sai 3 lần trong 12h (#173 −0,45, 0415-A1, #174 −0,32)",
+   "sua": "SIẾT mục tiêu (không nới, không chặn): lệnh Đáy 2 cỡ 8h bán theo đúng cỡ 8h (M7 4h chiếu → trần M99 1h), % tính từ MÉP TRÊN vùng; không lấy M99 5m/M7 2h làm đích — 1015: A1 đích 59.530–59.800 (0,73%)"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -10372,6 +10405,7 @@
   {
    "luc": "2026-12-03T07:15:00+07:00",
    "noi_dung": "LT-B4-02-1915 giúp 2 · không giúp 2: Ba xét thêm điều kiện 'RSI 1h không làm cực trị mới' khi gọi đáy chính bằng B3 15m/30m"
-  }
+  },
+  "10:15 03/12: #174 bán 09:26 theo mốc B (mocb_ban_het) khi BTC đã rời vùng bán 59.616–59.690 xuống 59,40k — Ba xem bot có nên chờ hồi lại vùng bán thay vì bán ngay sau đỉnh"
  ]
 }
