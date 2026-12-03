@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T12:15:00+07:00",
+ "cap_nhat": "2026-12-03T13:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7699,6 +7699,36 @@
    "ke_hoach": "KH-2026-12-03-0015",
    "ma_loi": "B1",
    "mo_ta": "+12h 12:15 NGANG 59.600–60.200 (đổi 58.900) → 58.704, thủng không quay lại (SAI)"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1215",
+   "ma_loi": "B3",
+   "mo_ta": "nhịp kế: XUỐNG 58.460→58.370 trần 58.290 tới 15:00 → 56.704 lúc 13:00 (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0915",
+   "ma_loi": "B4",
+   "mo_ta": "lệnh #175: A1 58.960–59.100 dừng 58.540 → #175 DOGE bán 12:20 thủng 58.540, −1,20% (SAI)"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0915",
+   "ma_loi": "B1",
+   "mo_ta": "+4h: NGANG 59.000–59.450 → 1h đóng 56.836 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0515",
+   "ma_loi": "B3",
+   "mo_ta": "+8h: NGANG 59.050–59.700 (đổi 58.540) → 56.836 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0115",
+   "ma_loi": "B1",
+   "mo_ta": "+12h: NGANG 59.500–60.100 (đổi 58.900) → 56.836 (SAI)"
   }
  ],
  "luat_tam": [
@@ -9672,25 +9702,31 @@
    "tu": "2026-12-03T11:15:00+07:00",
    "het_han": "2026-12-06T11:15:00+07:00",
    "ghi_chu_1215": "1115 không mua biên dưới nén 15m 59.265 → thoát xuống 58.650 — đúng"
+  },
+  {
+   "cach": "Không mở vùng mua khi RSI 30m/1h nến đã đóng còn làm cực trị mới (1215 không mở ở 58.650 → rũ 56.704)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-03T13:15:00+07:00",
+   "het_han": "2026-12-06T13:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-03T00:15:00+07:00",
-  "den": "2026-12-03T12:15:00+07:00",
+  "tu": "2026-12-03T01:15:00+07:00",
+  "den": "2026-12-03T13:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 1,
+   "so_lenh": 2,
    "thang": 0,
-   "thua": 1,
-   "tong_pct": -0.32,
-   "ghi_chu": "#174 DOGE −0,32% · #175 DOGE đang giữ −0,67% (11:58)"
+   "thua": 2,
+   "tong_pct": -1.52,
+   "ghi_chu": "#174 DOGE −0,32% · #175 DOGE −1,20% (thủng 58.540)"
   },
-  "tong": 23,
-  "dung": 9,
-  "sai": 9,
+  "tong": 25,
+  "dung": 10,
+  "sai": 12,
   "bo_lo": 3,
-  "cho": 2,
-  "ty_le_dung_pct": 39.1,
-  "cach_tinh": "ước từ kỳ 1115: bỏ quyết định 2315, thêm 1115 (A1/#175 SAI, nhịp kế SAI, không mua nén ĐÚNG), chấm 3 mốc 12:15"
+  "cho": 0,
+  "ty_le_dung_pct": 40.0,
+  "cach_tinh": "ước từ kỳ 1215: bỏ quyết định 0015, thêm 1215 (không mở ĐÚNG, nhịp kế MOT_PHAN→sai), chấm 3 mốc 13:15 SAI"
  },
  "tu_sua": [
   {
@@ -10237,6 +10273,13 @@
    "het_han": "2026-12-04T00:15:00+07:00",
    "sai": "mo_vung_mua sai 3 lần trong 12h (0415-A1, #174, 0915-A1/#175)",
    "sua": "SIẾT (không nới, không chặn): chưa có B3 30m NẾN ĐÃ ĐÓNG thì vùng Đáy 2 nến 8h đặt ở mức 75% của nến (58,29–58,46k: 75% Bộ 5 8h NGANG · 75% thân 1h→4h · P0 30m −2,2%), giờ = nến 1h #2–4 của thân xuống; không đặt ở P0 30m −1,0…1,3% / Đáy 1 + 0,5% khi thân xuống mới ở nến #1"
+  },
+  {
+   "luc": "2026-12-03T13:15:00+07:00",
+   "tu": "2026-12-03T13:15:00+07:00",
+   "het_han": "2026-12-04T01:15:00+07:00",
+   "sai": "nhịp kế / đáy dự kiến sai 2 lần (1115, 1215): % đáy lấy 8h NGANG, giá xuyên tới 56.704",
+   "sua": "SIẾT % (không nới, không chặn): giá qua 75% NGANG của nến đang xây → đổi ngay sang dòng THẲNG / nến lớn hơn theo Bước 2.1–2.3; đáy dự = cụm BANG_SO 1 (75%) + BANG_SO 2 (75%) của đúng khung DH"
   }
  ],
  "thong_ke_ghi_chu": [
