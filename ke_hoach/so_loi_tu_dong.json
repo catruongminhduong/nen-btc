@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T13:15:00+07:00",
+ "cap_nhat": "2026-12-03T14:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7729,6 +7729,30 @@
    "ke_hoach": "KH-2026-12-03-0115",
    "ma_loi": "B1",
    "mo_ta": "+12h: NGANG 59.500–60.100 (đổi 58.900) → 56.836 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T14:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1315",
+   "ma_loi": "BO_LO",
+   "mo_ta": "vùng mua: không mở (chưa có đáy) → đáy 56.073 rồi hồi 57.633 (+2,78%) (SAI)"
+  },
+  {
+   "luc": "2026-12-03T14:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1015",
+   "ma_loi": "B1",
+   "mo_ta": "+4h: NGANG 59.000–59.500 (đổi 58.540) → 1h đóng 56.997 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T14:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0615",
+   "ma_loi": "B3",
+   "mo_ta": "+8h: NGANG 59.150–59.750 (đổi 58.540) → 56.997 (SAI)"
+  },
+  {
+   "luc": "2026-12-03T14:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0215",
+   "ma_loi": "B1",
+   "mo_ta": "+12h: NGANG 59.400–60.050 (đổi 58.900) → 56.997 (SAI)"
   }
  ],
  "luat_tam": [
@@ -9705,9 +9729,16 @@
   },
   {
    "cach": "Không mở vùng mua khi RSI 30m/1h nến đã đóng còn làm cực trị mới (1215 không mở ở 58.650 → rũ 56.704)",
-   "so_lan_dung": 1,
+   "so_lan_dung": 2,
    "tu": "2026-12-03T13:15:00+07:00",
-   "het_han": "2026-12-06T13:15:00+07:00"
+   "het_han": "2026-12-06T13:15:00+07:00",
+   "ghi_chu_1415": "1315 không mở ở 56,8k → rũ 56.073 (đúng), nhưng sau đó hồi +2,78% (bỏ lỡ ghi riêng)"
+  },
+  {
+   "cach": "Đáy dự theo cụm 12h THẲNG 75% + BANG_SO 2 (1h) 75%, trần 55.980 (1315 dự 56.100–56.580 → đáy 56.073 lúc 13:17)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-03T14:15:00+07:00",
+   "het_han": "2026-12-06T14:15:00+07:00"
   }
  ],
  "thong_ke_12h": {
@@ -10524,6 +10555,10 @@
    "luc": "2026-12-03T07:15:00+07:00",
    "noi_dung": "LT-B4-02-1915 giúp 2 · không giúp 2: Ba xét thêm điều kiện 'RSI 1h không làm cực trị mới' khi gọi đáy chính bằng B3 15m/30m"
   },
-  "10:15 03/12: #174 bán 09:26 theo mốc B (mocb_ban_het) khi BTC đã rời vùng bán 59.616–59.690 xuống 59,40k — Ba xem bot có nên chờ hồi lại vùng bán thay vì bán ngay sau đỉnh"
+  "10:15 03/12: #174 bán 09:26 theo mốc B (mocb_ban_het) khi BTC đã rời vùng bán 59.616–59.690 xuống 59,40k — Ba xem bot có nên chờ hồi lại vùng bán thay vì bán ngay sau đỉnh",
+  {
+   "luc": "2026-12-03T14:15:00+07:00",
+   "noi_dung": "Bỏ lỡ hồi 56.073→57.633 (+2,78%) vì B3 1h chỉ chốt khi nến đóng; và #176/#177 tag D7KH_HOIDAY1_15m (không mã kế hoạch) bot tự mua 13:30 — Ba xem lối này"
+  }
  ]
 }
