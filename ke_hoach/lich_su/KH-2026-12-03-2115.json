@@ -1,0 +1,492 @@
+{
+ "phien_ban": 1,
+ "ma_ke_hoach": "KH-2026-12-03-2115",
+ "tao_luc": "2026-12-03T21:15:00+07:00",
+ "lap_luc_vn": "21:15 ngày 03/12",
+ "hieu_luc_den": "2026-12-03T22:45:00+07:00",
+ "t_du_lieu": "2026-12-03T21:01:00+07:00",
+ "ke_hoach_dai": "KHD-2026-12-03-1815",
+ "nhip_lon": {
+  "huong": "xuong",
+  "nen": "3d",
+  "dinh_btc": 61500.0,
+  "dinh_luc": "2026-12-01T18:05:00+07:00",
+  "muc_thap_pct": 9.9,
+  "trung_vi_pct": 16.5,
+  "da_dung": false
+ },
+ "phieu_nen_lon": {
+  "diem_xuat_phat": {
+   "gia": 61500.0,
+   "luc": "2026-12-01T18:05:00+07:00",
+   "la": "ĐỈNH Tháng 12 · Tuần 30/11 · 3D 30/11 (còn hiệu lực); Đáy 1 50.855 (19:55, đầu nến 12h/4h/2h 19:00 của 3D 03/12); đỉnh râu hồi mới 52.819 (20:54, cuối nến 2h 19:00)"
+  },
+  "nen_lon": {
+   "khung": "3D",
+   "huong": "XUONG",
+   "da_dung": false
+  },
+  "loai_nhip": "RAU",
+  "thuoc": {
+   "gio": "râu hồi 19:55 → 20:54 (1 giờ) · thân 3D: 50 giờ từ 61.500 · 3D 03/12 = #3 Bộ 5 3D thứ hai · cuối nến 4 07:00 09/12 · hết Bộ 5 07:00 12/12",
+   "pct": "thân −17,31% (61.500→50.855): qua 75% 3D THẲNG XUỐNG 15,6, chưa tới 90% 19,2 (49.692) · râu hồi +3,86% (52.819) = râu 12h 3,0% (≤ 4,1%) / hồi cỡ 4h 3,2–4,1%",
+   "rsi": "nến ĐÃ ĐÓNG: 2h 19:00 16,09 ≈ 16,14 (17:00, giá thấp hơn 2,6%) — chớm phân kỳ, thấp hơn 0,05 → chưa B3 · 1h 20:00 21,6 (đáy 10,1 lúc 19:00, chưa chạm lại) · 4h tạm 20,5 < 20,6 · 30m/15m/5m B3 · đỉnh râu: chỉ 1m 69,1 (20:51) trên M99 1m; 3m 63,2 dưới M99 3m 52.992 = gờ"
+  },
+  "co_nhip": "Bo5_3d",
+  "khung_dh": "4h",
+  "T1": "2026-11-27T07:00:00+07:00",
+  "nen_thu": 3,
+  "cuoi_nen4": "2026-12-09T07:00:00+07:00",
+  "het_bo5": "2026-12-12T07:00:00+07:00",
+  "bang_noi_nen": {
+   "Thang": "Tháng 12 mở 59.613 · đỉnh 61.500 · đáy 50.855 · nay 52.640 · đáy Tháng 11 55.130 đã thủng (nay là trần râu)",
+   "Tuan": "Tuần 30/11 (ngày 4/7) mở 60.013 · đỉnh 61.500 · đáy 50.855 · RSI Tuần tạm 29,4 · M7 Tuần 67.497 · biên 07:00 07/12",
+   "3D": "3D 03/12 mở 58.935 · đỉnh đầu nến 59.640 (09:04) · đáy 50.855 · nay 52.640 · M7 3D tạm 59.597 · RSI 3D tạm 21,6",
+   "Ngay": "Ngày 03/12 mở 58.935 · nay 52.640 (−10,7%) · RSI Ngày tạm 17,6 · M7 Ngày tạm 58.577 · đóng 07:00 04/12",
+   "12h": "12h 07:00 đóng 52.511 xuống tới cuối nến → đầu 12h 19:00 tìm ĐÁY trước: 50.855 (19:55), đáy của nến sau (RSI 1h 10,1 < 11,7) → đã đảo lên râu 52.819 (20:54); RSI 12h tạm 25,0 ≈ 25,0"
+  },
+  "thang_len": "1m ✓ (trên M99 1m 51.935) · 3m ✗ 52.992 · 5m ✗ 54.391 · 15m ✗ 57.686 · 30m ✗ 58.928 · 1h ✗ 59.354 → chưa có K_len (1m/3m không xét)",
+  "nhip_ke": {
+   "huong": "XUONG",
+   "gia_tu": 52640,
+   "gia_den": 51600,
+   "tran": 49692,
+   "gio": "2026-12-04T00:00:00+07:00",
+   "da_cham": false
+  },
+  "vi_tri": "CUOI",
+  "moc": "B"
+ },
+ "so_huong": [
+  {
+   "khung": "2h",
+   "T1": "2026-12-03T09:00:00+07:00",
+   "huong": "XUONG",
+   "huong_ke": "LEN",
+   "tinh_luc": "2026-12-03T21:15:00+07:00",
+   "vi_nen_nao": "TÍNH LẠI (đỉnh râu mới 52.819): Bộ 10 2h #7 (21:00) · 2h 19:00 đóng 52.483 RSI 16,09 ≈ 16,14 (giá thấp hơn) = chớm B3, chưa tính · râu 2h đã vượt vung_ke cũ 51,9–52,45k · đầu 2h 21:00 tìm đỉnh nhẹ ≤ 52.990 rồi đảo; lần chạm sau ≤ 51.110 mà 2h đóng RSI ≥ 16,1 = dừng 2h",
+   "vung_ke": [
+    52450,
+    53500
+   ],
+   "vung_mua": [
+    50350,
+    50750
+   ],
+   "diem_dung": 50250,
+   "het_khi": {
+    "luc": "2026-12-04T05:00:00+07:00",
+    "thung": 50250
+   }
+  },
+  {
+   "khung": "4h",
+   "T1": "2026-12-02T03:00:00+07:00",
+   "huong": "XUONG",
+   "huong_ke": "LEN",
+   "tinh_luc": "2026-12-03T21:15:00+07:00",
+   "vi_nen_nao": "4h #11/15 (19:00–23:00) tạm 20,5 vs 20,6: đóng ≥ ~52.530 lúc 23:00 → RSI 4h không thấp hơn trong khi giá 50.855 < 52.200 = B3 4h nến đã đóng (dừng nhỏ phía 3D) · râu hồi 4h 3,2–4,1% đã tới 52.819 (3,86%) · Bộ 5 kế lên gặp M7 4h ~52,9–53,4k lúc 11:00–15:00 04/12",
+   "vung_ke": [
+    52900,
+    54400
+   ],
+   "vung_mua": [
+    50350,
+    50750
+   ],
+   "diem_dung": 50250,
+   "het_khi": {
+    "luc": "2026-12-03T23:00:00+07:00",
+    "thung": 50250
+   }
+  },
+  {
+   "khung": "8h",
+   "T1": "2026-12-02T15:00:00+07:00",
+   "huong": "XUONG",
+   "huong_ke": "LEN",
+   "tinh_luc": "2026-12-03T21:15:00+07:00",
+   "vi_nen_nao": "8h #4 (15:00–23:00) tạm 23,1 < 31,3 · B3 30m nến đã đóng (dừng 8h nhỏ) · râu 8h 2,4–3,2% đã tới (52.819) · cuối nến 4 23:00 · hết 07:00 04/12",
+   "vung_ke": [
+    52450,
+    53400
+   ],
+   "vung_mua": [
+    50350,
+    50750
+   ],
+   "diem_dung": 50250,
+   "het_khi": {
+    "luc": "2026-12-04T07:00:00+07:00",
+    "thung": 49692
+   }
+  },
+  {
+   "khung": "12h",
+   "T1": "2026-12-02T19:00:00+07:00",
+   "huong": "XUONG",
+   "huong_ke": "LEN",
+   "tinh_luc": "2026-12-03T21:15:00+07:00",
+   "vi_nen_nao": "Bộ 5 12h THẲNG XUỐNG #3 (19:00) · đáy đầu nến 50.855 → râu 52.819 (+3,86%, râu 12h 3,0%, ≤ 4,1% = 52.940) · RSI 1h đóng 10,1 chưa B3 → chưa dừng · cuối nến 4 19:00 04/12, hết 07:00 05/12",
+   "vung_ke": [
+    52380,
+    53400
+   ],
+   "vung_mua": [
+    50350,
+    50750
+   ],
+   "diem_dung": 50250,
+   "het_khi": {
+    "luc": "2026-12-05T07:00:00+07:00",
+    "thung": 49692
+   }
+  },
+  {
+   "khung": "1d",
+   "T1": "2026-11-27T07:00:00+07:00",
+   "huong": "XUONG",
+   "huong_ke": "LEN",
+   "tinh_luc": "2026-12-03T21:15:00+07:00",
+   "vi_nen_nao": "Bộ 10 Ngày #7 · −17,3% từ 61.500 qua 90% Ngày THẲNG 17,77 → tầng 3D · RSI 2h chưa dừng → Ngày chưa dừng · râu hồi Ngày 4,9–7,5% từ đáy chính (biên 3D 06/12 – Tuần 07/12)",
+   "vung_ke": [
+    53350,
+    54700
+   ],
+   "vung_mua": [
+    49950,
+    50390
+   ],
+   "diem_dung": 49900,
+   "het_khi": {
+    "luc": "2026-12-07T07:00:00+07:00",
+    "thung": 49692
+   }
+  }
+ ],
+ "truc_dai": {
+  "dau_ngay": "xuất phát 61.500 (18:05 01/12) · XUỐNG · tìm Đáy theo RSI 4h (3D) · đã −17,3% (50.855) · râu hồi 52.819 · lần chạm sau dự 50.850–51.600 tới ~03:00 04/12 · sàn 90% 3D 49.692",
+  "nen_3d": "3D#8 (03/12) · #3 Bộ 5 3D thứ hai · đầu nến XUỐNG vì 3D 30/11 đóng đỏ xuống tới cuối nến · đáy chính 3D cửa sổ 07:00 06/12–07:00 12/12, ưu tiên biên Tuần 07:00 07/12",
+  "bien_nen_lon": "biên 3D 07:00 03/12 (đang 12h #2 của 3D 03/12) · 12h #1 đóng 52.511 · 12h #2 đầu nến tìm đáy 50.855 (19:55) rồi râu hồi 52.819 (20:54) nhanh hơn dự (dự 52,4–53,4k tới 07:00 04/12) · biên 3D kế 07:00 06/12 · Tuần 07:00 07/12",
+  "cuoi_dau_3d_tuan": "12h #2 của 3D 03/12 (19:00–07:00): đáy đầu nến 50.855 (B3 5m/15m/30m) → râu 52.819 (+3,86%) · đầu 2h 21:00 tìm đỉnh nhẹ ≤ 52.990 (M99 3m) rồi rũ 51,6–52,1k (lùi 38–62% + M7 15m 51.970) · lần chạm sau 50.850–51.110 ~23:00–03:00 cần RSI 1h đóng > 10,1 và 2h đóng ≥ 16,1 · không quá 49.692 · đóng 12h 07:00 04/12 quanh 51,8–52,8k · biên Tuần 07:00 07/12 là cửa sổ đáy chính",
+  "m7_4h": 57001,
+  "gia_cach_m7_4h_pct": -7.65,
+  "gap_m7_4h_du_kien": "11:00–15:00 04/12 (nến 12h 07:00) — M7 4h chiếu ~53,4k → 52,9k",
+  "m7_8h": 58317,
+  "gia_cach_m7_8h_pct": -9.73,
+  "bo5_12h": "XUONG từ 19:00 02/12 · nến #3 (19:00 03/12) · chưa kết → kết ~07:00 05/12 quanh 54,3k (M7 8h chiếu) · cỡ đã lên tầng 3D",
+  "bo5_chuan": "chưa có đáy — RSI 2h đóng 16,09 ≈ 16,14 (chớm) · 1h đóng 10,1 chưa chạm lại · 4h tạm 20,5 < 20,6 → Bộ 5 3D (nến #3) · đáy dự lần chạm sau 50.850–51.110 ~23:00–03:00 · không quá 49.692 · chưa K_len",
+  "mua_hay_khong": "mua ở 52.640 mất ~1,0–1,9% (rũ 51,6–52,1k) · không mua mất ~0,6% (đỉnh râu ≤ 52.990) — chỉ thông tin",
+  "ky_truoc": "SAI (nhịp kế) → theo dõi + bán hồi lệnh đang giữ · không mở vùng = BỎ LỠ râu +2,7% (51.430→52.819, chỉ ghi lại) · mục tiêu hồi 52,38–52,45k ĐÚNG (tới 52.819) · nhịp kế XUỐNG vượt mức đổi 52.450",
+  "dinh": "RSI trên M99 khung 1m = 69,1 lúc 20:51 (52.810) → Bộ 5 15m, % +3,86% lên cỡ râu 4h/12h · vùng bán 52.480–52.940 (hồi 4h 3,2–4,1% từ 50.855) · trần M99 3m 52.992",
+  "nen": "không nén (15m 50,86–52,82k 3,9%; giá trên M7 15m 51.970, dưới M25 15m 53.554)",
+  "trh_4h": "x 03:00 03/12 (M7 4h cắt xuống M25 4h) · nến 4h 19:00 = #5 · hết Bộ 5 TRH 23:00 03/12 · Bộ 10 19:00 04/12",
+  "quang_m99_5m": "cắt M99 5m xuống ~11:00 03/12 · cuối quãng (giá −3,2% dưới M99 5m 54.391)",
+  "bo5_2h": {
+   "huong": "xuong",
+   "T1": "2026-12-03T09:00:00+07:00",
+   "nen_hien_tai": 7,
+   "cuoi_nen_4": "2026-12-03T17:00:00+07:00",
+   "cuc_tri": {
+    "gia": 50855,
+    "luc": "2026-12-03T19:55:00+07:00",
+    "rsi_5m": 29.6,
+    "nen_so": 6,
+    "loai": "day1"
+   },
+   "pct_tu_dau_nhip": -14.73,
+   "dung_nen": "lên tầng 3D vì −14,7% > 90% 2h THẲNG 4,80",
+   "ket_bo5_khi": "chạm M7 2h ~55.700 (chưa, Bộ 10; M7 2h tạm 54,7k)",
+   "m7_2h": 55707
+  },
+  "bo5_8h": {
+   "huong": "xuong",
+   "T1": "2026-12-02T15:00:00+07:00",
+   "nen_hien_tai": 4,
+   "cuoi_nen_4": "2026-12-03T23:00:00+07:00",
+   "cuc_tri": {
+    "gia": 50855,
+    "luc": "2026-12-03T19:55:00+07:00",
+    "rsi_30m": 13.0,
+    "nen_so": 4,
+    "loai": "day1"
+   },
+   "pct_tu_dau_nhip": -16.29,
+   "dung_nen": "lên tầng 3D vì −16,3% > 90% 8h THẲNG 9,29",
+   "ket_bo5_khi": "chạm M7 8h ~58.300 (chưa)",
+   "m7_8h": 58317
+  },
+  "bo5_12h_30m": "ô #5/10 (19:00–01:00) · P0 51.434 (RSI 30m 13,0, 19:30) · B3 30m nến đã đóng (13,0 > 10,5, giá thấp hơn) · RSI 30m nay 26,8 (râu) · vùng Đáy 2 dự 50.920–50.770 (P0 −1,0…1,3%) khi 1h/2h B3 · dừng 50.300"
+ },
+ "rut_kinh_nghiem_12h": {
+  "tu": "2026-12-03T09:15:00+07:00",
+  "den": "2026-12-03T21:15:00+07:00",
+  "lenh_that": {
+   "so_lenh": 7,
+   "thang": 0,
+   "thua": 7,
+   "tong_pct": -8.3,
+   "loi_theo_nhom": {
+    "cuoi_nhip_dung_nen": 0,
+    "mua_hoi_du": 0,
+    "day_nho_giua_nhip_lon": 7,
+    "cuoi_hoi": 0,
+    "dau_nhip_xuong": 0,
+    "LOI_MOI": 0
+   }
+  },
+  "tong": 33,
+  "dung": 13,
+  "sai": 15,
+  "bo_lo": 3,
+  "cho": 1,
+  "ty_le_dung_pct": 41.9,
+  "theo_loai": {
+   "mo_vung_mua": "0/3",
+   "khong_mo": "5/8",
+   "vung_ban": "0/0",
+   "ban_khan_cap": "0/0",
+   "huong_nen": "6/16",
+   "huong_dau_ngay": "7/11",
+   "bien_nen_lon": "2/3"
+  },
+  "phat_huy": [
+   "Không mở vùng khi RSI 2h/4h nến đã đóng còn cực trị (1915/2015) — giữ: đáy 3D chưa có",
+   "Mục tiêu hồi lệnh đang giữ = đáy + ½ xả / râu 12h 3% (2015: 52,38–52,45k → 52.819) — kỳ này bán ở vùng hồi 4h 52,48–52,94k"
+  ],
+  "tu_sua": [
+   "Nhịp kế 2015 ghi XUỐNG ngay sau Đáy 1 khi 5m/15m/30m đã B3 nến đã đóng → giá râu +3,86% (vượt mức đổi 52.450) · siết: B3 15m/30m nến đã đóng ở Đáy 1 → nhịp kế ghi LÊN cỡ râu hồi 4h/12h (3,0–4,1%) trước, lần chạm sau mới XUỐNG",
+   "Mốc NGANG lập trước đổ dốc (0915 +12h, 1315 +8h) SAI thêm 2 — áp tiếp siết 1615/1915"
+  ],
+  "de_xuat_ba": [
+   "Bỏ lỡ 3 (0815, 1315, 2015 râu +2,7%) chỉ ghi lại, không nới",
+   "Lối bot HOIDAY1 12h qua: 4 thua (−6,54%), #181/#182 đang lời — kỳ này kế hoạch đặt lenh_cho_ban 52,48–52,94k để chốt"
+  ],
+  "cach_tinh": "ước từ kỳ 2015: bỏ quyết định 0815 (không mở), thêm 2015 (không mở: bỏ lỡ · nhịp kế XUỐNG: chờ tới 23:00, đã vượt mức đổi · mục tiêu hồi: đúng · biên nến lớn: đúng) và mốc 21:15 (1715 +4h MỘT PHẦN · 1315 +8h SAI · 0915 +12h SAI)"
+ },
+ "huong": {
+  "nen_goc": "3D 03/12 (#3 Bộ 5 3D thứ hai) trong Tuần 30/11 xuống",
+  "chieu": "XUONG",
+  "nhip_cua_nen": "râu hồi đầu 12h 19:00 sau Đáy 1 50.855 (+3,86% tới 52.819); 3D/Ngày chưa dừng"
+ },
+ "bo_nen": {
+  "4h": {
+   "nen_thu": 11,
+   "bo": "15",
+   "huong": "XUONG",
+   "den": "do"
+  },
+  "2h": {
+   "nen_thu": 7,
+   "bo": "10",
+   "huong": "XUONG",
+   "den": "vang"
+  },
+  "1h": {
+   "nen_thu": 12,
+   "bo": "15",
+   "huong": "XUONG",
+   "den": "vang"
+  },
+  "30m": {
+   "nen_thu": 21,
+   "bo": "20",
+   "huong": "LEN",
+   "den": "xanh"
+  },
+  "15m": {
+   "nen_thu": 41,
+   "bo": "20",
+   "huong": "LEN",
+   "den": "xanh"
+  }
+ },
+ "tang": {
+  "2h": true,
+  "4h": true,
+  "8h": true,
+  "12h": true,
+  "Ngay": true,
+  "3D": true
+ },
+ "lane": {
+  "D7": false,
+  "D7_DAYDUNG": false,
+  "D7_HOI": false,
+  "DAY_CHUAN": false
+ },
+ "diem_dung_btc": 50550,
+ "diem_sai_btc": 50550,
+ "day_sau": "chay",
+ "nen_dang_xay": "3d",
+ "cua_so_day": {
+  "tu": "2026-12-06T07:00:00+07:00",
+  "den": "2026-12-12T07:00:00+07:00"
+ },
+ "kieu_hoi": "giua_quang",
+ "muc_tieu_hoi_pct": 1.2,
+ "lenh_cho_ban": {
+  "khung_k": "1m",
+  "rsi_k": 69.1,
+  "gia_cuc_tri": 52810,
+  "luc": "2026-12-03T20:51:00+07:00",
+  "bo5_cua": "15m → % lên cỡ râu hồi 4h (đáy B3 15m/30m)",
+  "vung_tu": 52480,
+  "vung_den": 52940,
+  "tran_m99": 52992,
+  "rsi_5m": 53.5,
+  "rsi_15m": 38.2,
+  "cach": "BAN_HET"
+ },
+ "lo_trinh": [
+  {
+   "moc": "+4h",
+   "den_luc": "2026-12-04T01:15:00+07:00",
+   "chieu": "XUONG",
+   "gia_tu": 51600,
+   "gia_den": 52400,
+   "nen": "đầu 2h 21:00 tìm đỉnh nhẹ ≤ 52.990 rồi rũ · 4h/8h 19:00/15:00 đóng 23:00 · lùi 38–62% râu (52.070–51.600) + M7 15m 51.970",
+   "bot_se": "không mua mới (day_sau chay); bán #181/#182 ở 52,48–52,94k; dừng BTC 50.550",
+   "doi_neu_thung": 49692,
+   "doi_neu_vuot": 53000,
+   "tu_tin": "thap"
+  },
+  {
+   "moc": "+8h",
+   "den_luc": "2026-12-04T05:15:00+07:00",
+   "chieu": "XUONG",
+   "gia_tu": 50850,
+   "gia_den": 51900,
+   "nen": "lần chạm sau Đáy 1 ở đầu 8h 23:00 (#5) / 4h 23:00 — chờ B3 RSI 1h + 2h nến đã đóng",
+   "bot_se": "chờ kế hoạch mở vùng khi có B3 1h + 2h",
+   "doi_neu_thung": 49692,
+   "doi_neu_vuot": 53500,
+   "tu_tin": "thap"
+  },
+  {
+   "moc": "+12h",
+   "den_luc": "2026-12-04T09:15:00+07:00",
+   "chieu": "LEN",
+   "gia_tu": 51300,
+   "gia_den": 52900,
+   "nen": "biên Ngày 07:00 04/12 · sau lần chạm sau → hồi về M7 4h chiếu 53,4k (11:00)",
+   "bot_se": "theo kế hoạch kỳ sau",
+   "doi_neu_thung": 49692,
+   "doi_neu_vuot": 53800,
+   "tu_tin": "thap"
+  }
+ ],
+ "rut_kinh_nghiem": {
+  "cham": [
+   {
+    "ke_hoach": "KH-2026-12-03-2015",
+    "moc": "không mở vùng mua",
+    "du": "chưa có đáy",
+    "that": "51.430 → râu 52.819 (+2,7%) không mua",
+    "ket_qua": "SAI",
+    "ma_loi": "BO_LO"
+   },
+   {
+    "ke_hoach": "KH-2026-12-03-2015",
+    "moc": "nhịp kế XUỐNG 51.430→50.400 tới 23:00",
+    "du": "XUỐNG",
+    "that": "lên 52.819, vượt mức đổi 52.450 (chưa tới hạn 23:00)",
+    "ket_qua": "SAI",
+    "ma_loi": "B1"
+   },
+   {
+    "ke_hoach": "KH-2026-12-03-2015",
+    "moc": "mục tiêu hồi #181/#182 52.350–52.450",
+    "du": "hồi tới",
+    "that": "52.819 (20:54)",
+    "ket_qua": "DUNG",
+    "ma_loi": ""
+   },
+   {
+    "ke_hoach": "KH-2026-12-03-1715",
+    "moc": "+4h 21:15",
+    "du": "XUỐNG 51.900–52.900 (đổi 51.000)",
+    "that": "thủng 50.855 rồi quay lại 52.483–52.640",
+    "ket_qua": "MOT_PHAN",
+    "ma_loi": "B3"
+   },
+   {
+    "ke_hoach": "KH-2026-12-03-1315",
+    "moc": "+8h 21:15",
+    "du": "NGANG 56.300–57.700 (đổi 55.900)",
+    "that": "52.483",
+    "ket_qua": "SAI",
+    "ma_loi": "B1"
+   },
+   {
+    "ke_hoach": "KH-2026-12-03-0915",
+    "moc": "+12h 21:15",
+    "du": "NGANG 59.300–59.900 (đổi 58.368)",
+    "that": "52.483",
+    "ket_qua": "SAI",
+    "ma_loi": "B1"
+   }
+  ],
+  "nguyen_nhan": "Gọi nhầm vị trí: sau Đáy 1 có B3 15m/30m nến đã đóng, nến 12h #2 đầu nến làm râu hồi trước (3,86% trong 1 giờ) rồi mới chạm lại — 2015 ghi nhịp kế XUỐNG ngay. Mốc NGANG cũ lập trước đổ dốc.",
+  "da_sua": "Nhịp kế: râu hồi 4h/12h đã đủ (52.819 ≈ 4,1% max 52.940) → đỉnh nhẹ đầu 2h 21:00 rồi rũ, lần chạm sau mới tìm B3 1h/2h; đặt lệnh chờ bán #181/#182 ở 52,48–52,94k",
+  "luat_tam_dang_ap": [
+   "LT-BA-29-1540",
+   "LT-BA-30-1445",
+   "LT-BA-30-1524",
+   "LT-B8-30-2315",
+   "LT-B4-02-1915",
+   "LT-B6-02-2015",
+   "LT-B5-03-0515",
+   "LT-B1-03-2115"
+  ],
+  "thong_ke": {
+   "so_moc": 12,
+   "dung": 3,
+   "mot_phan": 2,
+   "sai": 7,
+   "loi_hay_gap": {
+    "B1": 5,
+    "B3": 3,
+    "BO_LO": 1
+   }
+  }
+ },
+ "mot_nen": [
+  {
+   "id": "CUC_TRI",
+   "K": "1m",
+   "rsi": 69.1,
+   "luc": "2026-12-03T20:51:00+07:00",
+   "nh": "4h",
+   "nen_thu": 1,
+   "cua_so": "râu 4h 19:00 (#1 râu) · cuối nến 23:00 = cuối 8h #4 → đầu 4h/8h 23:00 tìm đáy lần chạm sau",
+   "pct": "1m → Bộ 5 15m nhưng +3,86% > 75% THẲNG LÊN 2h 3,77 → lên cỡ 4h (Bước 2.3): BANG_SO 4 hồi 4h 3,2–4,1% từ 50.855 = 52.480–52.940 · trần M99 3m 52.992",
+   "dung": "đỉnh: chỉ 1m trên M99; 3m 63,2 / 5m 56 dưới M99 = gờ → Đỉnh 1 nhỏ; phía đáy 3D chưa dừng (4h tạm 20,5 < 20,6, 2h 16,09 ≈ 16,14)"
+  },
+  {
+   "id": "GIU_181_182",
+   "K": "15m",
+   "rsi": 14.6,
+   "luc": "2026-12-03T19:00:00+07:00",
+   "nh": "4h",
+   "nen_thu": 11,
+   "cua_so": "lệnh lối bot HOIDAY1_15m (mua 19:30 BTC 51.857) · bán trong râu 4h 19:00–23:00",
+   "pct": "bán theo cỡ 4h (đáy B3 15m/30m): hồi 3,2–4,1% từ 50.855 → vùng bán 52.480–52.940 ≤ trần 52.992 · +1,2–2,1% từ giá mua BTC",
+   "dung": "BTC 50.550 (BANG_SO 2 dòng 4h 90%) / cắt lỗ trần"
+  }
+ ],
+ "do_tu_tin": "thap",
+ "ghi_chu": "Nến đang xây 3D (K=4h) chưa dừng; Đáy 1 50.855 ngoài cửa sổ đáy chính. Đầu 12h 19:00 tìm đáy rồi râu hồi 52.819 (+3,86% = râu 4h/12h đủ cỡ, đỉnh 1m RSI 69,1, 3m/5m dưới M99 = gờ). Đầu 2h 21:00 tìm đỉnh nhẹ ≤ 52.990 rồi rũ 51,6–52,1k; lần chạm sau 50,85–51,11k cần B3 1h + 2h nến đã đóng mới mở vùng. 4h 19:00 đóng ≥ ~52.530 lúc 23:00 = B3 4h nến đã đóng (theo dõi kỳ sau). Bán #181/#182 ở 52,48–52,94k. Không nén. Luật tạm: LT-B8-30-2315, LT-B5-03-0515, LT-BA-29-1540, LT-B1-03-2115 mới.",
+ "tom_tat": [
+  "📋 KẾ HOẠCH NGẮN — lập lúc 21:15 ngày 03/12 · hiệu lực tới 22:45 · theo kế hoạch dài KHD-2026-12-03-1815",
+  "🧭 Phiếu: xuất phát 61.500 (đỉnh Tháng/Tuần/3D 01/12) · nến lớn 3D XUỐNG chưa dừng → nhịp này là RÂU · Đáy 1 50.855 (19:55) → râu 52.819 (+3,86%, đủ cỡ râu 4h/12h) · nhịp kế rũ 51,6–52,4k tới ~00:00 · mốc B",
+  "🔚 Biên 3D (12h #2): đầu nến tìm đáy 50.855 đúng giờ, râu hồi tới sớm · đầu 2h 21:00 tìm đỉnh nhẹ ≤ 52.990 rồi rũ · lần chạm sau 50,85–51,11k ~23:00–03:00",
+  "📏 Nhịp lớn 3D từ 61.500 đã −17,3% / mức thấp 9,9% · chưa dừng · chưa K_len (5m dưới M99 54.391) · trần râu M99 3m 52.992",
+  "🔎 Kỳ trước: SAI nhịp kế (dự xuống, giá râu lên 52.819) · bỏ lỡ +2,7% (chỉ ghi lại) · mục tiêu hồi 52,38–52,45k ĐÚNG",
+  "📊 12h qua: lệnh thật 7 (thắng 0 · thua 7 · −8,30%; KH 3 −1,76 · lối bot 4 −6,54) · #181/#182 đang lời · quyết định: đúng 13 · sai 15 · bỏ lỡ 3 · siết: B3 15m/30m ở Đáy 1 → nhịp kế ghi râu LÊN trước",
+  "🎯 Chưa có đáy 3D — RSI 2h đóng 16,09 ≈ 16,14 (chớm) · 4h tạm 20,5 < 20,6 · 1h chưa chạm lại · 4h 19:00 đóng ≥ ~52.530 lúc 23:00 = B3 4h",
+  "🌾 Bán #181 ETH / #182 DOGE: vùng 52.480–52.940 (râu 4h từ 50.855) · trần M99 3m 52.992 · bán hết · dừng BTC 50.550",
+  "4h #11/15 🔴 · 2h #7/10 🟡 · 1h #12/15 🟡 · 30m #21 🟢 râu · 15m #41 🟢 râu · BTC 52.640 (trên mọi vùng mua — không vùng)",
+  "👉 Không mua mới, không lệnh chờ; chốt 2 lệnh đang giữ trong vùng bán; chờ lần chạm sau có B3 RSI 1h + 2h nến đã đóng"
+ ]
+}
