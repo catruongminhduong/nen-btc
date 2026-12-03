@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-03T07:15:00+07:00",
+ "cap_nhat": "2026-12-03T08:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -7591,6 +7591,24 @@
    "ke_hoach": "KH-2026-12-02-1915",
    "ma_loi": "B2",
    "mo_ta": "+12h 07:15 LEN 59.850–60.400 (đổi 59.240) → 58.935 (SAI) — gốc đã siết"
+  },
+  {
+   "luc": "2026-12-03T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0415",
+   "ma_loi": "B7",
+   "mo_ta": "+4h 08:15 NGANG 59.450–59.850 (đổi 59.050) → 1h đóng 59.261 dưới vùng 0,32%; râu 58.800 thủng 59.050 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-0015",
+   "ma_loi": "B7",
+   "mo_ta": "+8h 08:15 NGANG 59.450–59.950 (đổi 58.900) → 59.261; râu 58.800 thủng 58.900 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-03T08:15:00+07:00",
+   "ke_hoach": "KH-2026-12-02-2015",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 08:15 LEN 59.800–60.300 (đổi 59.240) → 59.261, đã thủng 59.240 (SAI) — gốc đã siết LT-B2-30-1615"
   }
  ],
  "luat_tam": [
@@ -9546,22 +9564,22 @@
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-02T16:15:00+07:00",
-  "den": "2026-12-03T04:15:00+07:00",
+  "tu": "2026-12-02T20:15:00+07:00",
+  "den": "2026-12-03T08:15:00+07:00",
   "lenh_that": {
-   "so_lenh": 3,
+   "so_lenh": 2,
    "thang": 0,
-   "thua": 3,
-   "tong_pct": -1.42,
-   "ghi_chu": "#171 DOGE −0,92% · #172 ETH −0,05% · #173 DOGE −0,45%"
+   "thua": 2,
+   "tong_pct": -0.5,
+   "ghi_chu": "#172 ETH −0,05% · #173 DOGE −0,45% · #174 DOGE đang giữ"
   },
-  "tong": 19,
-  "dung": 9,
-  "sai": 7,
-  "bo_lo": 3,
-  "cho": 0,
-  "ty_le_dung_pct": 47.4,
-  "cach_tinh": "ước từ kỳ 0315: bỏ 1515, thêm 0315 + mốc 04:15"
+  "tong": 21,
+  "dung": 6,
+  "sai": 10,
+  "bo_lo": 2,
+  "cho": 3,
+  "ty_le_dung_pct": 33.3,
+  "cach_tinh": "ước từ kỳ 0715: bỏ quyết định 1915, thêm 0715 + mốc 08:15"
  },
  "tu_sua": [
   {
@@ -10073,6 +10091,13 @@
    "het_han": "2026-12-03T19:15:00+07:00",
    "sai": "mo_vung_mua sai 4 lần trong 12h (#172, #173, 0415-A1, 0515-A1 rũ dưới vùng 58.800)",
    "sua": "SIẾT vùng Đáy 2 (không nới, không chặn): khi RSI 1h/2h nến đã đóng còn làm cực trị mới thì vùng Đáy 2 nến 8h đặt ở mức 75% bảng % của nến (58.290) + cụm M, không ở tv / P0 30m; 0715 chưa có đáy nên không mở"
+  },
+  {
+   "luc": "2026-12-03T08:15:00+07:00",
+   "tu": "2026-12-03T08:15:00+07:00",
+   "het_han": "2026-12-03T20:15:00+07:00",
+   "sai": "mo_vung_mua sai 4 lần trong 12h (#172, #173, 0415-A1, 0515-A1/#174 rũ dưới vùng)",
+   "sua": "SIẾT (không nới, không chặn): Đáy 1 nến 8h chạm trước cửa sổ chỉ ăn hồi; vùng Đáy 2 chỉ tính sau ĐỈNH hồi (Bước 5.7) ở chạm lại B3 1h nến đã đóng hoặc mức 75% nến 8h, dừng ≤ 1,0% dưới mép trên"
   }
  ],
  "thong_ke_ghi_chu": [
