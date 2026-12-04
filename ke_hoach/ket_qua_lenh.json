@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-04T06:58:26+07:00",
+ "cap_nhat_luc": "2026-12-04T07:28:46+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -108,7 +108,7 @@
    "ma_ke_hoach": "KH-2026-12-03-0915",
    "mo_luc": "2026-12-03T11:24:02+07:00",
    "gia_mo": 0.05778,
-   "btc_luc_mo": 59101.93,
+   "btc_luc_mo": 59065.23,
    "dong_luc": "2026-12-03T12:20:07+07:00",
    "gia_dong": 0.0572,
    "loi_pct_sau_phi": -1.2,
@@ -301,11 +301,11 @@
    "mo_luc": "2026-12-04T06:30:02+07:00",
    "gia_mo": 1618.4,
    "btc_luc_mo": 52722.49,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-04T07:15:01+07:00",
+   "gia_dong": 1609.1,
+   "loi_pct_sau_phi": -0.77,
+   "ly_do_dong": "d7kh_thung_dd_btc",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-04T06:30:02+07:00",
@@ -314,8 +314,7 @@
      "stake": 697.04,
      "von": "HET"
     }
-   ],
-   "loi_pct_hien_tai": -0.27
+   ]
   }
  ],
  "lenh_cho_bi_chan": [
@@ -458,37 +457,5 @@
    "ma_ke_hoach": "KH-2026-12-04-0115"
   }
  ],
- "cua_cho_dong": [
-  {
-   "id": "KH-2026-12-04-0515-A1",
-   "loai": "CHO",
-   "mo_luc": "2026-12-04T06:22:00+07:00",
-   "khung_k": "5m",
-   "het_han": "2026-12-04T07:45:00+07:00",
-   "diem_dung_btc": 52620.0,
-   "btc_dau_tren": 53150.0,
-   "cap": [
-    "ETH/USDT",
-    "DOGE/USDT"
-   ],
-   "da_mua": [
-    "ETH/USDT"
-   ],
-   "rsi_thap_nhat": {
-    "ETH/USDT": {
-     "rsi": 39.28,
-     "luc": "2026-12-04T06:25:00+07:00"
-    },
-    "DOGE/USDT": {
-     "rsi": 41.99,
-     "luc": "2026-12-04T06:25:00+07:00"
-    }
-   },
-   "cho_khop": {},
-   "da_huy": [],
-   "nguong_rsi": 40,
-   "ma_ke_hoach_cap_nhat": null,
-   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
-  }
- ]
+ "cua_cho_dong": []
 }
