@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-04T10:15:00+07:00",
+ "cap_nhat": "2026-12-04T11:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -8245,6 +8245,24 @@
    "ke_hoach": "KH-2026-12-04-0615",
    "ma_loi": "B2",
    "mo_ta": "+4h 10:15 LEN 53.600–54.800 → 52.150, thủng 52.600 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-1015",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng (chưa có đáy chính) → râu 52.128 → 52.678 (+1,05%) — chỉ ghi, không nới"
+  },
+  {
+   "luc": "2026-12-04T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-2315",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 11:15 LEN 54.500–55.900 → 52.050, thủng 52.800 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T11:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0715",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 11:15 LEN 53.300–54.300 → 52.050, thủng 52.620 (SAI)"
   }
  ],
  "luat_tam": [
@@ -9393,7 +9411,8 @@
    "ghi_nhan": [
     "02:15 04/12: áp ở 0115 (lên 4h, sàn 75% 52.213) vẫn xuyên tới 51.486 nhưng chưa tới mức đổi 90% 51.255 — kỳ này áp lần 2: lên Bộ 5 8h (75% 51.211, đổi 49.945); chưa chấm giúp/không giúp",
     "03:15 04/12: áp ở 0215 (lên 8h, đích 75% 51.211) → đáy 51.222, chưa thủng dừng 50.700 → GIÚP +1; kỳ này áp lần 3: −6,97% chạm 75% 8h → lên Bộ 5 12h",
-    "09:15 04/12: áp ở 0915: −4,12% từ 54.574 > 75% 2h → cỡ 4h, đáy dự 75% 51.753; chưa chấm"
+    "09:15 04/12: áp ở 0915: −4,12% từ 54.574 > 75% 2h → cỡ 4h, đáy dự 75% 51.753; chưa chấm",
+    "11:15 04/12: râu 15m 52.678 → 51.940 (−1,40% > 75% 15m) → lên Bộ 5 1h, đáy dự tv 51.788"
    ]
   },
   {
@@ -10377,11 +10396,18 @@
    "tu": "2026-12-04T07:15:00+07:00",
    "het_han": "2026-12-07T07:15:00+07:00",
    "ghi_chu": "lệnh thật #183 −0,77% (vùng đúng đáy, dừng sát đáy sai) — không tính đúng"
+  },
+  {
+   "cach": "Râu nhỏ sau Đáy 1 lên cụm M (M99 3m/5m) rồi xuống lại, đầu nến lớn kế tìm đáy (1015 dự 52,6–52,8k lúc 10:30–12:00, thật 52.678 lúc 10:30)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-04T11:15:00+07:00",
+   "het_han": "2026-12-07T11:15:00+07:00",
+   "ghi_chu": "đúng theo giá, chưa thành lệnh thật"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-03T22:15:00+07:00",
-  "den": "2026-12-04T10:15:00+07:00",
+  "tu": "2026-12-03T23:15:00+07:00",
+  "den": "2026-12-04T11:15:00+07:00",
   "lenh_that": {
    "so_lenh": 1,
    "thang": 0,
@@ -10396,13 +10422,13 @@
     "LOI_MOI": 0
    }
   },
-  "tong": 21,
-  "dung": 5,
+  "tong": 23,
+  "dung": 7,
   "sai": 8,
-  "bo_lo": 7,
-  "cho": 1,
+  "bo_lo": 8,
+  "cho": 0,
   "ty_le_dung_pct": 0.0,
-  "cach_tinh": "11 kế hoạch 2315→0915: mở vùng 0/2 (+1 chờ) · không mở 0/7 (bỏ lỡ 7) · hướng nhịp kế 5/11 · đầu ngày 1/1 · tỷ lệ theo lệnh thật 0/1 (#183 −0,77)"
+  "cach_tinh": "12 kế hoạch 2315→1015: mở vùng 0/2 · không mở 0/8 (bỏ lỡ 8) · hướng nhịp kế 6/12 · đầu ngày 1/1 · tỷ lệ theo lệnh thật 0/1 (#183 −0,77)"
  },
  "tu_sua": [
   {
@@ -11089,6 +11115,13 @@
    "het_han": "2026-12-04T22:15:00+07:00",
    "sai": "mở vùng 2/2 sai trong 12h (0515/0615-A1 #183, 0815-A1) — B3 khung nhỏ ở nến #1–2",
    "sua": "SIẾT tiếp LT-B4-04-0915: B3 15m ở nến #2 Bộ 5 4h không đặt lệnh chờ đáy; vùng đáy chính chỉ ở cửa sổ cuối nến 4 Bộ 5 4h 15:00–19:30"
+  },
+  {
+   "luc": "2026-12-04T11:15:00+07:00",
+   "tu": "2026-12-04T11:15:00+07:00",
+   "het_han": "2026-12-04T23:15:00+07:00",
+   "sai": "hướng nhịp kế sai 6/12 (mốc LÊN 2315/0715 sau đỉnh nhỏ khi 2h đã đóng dưới M7 2h)",
+   "sua": "SIẾT theo LT-B3/LT-B2: râu 15m qua 75% → lên Bộ 5 1h ngay; không ghi mốc LÊN trước khi 5m đóng trên M99 5m"
   }
  ],
  "thong_ke_ghi_chu": [
@@ -11381,6 +11414,10 @@
   {
    "luc": "2026-12-04T10:15:00+07:00",
    "de_xuat": "Bỏ lỡ 7/7 kỳ không mở trong 12h (lớn: 0215/0315 +4,5–5,5% sau B3 1h/2h/4h) — Ba xem có chốt lối ăn râu sau B3 15m/30m nến đã đóng (như #181/#182 +4,6/+4,8%) cho kế hoạch ngắn không"
+  },
+  {
+   "luc": "2026-12-04T11:15:00+07:00",
+   "de_xuat": "Bỏ lỡ 8/8 kỳ không mở trong 12h (thêm 1015 +1,05%) — Ba xem có chốt lối ăn râu nhỏ sau B3 khung nhỏ cho kế hoạch ngắn không"
   }
  ]
 }
