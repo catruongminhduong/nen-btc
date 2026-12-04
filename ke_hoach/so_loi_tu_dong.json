@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-04T11:15:00+07:00",
+ "cap_nhat": "2026-12-04T12:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -8263,6 +8263,30 @@
    "ke_hoach": "KH-2026-12-04-0715",
    "ma_loi": "B2",
    "mo_ta": "+4h 11:15 LEN 53.300–54.300 → 52.050, thủng 52.620 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0015",
+   "ma_loi": "B2",
+   "mo_ta": "+12h 12:15 LEN 54.300–55.500 → 51.669, thủng 52.950 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0415",
+   "ma_loi": "B2",
+   "mo_ta": "+8h 12:15 LEN 52.900–54.200 → 51.669, chạm 51.650 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0815",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 12:15 LEN 53.250–53.700 → 51.669, thủng 52.400 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T12:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-1115",
+   "ma_loi": "BO_LO",
+   "mo_ta": "không mở vùng (chưa có đáy chính) → râu 51.650 → 52.206 (+1,07%) rồi 51.630"
   }
  ],
  "luat_tam": [
@@ -10327,7 +10351,7 @@
   },
   {
    "cach": "Không mở vùng mua khi RSI 30m/1h nến đã đóng còn làm cực trị mới (1215 không mở ở 58.650 → rũ 56.704)",
-   "so_lan_dung": 9,
+   "so_lan_dung": 10,
    "tu": "2026-12-03T13:15:00+07:00",
    "het_han": "2026-12-06T13:15:00+07:00",
    "ghi_chu_1415": "1315 không mở ở 56,8k → rũ 56.073 (đúng), nhưng sau đó hồi +2,78% (bỏ lỡ ghi riêng)",
@@ -10339,7 +10363,8 @@
    "ghi_chu_2015": "1915 không mở ở 52.511 → rũ 50.855",
    "ghi_chu_0115": "0015 không mở → 52.766 — đúng",
    "ghi_chu_0215": "0115 không mở ở 52,8k → rũ 51.486 (−2,5%) — đúng",
-   "ghi_chu_0915": "0915 dùng lại: 1h đóng 38,3 thấp nhất chân xuống từ 54.574 → không mở ở 52,3–52,5k (chờ chấm)"
+   "ghi_chu_0915": "0915 dùng lại: 1h đóng 38,3 thấp nhất chân xuống từ 54.574 → không mở ở 52,3–52,5k (chờ chấm)",
+   "ghi_chu": "1115 không mua ở 51,94k → 51.630"
   },
   {
    "cach": "Đáy dự theo cụm 12h THẲNG 75% + BANG_SO 2 (1h) 75%, trần 55.980 (1315 dự 56.100–56.580 → đáy 56.073 lúc 13:17)",
@@ -10403,11 +10428,18 @@
    "tu": "2026-12-04T11:15:00+07:00",
    "het_han": "2026-12-07T11:15:00+07:00",
    "ghi_chu": "đúng theo giá, chưa thành lệnh thật"
+  },
+  {
+   "cach": "Thân xuống quá 75% dòng đang gọi → lên Bộ 5 nến lớn kế (1115 lên Bộ 5 1h tv 51,79k → đáy 51.650 lúc 11:19)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-04T12:15:00+07:00",
+   "het_han": "2026-12-07T12:15:00+07:00",
+   "ghi_chu": "đúng theo giá, chưa thành lệnh thật"
   }
  ],
  "thong_ke_12h": {
-  "tu": "2026-12-03T23:15:00+07:00",
-  "den": "2026-12-04T11:15:00+07:00",
+  "tu": "2026-12-04T00:15:00+07:00",
+  "den": "2026-12-04T12:15:00+07:00",
   "lenh_that": {
    "so_lenh": 1,
    "thang": 0,
@@ -10423,12 +10455,12 @@
    }
   },
   "tong": 23,
-  "dung": 7,
-  "sai": 8,
+  "dung": 8,
+  "sai": 7,
   "bo_lo": 8,
   "cho": 0,
   "ty_le_dung_pct": 0.0,
-  "cach_tinh": "12 kế hoạch 2315→1015: mở vùng 0/2 · không mở 0/8 (bỏ lỡ 8) · hướng nhịp kế 6/12 · đầu ngày 1/1 · tỷ lệ theo lệnh thật 0/1 (#183 −0,77)"
+  "cach_tinh": "12 kế hoạch 0015→1115: mở vùng 0/2 · không mở 0/8 (bỏ lỡ 8) · hướng nhịp kế 7/12 · đầu ngày 1/1 · tỷ lệ theo lệnh thật 0/1 (#183 −0,77)"
  },
  "tu_sua": [
   {
@@ -11122,6 +11154,13 @@
    "het_han": "2026-12-04T23:15:00+07:00",
    "sai": "hướng nhịp kế sai 6/12 (mốc LÊN 2315/0715 sau đỉnh nhỏ khi 2h đã đóng dưới M7 2h)",
    "sua": "SIẾT theo LT-B3/LT-B2: râu 15m qua 75% → lên Bộ 5 1h ngay; không ghi mốc LÊN trước khi 5m đóng trên M99 5m"
+  },
+  {
+   "luc": "2026-12-04T12:15:00+07:00",
+   "tu": "2026-12-04T12:15:00+07:00",
+   "het_han": "2026-12-05T00:15:00+07:00",
+   "sai": "mốc LÊN lập trước sai thêm 3 (0015 +12h, 0415 +8h, 0815 +4h) — B2 lặp",
+   "sua": "SIẾT theo LT-B3/LT-B2: −5,39% > 75% 4h → Bộ 5 8h XUỐNG (K=30m); mốc LÊN chỉ ở nến 5 Bộ 5 4h (19–23), trần M7 4h chiếu"
   }
  ],
  "thong_ke_ghi_chu": [
