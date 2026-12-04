@@ -1,6 +1,6 @@
 {
  "ghi_chu": "Sổ lỗi tự động của kế hoạch 4 giờ (Ba chốt 13/11). Dòng 'nguon: chep_lai' chép từ phần chấm các kế hoạch trong lich_su/ trong 48 giờ trước khi lập sổ.",
- "cap_nhat": "2026-12-04T06:15:00+07:00",
+ "cap_nhat": "2026-12-04T07:15:00+07:00",
  "loi": [
   {
    "luc": "2026-11-11T17:20:00+07:00",
@@ -8143,6 +8143,30 @@
    "ke_hoach": "KH-2026-12-03-1815",
    "ma_loi": "B3",
    "mo_ta": "+12h 06:15 LEN 52.800–54.000: đóng 53.726 trong vùng nhưng đã chạm 50.855 < 51.400 rồi quay lại (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-04T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0315",
+   "ma_loi": "B2",
+   "mo_ta": "+4h 07:15 XUONG 50.700–51.600 → 1h đóng 52.853 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-2315",
+   "ma_loi": "B1",
+   "mo_ta": "+8h 07:15 LEN 53.700–54.800 → 52.853, chạm 51.169 (SAI)"
+  },
+  {
+   "luc": "2026-12-04T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-03-1915",
+   "ma_loi": "B3",
+   "mo_ta": "+12h 07:15 LEN 52.600–54.000: đóng trong vùng sau khi chạm 51.169 (MOT_PHAN)"
+  },
+  {
+   "luc": "2026-12-04T07:15:00+07:00",
+   "ke_hoach": "KH-2026-12-04-0615",
+   "ma_loi": "cho",
+   "mo_ta": "A1 52.900–53.150: ETH #183 khớp 52.722, đáy 52.710 dưới vùng 0,36%, dừng chưa thủng (MOT_PHAN, đang giữ)"
   }
  ],
  "luat_tam": [
@@ -10245,6 +10269,13 @@
    "so_lan_dung": 1,
    "tu": "2026-12-04T05:15:00+07:00",
    "het_han": "2026-12-07T05:15:00+07:00"
+  },
+  {
+   "cach": "Lệnh chờ nghỉ ở cụm M sau Đỉnh 1 5m giữ cùng id tới biên 07:00 (0515/0615-A1 → ETH #183 khớp 52.722, đáy nghỉ 52.710)",
+   "so_lan_dung": 1,
+   "tu": "2026-12-04T07:15:00+07:00",
+   "het_han": "2026-12-07T07:15:00+07:00",
+   "ghi_chu": "chờ chấm lời/lỗ thật"
   }
  ],
  "thong_ke_12h": {
@@ -10929,6 +10960,13 @@
    "het_han": "2026-12-04T18:15:00+07:00",
    "sai": "mốc XUỐNG lập trước sai thêm (0215 +4h → 53.726) — B2 lặp",
    "sua": "SIẾT theo LT-B2 (không nới, không chặn): 2h 05:00 tạm trên M7 2h → mốc +4h LÊN/nghỉ; XUỐNG chỉ sau hết Bộ 5 2h LÊN hoặc 2h đóng dưới M7 2h"
+  },
+  {
+   "luc": "2026-12-04T07:15:00+07:00",
+   "tu": "2026-12-04T07:15:00+07:00",
+   "het_han": "2026-12-04T19:15:00+07:00",
+   "sai": "mốc lập trước sai thêm 2 (0315 +4h XUỐNG, 2315 +8h LÊN → 52.853) — B2/B1",
+   "sua": "SIẾT: mốc giữa râu sau Đỉnh 1 5m đi theo Bộ 5 2h (nghỉ về cụm M7 1h/M7 2h rồi Đỉnh 2), không ghi thẳng LÊN tới Đỉnh 2 hay XUỐNG về đáy cũ"
   }
  ],
  "thong_ke_ghi_chu": [
