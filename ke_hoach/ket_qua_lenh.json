@@ -1,57 +1,9 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-05T17:03:11+07:00",
+ "cap_nhat_luc": "2026-12-05T19:34:36+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
-  {
-   "trade_id": 181,
-   "cap": "ETH/USDT",
-   "enter_tag": "D7KH_HOIDAY1_15m",
-   "lenh_cho_id": "ETH/USDT|51101.00",
-   "ma_ke_hoach": null,
-   "mo_luc": "2026-12-03T19:30:02+07:00",
-   "gia_mo": 1508.67,
-   "btc_luc_mo": 51856.72,
-   "dong_luc": "2026-12-03T21:35:07+07:00",
-   "gia_dong": 1581.86,
-   "loi_pct_sau_phi": 4.64,
-   "ly_do_dong": "d7kh_hoiday1_muc_tieu",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-12-03T19:30:02+07:00",
-     "gia": 1508.67,
-     "gia_btc": 51856.72,
-     "stake": 332.66,
-     "von": "HET"
-    }
-   ]
-  },
-  {
-   "trade_id": 182,
-   "cap": "DOGE/USDT",
-   "enter_tag": "D7KH_HOIDAY1_15m",
-   "lenh_cho_id": "DOGE/USDT|51101.00",
-   "ma_ke_hoach": null,
-   "mo_luc": "2026-12-03T19:30:02+07:00",
-   "gia_mo": 0.05355,
-   "btc_luc_mo": 51856.72,
-   "dong_luc": "2026-12-03T21:35:07+07:00",
-   "gia_dong": 0.05624,
-   "loi_pct_sau_phi": 4.81,
-   "ly_do_dong": "d7kh_hoiday1_muc_tieu",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-12-03T19:30:02+07:00",
-     "gia": 0.05355,
-     "gia_btc": 51856.72,
-     "stake": 332.76,
-     "von": "HET"
-    }
-   ]
-  },
   {
    "trade_id": 183,
    "cap": "ETH/USDT",
@@ -174,28 +126,6 @@
   }
  ],
  "lenh_cho_bi_chan": [
-  {
-   "id": "D7KH_T2_3d@2026-12-03T19:02:00+07:00",
-   "ly_do": "ngoai_vung",
-   "nguon": "ngoai_vung",
-   "luc": "2026-12-03T19:02:00+07:00",
-   "cap": "ETH/USDT",
-   "chi_tiet": "T2: không có vùng mua trong giờ",
-   "gia_btc": 52503.12,
-   "vung_gan": null,
-   "ma_ke_hoach": "KH-2026-12-03-1815"
-  },
-  {
-   "id": "D7KH_T2_3d@2026-12-03T19:02:00+07:00",
-   "ly_do": "ngoai_vung",
-   "nguon": "ngoai_vung",
-   "luc": "2026-12-03T19:02:00+07:00",
-   "cap": "DOGE/USDT",
-   "chi_tiet": "T2: không có vùng mua trong giờ",
-   "gia_btc": 52503.12,
-   "vung_gan": null,
-   "ma_ke_hoach": "KH-2026-12-03-1815"
-  },
   {
    "id": "D7KH_T2_4h@2026-12-04T01:29:00+07:00",
    "ly_do": "ngoai_vung",
