@@ -1,57 +1,9 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-06T14:10:11+07:00",
+ "cap_nhat_luc": "2026-12-07T01:57:26+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
-  {
-   "trade_id": 184,
-   "cap": "DOGE/USDT",
-   "enter_tag": "D7_CONDOC:BA",
-   "lenh_cho_id": null,
-   "ma_ke_hoach": null,
-   "mo_luc": "2026-12-05T01:55:03+07:00",
-   "gia_mo": 0.05416,
-   "btc_luc_mo": null,
-   "dong_luc": "2026-12-05T03:06:17+07:00",
-   "gia_dong": 0.05342,
-   "loi_pct_sau_phi": -1.56,
-   "ly_do_dong": "stop_loss",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-12-05T01:55:03+07:00",
-     "gia": 0.05416,
-     "gia_btc": null,
-     "stake": 345.87,
-     "von": null
-    }
-   ]
-  },
-  {
-   "trade_id": 185,
-   "cap": "ETH/USDT",
-   "enter_tag": "D7_CONDOC:BA",
-   "lenh_cho_id": null,
-   "ma_ke_hoach": null,
-   "mo_luc": "2026-12-05T01:56:03+07:00",
-   "gia_mo": 1543.56,
-   "btc_luc_mo": null,
-   "dong_luc": "2026-12-05T03:24:11+07:00",
-   "gia_dong": 1521.49,
-   "loi_pct_sau_phi": -1.63,
-   "ly_do_dong": "stop_loss",
-   "trang_thai": "da_dong",
-   "lan_mua": [
-    {
-     "luc": "2026-12-05T01:56:03+07:00",
-     "gia": 1543.56,
-     "gia_btc": null,
-     "stake": 345.76,
-     "von": null
-    }
-   ]
-  },
   {
    "trade_id": 186,
    "cap": "DOGE/USDT",
