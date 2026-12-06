@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-06T06:31:16+07:00",
+ "cap_nhat_luc": "2026-12-06T14:10:11+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -101,29 +101,6 @@
    ]
   }
  ],
- "lenh_cho_bi_chan": [
-  {
-   "id": "D7KH_T2_8h@2026-12-04T14:06:00+07:00",
-   "ly_do": "ngoai_vung",
-   "nguon": "ngoai_vung",
-   "luc": "2026-12-04T14:06:00+07:00",
-   "cap": "ETH/USDT",
-   "chi_tiet": "T2: không có vùng mua trong giờ",
-   "gia_btc": 51244.46,
-   "vung_gan": null,
-   "ma_ke_hoach": "KH-2026-12-04-1315"
-  },
-  {
-   "id": "D7KH_T2_8h@2026-12-04T14:06:00+07:00",
-   "ly_do": "ngoai_vung",
-   "nguon": "ngoai_vung",
-   "luc": "2026-12-04T14:06:00+07:00",
-   "cap": "DOGE/USDT",
-   "chi_tiet": "T2: không có vùng mua trong giờ",
-   "gia_btc": 51244.46,
-   "vung_gan": null,
-   "ma_ke_hoach": "KH-2026-12-04-1315"
-  }
- ],
+ "lenh_cho_bi_chan": [],
  "cua_cho_dong": []
 }
