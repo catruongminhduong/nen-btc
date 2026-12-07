@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-07T07:20:26+07:00",
+ "cap_nhat_luc": "2026-12-07T18:57:01+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -81,6 +81,31 @@
      "ly_do": "condoc_dinh"
     }
    ]
+  },
+  {
+   "trade_id": 191,
+   "cap": "ETH/USDT",
+   "enter_tag": "D7_CONDOC_HOI",
+   "lenh_cho_id": null,
+   "ma_ke_hoach": null,
+   "mo_luc": "2026-12-07T18:02:03+07:00",
+   "gia_mo": 1481.63,
+   "btc_luc_mo": 47563.42,
+   "dong_luc": null,
+   "gia_dong": null,
+   "loi_pct_sau_phi": null,
+   "ly_do_dong": null,
+   "trang_thai": "dang_mo",
+   "lan_mua": [
+    {
+     "luc": "2026-12-07T18:02:03+07:00",
+     "gia": 1481.63,
+     "gia_btc": null,
+     "stake": 333.66,
+     "von": null
+    }
+   ],
+   "loi_pct_hien_tai": -0.31
   }
  ],
  "lenh_cho_bi_chan": [],
