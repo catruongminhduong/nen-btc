@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-07T07:00:16+07:00",
+ "cap_nhat_luc": "2026-12-07T07:20:26+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -13,11 +13,11 @@
    "mo_luc": "2026-12-07T05:37:03+07:00",
    "gia_mo": 1426.54,
    "btc_luc_mo": 45750.01,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-07T07:16:06+07:00",
+   "gia_dong": 1431.65,
+   "loi_pct_sau_phi": 0.3,
+   "ly_do_dong": "condoc_dinh",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-07T05:37:03+07:00",
@@ -27,7 +27,21 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": 0.17
+   "phan_ban": 0.5,
+   "lan_ban": [
+    {
+     "luc": "2026-12-07T06:08:06+07:00",
+     "gia": 1435.8,
+     "so_luong": 0.1163,
+     "ly_do": "condoc_nua"
+    },
+    {
+     "luc": "2026-12-07T07:16:06+07:00",
+     "gia": 1431.65,
+     "so_luong": 0.1163,
+     "ly_do": "condoc_dinh"
+    }
+   ]
   },
   {
    "trade_id": 190,
@@ -38,11 +52,11 @@
    "mo_luc": "2026-12-07T05:38:03+07:00",
    "gia_mo": 0.04857,
    "btc_luc_mo": 45710.68,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-07T07:16:11+07:00",
+   "gia_dong": 0.04927,
+   "loi_pct_sau_phi": 0.79,
+   "ly_do_dong": "condoc_dinh",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-07T05:38:03+07:00",
@@ -52,7 +66,21 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": 0.79
+   "phan_ban": 0.5,
+   "lan_ban": [
+    {
+     "luc": "2026-12-07T06:08:06+07:00",
+     "gia": 0.04883,
+     "so_luong": 3416.0,
+     "ly_do": "condoc_nua"
+    },
+    {
+     "luc": "2026-12-07T07:16:11+07:00",
+     "gia": 0.04927,
+     "so_luong": 3417.0,
+     "ly_do": "condoc_dinh"
+    }
+   ]
   }
  ],
  "lenh_cho_bi_chan": [],
