@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-10T21:52:36+07:00",
+ "cap_nhat_luc": "2026-12-11T10:07:44+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -60,7 +60,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-10T15:16:02+07:00",
    "gia_mo": 0.04857,
-   "btc_luc_mo": 48240.65,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-10T15:50:07+07:00",
    "gia_dong": 0.04816,
    "loi_pct_sau_phi": -1.04,
@@ -84,7 +84,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-10T15:17:02+07:00",
    "gia_mo": 1475.61,
-   "btc_luc_mo": 48285.03,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-10T15:49:41+07:00",
    "gia_dong": 1455.35,
    "loi_pct_sau_phi": -1.57,
