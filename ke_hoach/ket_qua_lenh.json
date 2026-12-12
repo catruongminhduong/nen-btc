@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-13T03:59:51+07:00",
+ "cap_nhat_luc": "2026-12-13T04:40:21+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -13,11 +13,11 @@
    "mo_luc": "2026-12-13T00:05:03+07:00",
    "gia_mo": 1465.5,
    "btc_luc_mo": 47934.4,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-13T04:35:16+07:00",
+   "gia_dong": 1465.15,
+   "loi_pct_sau_phi": -0.21,
+   "ly_do_dong": "condoc_dinh",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-13T00:05:03+07:00",
@@ -27,7 +27,21 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -0.32
+   "phan_ban": 0.5,
+   "lan_ban": [
+    {
+     "luc": "2026-12-13T04:32:07+07:00",
+     "gia": 1465.52,
+     "so_luong": 0.109,
+     "ly_do": "condoc_nua"
+    },
+    {
+     "luc": "2026-12-13T04:35:16+07:00",
+     "gia": 1465.15,
+     "so_luong": 0.109,
+     "ly_do": "condoc_dinh"
+    }
+   ]
   },
   {
    "trade_id": 201,
@@ -38,11 +52,11 @@
    "mo_luc": "2026-12-13T00:07:02+07:00",
    "gia_mo": 0.04788,
    "btc_luc_mo": 47921.44,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-13T04:35:22+07:00",
+   "gia_dong": 0.04768,
+   "loi_pct_sau_phi": -0.65,
+   "ly_do_dong": "condoc_dinh",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-13T00:07:02+07:00",
@@ -52,7 +66,21 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -0.72
+   "phan_ban": 0.5,
+   "lan_ban": [
+    {
+     "luc": "2026-12-13T04:33:16+07:00",
+     "gia": 0.04765,
+     "so_luong": 3336.0,
+     "ly_do": "condoc_nua"
+    },
+    {
+     "luc": "2026-12-13T04:35:22+07:00",
+     "gia": 0.04768,
+     "so_luong": 3336.0,
+     "ly_do": "condoc_dinh"
+    }
+   ]
   }
  ],
  "lenh_cho_bi_chan": [],
