@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-22T04:00:41+07:00",
+ "cap_nhat_luc": "2026-12-22T04:57:31+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -108,7 +108,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-21T08:10:02+07:00",
    "gia_mo": 1518.35,
-   "btc_luc_mo": 45992.66,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-21T08:53:27+07:00",
    "gia_dong": 1519.84,
    "loi_pct_sau_phi": -0.1,
@@ -132,7 +132,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-21T08:10:02+07:00",
    "gia_mo": 0.04811,
-   "btc_luc_mo": 45992.66,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-21T08:53:27+07:00",
    "gia_dong": 0.04826,
    "loi_pct_sau_phi": 0.11,
@@ -156,7 +156,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-21T10:10:02+07:00",
    "gia_mo": 1505.28,
-   "btc_luc_mo": 45697.08,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-21T20:18:22+07:00",
    "gia_dong": 1485.11,
    "loi_pct_sau_phi": -1.54,
@@ -180,7 +180,7 @@
    "ma_ke_hoach": null,
    "mo_luc": "2026-12-21T10:10:02+07:00",
    "gia_mo": 0.04818,
-   "btc_luc_mo": 45697.08,
+   "btc_luc_mo": null,
    "dong_luc": "2026-12-21T21:40:16+07:00",
    "gia_dong": 0.04755,
    "loi_pct_sau_phi": -1.5,
@@ -219,7 +219,7 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -0.83
+   "loi_pct_hien_tai": -0.46
   },
   {
    "trade_id": 222,
@@ -247,42 +247,5 @@
   }
  ],
  "lenh_cho_bi_chan": [],
- "cua_cho_dong": [
-  {
-   "id": "CONDOC-202612212133",
-   "loai": "📐",
-   "mo_luc": "2026-12-21T21:32:00+07:00",
-   "khung_k": "3m",
-   "het_han": "2026-12-22T23:00:00+07:00",
-   "diem_dung_btc": 44537.7735,
-   "btc_dau_tren": null,
-   "cap": [
-    "ETH/USDT",
-    "DOGE/USDT"
-   ],
-   "da_mua": [],
-   "rsi_thap_nhat": {
-    "ETH/USDT": {
-     "rsi": 37.78,
-     "luc": "2026-12-21T21:30:00+07:00"
-    },
-    "DOGE/USDT": {
-     "rsi": 44.6,
-     "luc": "2026-12-21T21:30:00+07:00"
-    }
-   },
-   "cho_khop": {
-    "ETH/USDT": {
-     "luc_dat": "2026-12-21T21:33:00+07:00",
-     "gia_dat": null,
-     "lan": 1,
-     "lenh": null
-    }
-   },
-   "da_huy": [],
-   "nguong_rsi": 40,
-   "ma_ke_hoach_cap_nhat": null,
-   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
-  }
- ]
+ "cua_cho_dong": []
 }
