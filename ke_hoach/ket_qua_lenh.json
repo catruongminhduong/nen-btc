@@ -1,9 +1,181 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-24T01:01:21+07:00",
+ "cap_nhat_luc": "2026-12-28T08:58:41+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
- "lenh": [],
+ "lenh": [
+  {
+   "trade_id": 223,
+   "cap": "DOGE/USDT",
+   "enter_tag": "D7_CONDOC_HOI",
+   "lenh_cho_id": null,
+   "ma_ke_hoach": null,
+   "mo_luc": "2026-12-28T08:36:03+07:00",
+   "gia_mo": 0.04803,
+   "btc_luc_mo": 48978.12,
+   "dong_luc": null,
+   "gia_dong": null,
+   "loi_pct_sau_phi": null,
+   "ly_do_dong": null,
+   "trang_thai": "dang_mo",
+   "lan_mua": [
+    {
+     "luc": "2026-12-28T08:36:03+07:00",
+     "gia": 0.04803,
+     "gia_btc": null,
+     "stake": 305.57,
+     "von": null
+    }
+   ],
+   "loi_pct_hien_tai": -0.45
+  },
+  {
+   "trade_id": 224,
+   "cap": "ETH/USDT",
+   "enter_tag": "D7_CONDOC_HOI",
+   "lenh_cho_id": null,
+   "ma_ke_hoach": null,
+   "mo_luc": "2026-12-28T08:41:02+07:00",
+   "gia_mo": 1568.74,
+   "btc_luc_mo": 48949.18,
+   "dong_luc": null,
+   "gia_dong": null,
+   "loi_pct_sau_phi": null,
+   "ly_do_dong": null,
+   "trang_thai": "dang_mo",
+   "lan_mua": [
+    {
+     "luc": "2026-12-28T08:41:02+07:00",
+     "gia": 1568.74,
+     "gia_btc": null,
+     "stake": 305.59,
+     "von": null
+    }
+   ],
+   "loi_pct_hien_tai": -0.41
+  }
+ ],
  "lenh_cho_bi_chan": [],
- "cua_cho_dong": []
+ "cua_cho_dong": [
+  {
+   "id": "CONDOC-202612280836",
+   "loai": "📐",
+   "mo_luc": "2026-12-28T08:35:00+07:00",
+   "khung_k": "1m",
+   "het_han": "2026-12-28T19:00:00+07:00",
+   "diem_dung_btc": 48453.1839,
+   "btc_dau_tren": null,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [
+    "DOGE/USDT"
+   ],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 26.56,
+     "luc": "2026-12-28T08:52:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 26.74,
+     "luc": "2026-12-28T08:52:00+07:00"
+    }
+   },
+   "cho_khop": {},
+   "da_huy": [],
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  },
+  {
+   "id": "CONDOC-202612280841",
+   "loai": "📐",
+   "mo_luc": "2026-12-28T08:40:00+07:00",
+   "khung_k": "1m",
+   "het_han": "2026-12-28T19:00:00+07:00",
+   "diem_dung_btc": 48520.278547999995,
+   "btc_dau_tren": null,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [
+    "ETH/USDT"
+   ],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 26.56,
+     "luc": "2026-12-28T08:52:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 26.74,
+     "luc": "2026-12-28T08:52:00+07:00"
+    }
+   },
+   "cho_khop": {},
+   "da_huy": [],
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  },
+  {
+   "id": "CONDOC-202612280851",
+   "loai": "📐",
+   "mo_luc": "2026-12-28T08:50:00+07:00",
+   "khung_k": "1m",
+   "het_han": "2026-12-28T19:00:00+07:00",
+   "diem_dung_btc": 48345.957,
+   "btc_dau_tren": null,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 26.56,
+     "luc": "2026-12-28T08:52:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 26.74,
+     "luc": "2026-12-28T08:52:00+07:00"
+    }
+   },
+   "cho_khop": {},
+   "da_huy": [],
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  },
+  {
+   "id": "CONDOC-202612280856",
+   "loai": "📐",
+   "mo_luc": "2026-12-28T08:55:00+07:00",
+   "khung_k": "1m",
+   "het_han": "2026-12-28T19:00:00+07:00",
+   "diem_dung_btc": 48390.929608000006,
+   "btc_dau_tren": null,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 36.58,
+     "luc": "2026-12-28T08:56:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 42.08,
+     "luc": "2026-12-28T08:56:00+07:00"
+    }
+   },
+   "cho_khop": {},
+   "da_huy": [],
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  }
+ ]
 }
