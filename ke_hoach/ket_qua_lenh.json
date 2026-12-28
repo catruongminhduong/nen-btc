@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-28T09:58:54+07:00",
+ "cap_nhat_luc": "2026-12-28T10:56:46+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -27,7 +27,7 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -1.07
+   "loi_pct_hien_tai": -0.8
   },
   {
    "trade_id": 224,
@@ -52,7 +52,7 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -0.74
+   "loi_pct_hien_tai": -0.46
   }
  ],
  "lenh_cho_bi_chan": [],
@@ -335,12 +335,41 @@
    "da_mua": [],
    "rsi_thap_nhat": {
     "ETH/USDT": {
-     "rsi": 47.2,
-     "luc": "2026-12-28T09:55:00+07:00"
+     "rsi": 38.42,
+     "luc": "2026-12-28T10:07:00+07:00"
     },
     "DOGE/USDT": {
-     "rsi": 42.25,
-     "luc": "2026-12-28T09:55:00+07:00"
+     "rsi": 33.64,
+     "luc": "2026-12-28T10:07:00+07:00"
+    }
+   },
+   "cho_khop": {},
+   "da_huy": [],
+   "nguong_rsi": 40,
+   "ma_ke_hoach_cap_nhat": null,
+   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
+  },
+  {
+   "id": "CONDOC-202612281011",
+   "loai": "📐",
+   "mo_luc": "2026-12-28T10:10:00+07:00",
+   "khung_k": "1m",
+   "het_han": "2026-12-28T19:00:00+07:00",
+   "diem_dung_btc": 48073.655632,
+   "btc_dau_tren": null,
+   "cap": [
+    "ETH/USDT",
+    "DOGE/USDT"
+   ],
+   "da_mua": [],
+   "rsi_thap_nhat": {
+    "ETH/USDT": {
+     "rsi": 39.09,
+     "luc": "2026-12-28T10:20:00+07:00"
+    },
+    "DOGE/USDT": {
+     "rsi": 39.35,
+     "luc": "2026-12-28T10:20:00+07:00"
     }
    },
    "cho_khop": {},
