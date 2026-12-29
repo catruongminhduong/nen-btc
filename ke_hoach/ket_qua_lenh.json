@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-30T04:01:01+07:00",
+ "cap_nhat_luc": "2026-12-30T04:36:26+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -133,11 +133,11 @@
    "mo_luc": "2026-12-30T02:10:03+07:00",
    "gia_mo": 0.04593,
    "btc_luc_mo": 47912.11,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-30T04:12:37+07:00",
+   "gia_dong": 0.04623,
+   "loi_pct_sau_phi": 0.45,
+   "ly_do_dong": "cot_ban_hoi_rsi1m",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-30T02:10:03+07:00",
@@ -146,8 +146,7 @@
      "stake": 298.73,
      "von": null
     }
-   ],
-   "loi_pct_hien_tai": 0.34
+   ]
   },
   {
    "trade_id": 229,
@@ -158,11 +157,11 @@
    "mo_luc": "2026-12-30T02:20:03+07:00",
    "gia_mo": 1530.64,
    "btc_luc_mo": 47850.01,
-   "dong_luc": null,
-   "gia_dong": null,
-   "loi_pct_sau_phi": null,
-   "ly_do_dong": null,
-   "trang_thai": "dang_mo",
+   "dong_luc": "2026-12-30T04:11:22+07:00",
+   "gia_dong": 1538.74,
+   "loi_pct_sau_phi": 0.33,
+   "ly_do_dong": "cot_ban_hoi_rsi1m",
+   "trang_thai": "da_dong",
    "lan_mua": [
     {
      "luc": "2026-12-30T02:20:03+07:00",
@@ -171,40 +170,9 @@
      "stake": 298.63,
      "von": null
     }
-   ],
-   "loi_pct_hien_tai": 0.17
+   ]
   }
  ],
  "lenh_cho_bi_chan": [],
- "cua_cho_dong": [
-  {
-   "id": "CONDOC-202612300231",
-   "loai": "📐",
-   "mo_luc": "2026-12-30T02:30:00+07:00",
-   "khung_k": "1m",
-   "het_han": "2026-12-30T11:00:00+07:00",
-   "diem_dung_btc": 47491.42412999999,
-   "btc_dau_tren": null,
-   "cap": [
-    "ETH/USDT",
-    "DOGE/USDT"
-   ],
-   "da_mua": [],
-   "rsi_thap_nhat": {
-    "ETH/USDT": {
-     "rsi": 30.68,
-     "luc": "2026-12-30T02:40:00+07:00"
-    },
-    "DOGE/USDT": {
-     "rsi": 37.24,
-     "luc": "2026-12-30T02:34:00+07:00"
-    }
-   },
-   "cho_khop": {},
-   "da_huy": [],
-   "nguong_rsi": 40,
-   "ma_ke_hoach_cap_nhat": null,
-   "ly_do": "đang chờ RSI khung k (nến đã đóng) của đồng < 40"
-  }
- ]
+ "cua_cho_dong": []
 }
