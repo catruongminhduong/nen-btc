@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2027-01-01T04:57:51+07:00",
+ "cap_nhat_luc": "2027-01-01T05:58:31+07:00",
  "cua_so_gio": 48,
  "ghi_chu": "lệnh bot tự mua mở trong 48 giờ; loi_pct_sau_phi = close_profit Freqtrade (đã trừ phí 2 chiều)",
  "lenh": [
@@ -171,7 +171,7 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": 0.43
+   "loi_pct_hien_tai": 1.13
   },
   {
    "trade_id": 237,
@@ -196,7 +196,7 @@
      "von": null
     }
    ],
-   "loi_pct_hien_tai": -0.18
+   "loi_pct_hien_tai": 0.49
   }
  ],
  "lenh_cho_bi_chan": [],
